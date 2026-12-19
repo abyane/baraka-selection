@@ -44,7 +44,7 @@ const PRODUITS_EN = {
   "Tapis de prière turc en velours": ["Modefa mihrab prayer rug", "Traditional mihrab pattern in deep red, by the Turkish brand Modefa."],
   "Tapis de prière de voyage": ["Pocket travel prayer mat with compass", "Pocket size, with a compass, weights to keep it in place and a pouch."],
   "Tasbih électronique": ["Finger ring dhikr counters (10-pack)", "Digital counter worn on the finger, handy for dhikr. Enough for the whole family."],
-  "Réveil / horloge adhan": ["Adhan clock", "Automatic prayer times and call to prayer."],
+  "Réveil / horloge adhan": ["Azan clock CF-19", "Automatic adhan five times a day, with 5 voices to choose from."],
   "Chapelet (misbaha) 99 perles": ["Sandalwood tasbih, 99 beads", "8 mm sandalwood beads with a delicate scent, a timeless classic."],
   "Coran arabe-français": ["Arabic-English Quran", "Translation and transliteration, perfect to start or review.", "quran arabic english translation transliteration"],
   "Coran tajwid en couleurs": ["Tajweed Quran (Arabic)", "Recitation rules marked by colour, ideal to improve."],
@@ -65,7 +65,7 @@ const PRODUITS_EN = {
   "Qamis homme": ["Men's black thobe", "Quality finish, a comfortable cut for Friday prayer and Eid."],
   "Sous-hijab (bonnet)": ["Hijab underscarf caps (set of 3)", "Stretchy and breathable, they keep the scarf and hair in place."],
   "Musc blanc (musk tahara)": ["White and pink musk tahara set", "Alcohol-free attar perfume oils, vegan, from Dubai."],
-  "Parfum oud sans alcool": ["Alcohol-free oud perfume oil", "Long-lasting oriental perfume oil."],
+  "Parfum oud sans alcool": ["Black Oud car air freshener", "Hanging oud scent diffuser, alcohol-free and long-lasting."],
   "Siwak naturel": ["Blissany natural miswak (5-pack)", "The Sunnah tooth-cleaning stick."],
   "Huile de nigelle bio": ["Organic cold-pressed black seed oil", "Organic habba sawda, cold-pressed."],
   "Tableau calligraphie arabe": ["Ayat al-Kursi wood and acrylic wall art", "Multi-piece calligraphy wall decor, a great housewarming gift."],
@@ -74,7 +74,7 @@ const PRODUITS_EN = {
   "Bakhour au bois d'oud": ["Dukhni Sheeba Yemeni oud bakhoor", "Warm, deep, woody notes: the great classic."],
   "Copeaux de bois d'oud (agarwood)": ["Oud agarwood incense sticks (40+)", "Thick Assam agarwood sticks that burn without charcoal."],
   "Bakhour émirati (dukhoon)": ["Dukhni Oud Al Khaleeji bakhoor", "A fragrant Gulf blend, a lovely gift."],
-  "Brûleur électrique (mabkhara)": ["Electric bakhoor burner", "No charcoal, no black smoke, ideal for apartments."],
-  "Mabkhara traditionnelle": ["Traditional mabkhara", "Decorative burner in gold-tone metal or ceramic."],
+  "Brûleur électrique (mabkhara)": ["Handmade wooden incense burner", "With an ash catcher, for incense sticks and cones."],
+  "Mabkhara traditionnelle": ["Wooden incense stick holder", "Glass ash catcher and brush included."],
   "Charbons pour bakhour": ["Natural coconut charcoal (30 tablets)", "Flat 15 mm tablets for traditional burners."]
 };

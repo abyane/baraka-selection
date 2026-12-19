@@ -39,7 +39,7 @@ const PRODUITS = [
   { cat:"priere", nom:"Tapis de prière turc en velours", titre:"Tapis de prière Mihrab Modefa", lien:"https://link.amazon/B0eRrPq9f", desc:"Motif mihrab traditionnel rouge profond, de la marque turque Modefa.", recherche:"tapis de prière turc velours" },
   { cat:"priere", nom:"Tapis de prière de voyage", titre:"Tapis de prière de voyage avec boussole", lien:"https://link.amazon/B0fUB0BIf", desc:"Format de poche, avec boussole, poids pour le maintenir en place et pochette.", recherche:"tapis de prière voyage pochette boussole" },
   { cat:"priere", nom:"Tasbih électronique", titre:"Compteurs de dhikr à bague (lot de 10)", lien:"https://link.amazon/B07mVrQyW", desc:"Compteur digital à porter au doigt, pratique pour le dhikr. Assez pour toute la famille.", recherche:"tasbih électronique bague compteur dhikr" },
-  { cat:"priere", nom:"Réveil / horloge adhan", lienARemplacer:"https://link.amazon/A0gI0p9Hi", desc:"Horaires de prière automatiques et appel à la prière.", recherche:"horloge adhan murale heures de prière", badge:"Idée cadeau" },
+  { cat:"priere", nom:"Réveil / horloge adhan", titre:"Horloge Azan CF-19", lien:"https://link.amazon/B0b6iCXAX", desc:"Adhan automatique cinq fois par jour, avec 5 voix au choix.", recherche:"horloge adhan murale heures de prière", badge:"Idée cadeau" },
   { cat:"priere", nom:"Chapelet (misbaha) 99 perles", titre:"Tasbih en bois de santal, 99 perles", lien:"https://link.amazon/B01eF5KQf", desc:"Perles de 8 mm en bois de santal au parfum délicat, un classique intemporel.", recherche:"chapelet musulman 99 perles misbaha" },
 
   { cat:"coran", nom:"Coran arabe-français", titre:"Le Saint Coran arabe-français-phonétique", lien:"https://link.amazon/B0fn2eqzQ", desc:"Texte arabe, traduction française et phonétique côte à côte, parfait pour débuter.", recherche:"coran arabe français phonétique", badge:"Essentiel" },
@@ -65,7 +65,7 @@ const PRODUITS = [
   { cat:"mode", nom:"Sous-hijab (bonnet)", titre:"Bonnets sous-hijab (lot de 3)", lien:"https://link.amazon/B0gEP6f2k", desc:"Extensibles et respirants, ils maintiennent le voile et les cheveux.", recherche:"sous hijab bonnet tube" },
 
   { cat:"parfums", nom:"Musc blanc (musk tahara)", titre:"Coffret musc tahara blanc et rose", lien:"https://link.amazon/B0a3GONeX", desc:"Huiles de parfum attar sans alcool, véganes, de Dubaï.", recherche:"musc tahara blanc sans alcool" },
-  { cat:"parfums", nom:"Parfum oud sans alcool", lienARemplacer:"https://link.amazon/B05uU7cS2", desc:"Huile parfumée orientale longue tenue.", recherche:"parfum oud huile sans alcool" },
+  { cat:"parfums", nom:"Parfum oud sans alcool", titre:"Désodorisant voiture Black Oud", lien:"https://link.amazon/B05uU7cS2", desc:"Diffuseur de parfum oud à suspendre, sans alcool et longue durée.", recherche:"parfum oud huile sans alcool" },
   { cat:"parfums", nom:"Siwak naturel", titre:"Miswak naturel Blissany (lot de 5)", lien:"https://link.amazon/B0cdE2sOr", desc:"Le bâton d'hygiène dentaire de la Sunna.", recherche:"siwak miswak naturel" },
   { cat:"parfums", nom:"Huile de nigelle bio", titre:"Huile de nigelle bio pressée à froid", lien:"https://link.amazon/B0bQnEK0M", desc:"Habba sawda biologique, pressée à froid.", recherche:"huile de nigelle bio pressée à froid", badge:"Bio" },
 
@@ -75,7 +75,7 @@ const PRODUITS = [
   { cat:"bakhour", nom:"Bakhour au bois d'oud", titre:"Bakhour Dukhni Sheeba, oud yéménite", lien:"https://link.amazon/B0ew3YoyA", desc:"Notes boisées, chaudes et profondes : le grand classique.", recherche:"bakhour oud" , badge:"Populaire" },
   { cat:"bakhour", nom:"Copeaux de bois d'oud (agarwood)", titre:"Bâtons d'encens oud (plus de 40)", lien:"https://link.amazon/B0h5bN5Jf", desc:"Bois d'agar d'Assam en bâtons épais, qui brûlent sans charbon.", recherche:"bois d'oud copeaux agarwood à brûler" },
   { cat:"bakhour", nom:"Bakhour émirati (dukhoon)", titre:"Bakhour Dukhni Oud Al Khaleeji", lien:"https://link.amazon/B01Ts8tbV", desc:"Mélange parfumé du Golfe, un joli cadeau.", recherche:"bakhour dukhoon emirati" },
-  { cat:"bakhour", nom:"Brûleur électrique (mabkhara)", lienARemplacer:"https://link.amazon/B0g0VanZ6", desc:"Sans charbon ni fumée noire, idéal en appartement.", recherche:"brûleur bakhour mabkhara électrique", badge:"Pratique" },
-  { cat:"bakhour", nom:"Mabkhara traditionnelle", lienARemplacer:"https://link.amazon/B040NO5iO", desc:"Brûleur décoratif en métal doré ou céramique.", recherche:"mabkhara brûleur encens traditionnel arabe" },
+  { cat:"bakhour", nom:"Brûleur électrique (mabkhara)", titre:"Brûleur d'encens traditionnel en bois", lien:"https://link.amazon/B0g0VanZ6", desc:"Fait main, avec récupérateur de cendres, pour bâtons et cônes d'encens.", recherche:"brûleur bakhour mabkhara électrique", badge:"Pratique" },
+  { cat:"bakhour", nom:"Mabkhara traditionnelle", titre:"Porte-encens en bois et verre", lien:"https://link.amazon/B040NO5iO", desc:"Pour bâtons d'encens, avec récupérateur de cendres en verre et brosse.", recherche:"mabkhara brûleur encens traditionnel arabe" },
   { cat:"bakhour", nom:"Charbons pour bakhour", titre:"Charbons de coco naturels (30 pastilles)", lien:"https://link.amazon/A0aJ7hBWv", desc:"Pastilles plates de 15 mm pour brûleur traditionnel.", recherche:"charbon pastille encens bakhour" }
 ];
