@@ -9,7 +9,7 @@ const SITE = {
   url: "https://barakaselection.ca",
   tagAmazon: "ideescadeau0b-20",     // identifiant Amazon Partenaires
   domaineAmazon: "www.amazon.ca",
-  email: "contact@barakaselection.ca",       // à remplacer
+  email: "contact@barakaselection.ca",
   // Code de vérification Google Search Console (balise meta), à coller ici quand tu l'as
   googleVerification: ""
 };
