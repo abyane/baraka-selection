@@ -38,7 +38,7 @@ const abs = (lg, f) => SITE.url + "/" + L[lg].dir + (f === "index.html" ? "" : f
 const catLg = (c, lg) => lg === "en" ? { ...c, ...CATEGORIES_EN[c.id] } : c;
 const cat = (id, lg) => catLg(CATEGORIES.find(c => c.id === id), lg);
 function prodLg(p, lg) {
-  if (lg !== "en") return p;
+  if (lg !== "en") return p.titre ? { ...p, nom: p.titre } : p;
   const tr = PRODUITS_EN[p.nom];
   return { ...p, nom: tr ? tr[0] : p.nom, desc: tr ? tr[1] : p.desc, badge: p.badge ? (BADGES_EN[p.badge] || p.badge) : "" };
 }
