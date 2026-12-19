@@ -68,12 +68,13 @@ const pair = {};
 for (const a of ARTICLES.en) if (a.fr) { pair["fr:" + a.fr] = a.fichier; pair["en:" + a.fichier] = a.fr; }
 
 /* ---------- Gabarits ---------- */
+const slugProd = n => n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 function carte(p0, lg, plus) {
   const p = prodLg(p0, lg), c = cat(p0.cat, lg);
   return `<article class="carte" data-cat="${p0.cat}"${plus ? " data-plus hidden" : ""} data-texte="${esc((p.nom + " " + p.desc + " " + c.nom).toLowerCase())}">
   <div class="vis" aria-hidden="true">${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}<img src="${L[lg].base || ""}assets/ill/${p0.cat}.svg" alt="" width="110" height="110" loading="lazy"></div>
   <div class="corps"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>
-  <a class="btn" href="${esc(lienAmazon(p0, lg))}" target="_blank" rel="nofollow sponsored noopener">${L[lg].t.voir}</a></div>
+  <a class="btn" href="${esc(lienAmazon(p0, lg))}" target="_blank" rel="nofollow sponsored noopener" data-goatcounter-click="amazon-${slugProd(p0.nom)}" data-goatcounter-title="${esc(prodLg(p0, "fr").nom)}">${L[lg].t.voir}</a></div>
 </article>`;
 }
 const grille = (liste, lg, vedette) => `<div class="grille">${liste.map(p => carte(p, lg, vedette && !p.badge)).join("\n")}</div>`;
@@ -152,7 +153,7 @@ ${corps}
 <p class="divulg">${t.divulg}</p>
 <p><a href="${L[lg].apropos}">${L[lg].aproposNom}</a> · <a href="${L[lg].legal}">${t.mentions}</a> · ${t.contact} : ${esc(SITE.email)} · © ${new Date().getFullYear()} ${esc(SITE.nom)} · <a href="${hrefAutre}" lang="${L[autre].html}">${t.langue}</a></p>
 </div></footer>
-<script src="${base}assets/site.js" defer></script>
+<script src="${base}assets/site.js" defer></script>${SITE.goatcounter ? `\n<script data-goatcounter="https://${SITE.goatcounter}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>` : ""}
 </body>
 </html>`;
 }
@@ -194,7 +195,7 @@ const TX = {
 <h2>Hébergement</h2><p>Cloudflare Pages, Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis.</p>
 <h2>Affiliation Amazon</h2><p>En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises. Les liens « Voir sur Amazon.ca » sont des liens affiliés : ils ne changent pas le prix que vous payez. Amazon et le logo Amazon sont des marques de commerce d'Amazon.com, Inc. ou de ses sociétés affiliées.</p>
 <h2>Prix et disponibilité</h2><p>Les prix et la disponibilité des produits sont fixés par Amazon.ca et peuvent changer à tout moment. Seules les informations affichées sur Amazon.ca au moment de l'achat font foi.</p>
-<h2>Données personnelles</h2><p>Ce site ne collecte aucune donnée personnelle et ne dépose aucun cookie. En cliquant sur un lien Amazon, vous êtes redirigé vers Amazon.ca, qui peut déposer ses propres cookies selon sa politique de confidentialité.</p>`
+<h2>Données personnelles</h2><p>Ce site ne collecte aucune donnée personnelle et ne dépose aucun cookie. Nous mesurons les visites et les clics de façon anonyme avec GoatCounter, qui ne conserve aucune donnée personnelle et n'utilise aucun cookie. En cliquant sur un lien Amazon, vous êtes redirigé vers Amazon.ca, qui peut déposer ses propres cookies selon sa politique de confidentialité.</p>`
   },
   en: {
     accueilTitre: `${SITE.nom} | Prayer rugs, bakhoor, Quran and Eid gifts in Canada`, desc: SITE_EN.description,
@@ -231,7 +232,7 @@ const TX = {
 <h2>Hosting</h2><p>Cloudflare Pages, Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA.</p>
 <h2>Amazon affiliate disclosure</h2><p>As an Amazon Associate, we earn from qualifying purchases. The "View on Amazon.ca" links are affiliate links: they do not change the price you pay. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
 <h2>Prices and availability</h2><p>Product prices and availability are set by Amazon.ca and may change at any time. Only the information shown on Amazon.ca at the time of purchase applies.</p>
-<h2>Personal data</h2><p>This site does not collect any personal data and sets no cookies. When you click an Amazon link, you are taken to Amazon.ca, which may set its own cookies under its privacy policy.</p>`
+<h2>Personal data</h2><p>This site does not collect any personal data and sets no cookies. We measure visits and clicks anonymously with GoatCounter, which stores no personal data and uses no cookies. When you click an Amazon link, you are taken to Amazon.ca, which may set its own cookies under its privacy policy.</p>`
   }
 };
 

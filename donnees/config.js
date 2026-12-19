@@ -11,5 +11,6 @@ const SITE = {
   domaineAmazon: "www.amazon.ca",
   email: "contact@barakaselection.ca",
   // Code de vérification Google Search Console (balise meta), à coller ici quand tu l'as
-  googleVerification: ""
+  googleVerification: "",
+  goatcounter: "barakaselection"   // compte GoatCounter : statistiques sans cookies + clics vers Amazon
 };
