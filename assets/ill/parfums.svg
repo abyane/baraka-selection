@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><linearGradient id="au" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="170" y2="180"><stop offset="0" stop-color="#f3dc8a"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#9c7a1e"/></linearGradient></defs>
+<g fill="none" stroke="url(#au)" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="100.0,6.0 127.5,33.6 166.5,33.5 166.4,72.5 194.0,100.0 166.4,127.5 166.5,166.5 127.5,166.4 100.0,194.0 72.5,166.4 33.5,166.5 33.6,127.5 6.0,100.0 33.6,72.5 33.5,33.5 72.5,33.6" stroke-width="1.5" opacity=".22"/>
+<path d="M100,24 Q114,40 100,58 Q86,40 100,24 Z" stroke-width="4"/>
+<rect x="90" y="58" width="20" height="10" rx="2" stroke-width="4"/>
+<path d="M94,68 V84 M106,68 V84" stroke-width="4"/>
+<path d="M94,84 Q56,94 56,128 Q56,166 100,170 Q144,166 144,128 Q144,94 106,84" stroke-width="5"/>
+<path d="M66,128 H134 M100,94 V166" stroke-width="1.6" opacity=".6"/>
+<polygon points="100.0,111.0 105.0,116.0 112.0,116.0 112.0,123.0 117.0,128.0 112.0,133.0 112.0,140.0 105.0,140.0 100.0,145.0 95.0,140.0 88.0,140.0 88.0,133.0 83.0,128.0 88.0,123.0 88.0,116.0 95.0,116.0" stroke-width="2.5"/>
+<polygon points="100.0,122.0 101.1,125.2 104.2,123.8 102.8,126.9 106.0,128.0 102.8,129.1 104.2,132.2 101.1,130.8 100.0,134.0 98.9,130.8 95.8,132.2 97.2,129.1 94.0,128.0 97.2,126.9 95.8,123.8 98.9,125.2" fill="url(#au)" stroke="none"/>
+<path d="M150,60 Q156,70 150,76 Q144,70 150,60 Z" fill="url(#au)" stroke="none" opacity=".85"/>
+<path d="M160,86 Q164,92 160,96 Q156,92 160,86 Z" fill="url(#au)" stroke="none" opacity=".6"/>
+</g></svg>
