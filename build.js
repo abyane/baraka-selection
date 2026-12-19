@@ -68,15 +68,15 @@ const pair = {};
 for (const a of ARTICLES.en) if (a.fr) { pair["fr:" + a.fr] = a.fichier; pair["en:" + a.fichier] = a.fr; }
 
 /* ---------- Gabarits ---------- */
-function carte(p0, lg) {
+function carte(p0, lg, plus) {
   const p = prodLg(p0, lg), c = cat(p0.cat, lg);
-  return `<article class="carte" data-cat="${p0.cat}" data-texte="${esc((p.nom + " " + p.desc + " " + c.nom).toLowerCase())}">
+  return `<article class="carte" data-cat="${p0.cat}"${plus ? " data-plus hidden" : ""} data-texte="${esc((p.nom + " " + p.desc + " " + c.nom).toLowerCase())}">
   <div class="vis" aria-hidden="true">${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}<img src="${L[lg].base || ""}assets/ill/${p0.cat}.svg" alt="" width="110" height="110" loading="lazy"></div>
   <div class="corps"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>
   <a class="btn" href="${esc(lienAmazon(p0, lg))}" target="_blank" rel="nofollow sponsored noopener">${L[lg].t.voir}</a></div>
 </article>`;
 }
-const grille = (liste, lg) => `<div class="grille">${liste.map(p => carte(p, lg)).join("\n")}</div>`;
+const grille = (liste, lg, vedette) => `<div class="grille">${liste.map(p => carte(p, lg, vedette && !p.badge)).join("\n")}</div>`;
 
 // [[produits cats=priere,coran max=3]]  ou  [[produits noms="Nom français 1|Nom français 2"]] (noms français dans les deux langues)
 function blocsProduits(html, lg) {
@@ -164,7 +164,7 @@ const TX = {
     h1: "Produits islamiques sélectionnés pour vous, livrés partout au Canada",
     heroP: "Tapis de prière, Corans, bakhour, décoration du Ramadan, cadeaux de l'Aïd, mode pudique : nous repérons sur Amazon.ca les articles les mieux notés pour vous faire gagner du temps.",
     decouvrir: "Découvrir la sélection", lireGuides: "Lire nos guides", nosCats: "Nos catégories", nosCatsP: "Choisissez un univers pour voir toute la sélection.",
-    toute: "Toute la sélection", nb: n => `${n} produits, livraison et retours gérés par Amazon.ca.`, rech: "Rechercher un produit", ph: "Rechercher : tapis, coran, bakhour, hijab…",
+    toute: "Toute la sélection", vedette: "Nos coups de cœur", voirTout: n => `Voir les ${n} produits`, nb: n => `${n} produits, livraison et retours gérés par Amazon.ca.`, rech: "Rechercher un produit", ph: "Rechercher : tapis, coran, bakhour, hijab…",
     vide: "Aucun produit trouvé.", nosGuides: "Nos guides d'achat", nosGuidesP: "Des conseils honnêtes pour bien choisir.",
     pourquoi: "Pourquoi Baraka Sélection ?",
     apropos: `<p>Trouver un beau tapis de prière, un bakhour de qualité ou un Coran adapté à un enfant n'est pas toujours simple au Canada : les boutiques spécialisées sont rares hors de Montréal, Toronto ou Ottawa, et Amazon propose des milliers d'articles de qualité très inégale. Baraka Sélection fait le tri pour vous. Nous regroupons les produits les plus appréciés des acheteurs, par thème, avec des guides pour comprendre ce qui fait la différence.</p>
@@ -184,7 +184,7 @@ const TX = {
     h1: "Islamic products hand-picked for you, delivered across Canada",
     heroP: "Prayer rugs, Qurans, bakhoor, Ramadan decor, Eid gifts and modest fashion: we find the best-rated items on Amazon.ca to save you time.",
     decouvrir: "Browse the selection", lireGuides: "Read our guides", nosCats: "Our categories", nosCatsP: "Pick a category to see the full selection.",
-    toute: "The full selection", nb: n => `${n} products, shipping and returns handled by Amazon.ca.`, rech: "Search for a product", ph: "Search: prayer rug, Quran, bakhoor, hijab…",
+    toute: "The full selection", vedette: "Our top picks", voirTout: n => `See all ${n} products`, nb: n => `${n} products, shipping and returns handled by Amazon.ca.`, rech: "Search for a product", ph: "Search: prayer rug, Quran, bakhoor, hijab…",
     vide: "No products found.", nosGuides: "Our buying guides", nosGuidesP: "Honest advice to help you choose.",
     pourquoi: "Why Baraka Sélection?",
     apropos: `<p>Finding a beautiful prayer rug, quality bakhoor or the right Quran for a child isn't always easy in Canada: specialised shops are rare outside Toronto, Montreal or Ottawa, and Amazon lists thousands of items of very uneven quality. Baraka Sélection does the sorting for you. We gather the products buyers love most, by theme, with guides that explain what makes the difference.</p>
@@ -218,9 +218,10 @@ for (const lg of ["fr", "en"]) {
 <main class="wrap">
 <section><h2>${x.nosCats}</h2><p class="sous">${x.nosCatsP}</p>
 <div class="cats">${C.map(c => `<a class="cat" href="${c.slug}.html"><span class="ic" aria-hidden="true"><img src="${L[lg].base || ""}assets/ill/${c.id}.svg" alt="" width="64" height="64" loading="lazy"></span><b>${esc(c.nom)}</b><small>${esc(c.texte)}</small></a>`).join("")}</div></section>
-<section id="produits"><h2>${x.toute}</h2><p class="sous">${x.nb(PRODUITS.length)}</p>
+<section id="produits"><h2>${x.vedette}</h2><p class="sous">${x.nb(PRODUITS.length)}</p>
 <div class="filtres"><label class="sr" for="q">${x.rech}</label><input id="q" type="search" placeholder="${x.ph}"></div>
-${grille(PRODUITS, lg)}<p class="vide" id="vide" hidden>${x.vide}</p></section>
+${grille(PRODUITS, lg, true)}<p class="vide" id="vide" hidden>${x.vide}</p>
+<p class="voir-tout"><button class="btn sec" id="tout" type="button">${x.voirTout(PRODUITS.length)}</button></p></section>
 <section><h2>${x.nosGuides}</h2><p class="sous">${x.nosGuidesP}</p>
 <div class="guides">${ARTICLES[lg].map(a => `<a class="guide" href="${a.fichier}"><h3>${esc(a.titre)}</h3><p>${esc(a.description)}</p><span>${t.lire}</span></a>`).join("")}</div></section>
 <section class="apropos"><h2>${x.pourquoi}</h2>${x.apropos}</section>
