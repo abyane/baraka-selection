@@ -95,3 +95,6 @@ nav a.langue{border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding
  footer{padding:22px 0;font-size:.85rem}.pied-cols{gap:14px}
  .pied-cols ul{display:flex;flex-wrap:wrap;gap:4px 14px}.pied-cols li{margin:0}
 }
+/* Page À propos */
+.bismillah{font-style:italic;color:var(--vert);font-weight:600}
+.baraka{margin-top:28px;padding:16px 20px;border-left:4px solid var(--or);background:#fff8e1;border-radius:8px;font-style:italic}

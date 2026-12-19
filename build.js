@@ -18,13 +18,13 @@ const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").re
 
 /* ---------- Langues ---------- */
 const L = {
-  fr: { dir: "", html: "fr-CA", og: "fr_CA", base: "", autre: "en", code: "EN", cadeaux: "cadeaux-aid.html", legal: "mentions-legales.html",
+  fr: { dir: "", html: "fr-CA", og: "fr_CA", base: "", autre: "en", code: "EN", cadeaux: "cadeaux-aid.html", legal: "mentions-legales.html", apropos: "a-propos.html", aproposNom: "À propos",
     t: { produits: "Produits", guides: "Guides", cadeaux: "Cadeaux Aïd", voir: "Voir sur Amazon.ca", accueil: "Accueil",
       cats: "Catégories", divulg: "En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises. Les prix et la disponibilité sont ceux affichés sur Amazon.ca au moment de l'achat.",
       livraison: "Livraison et retours assurés par Amazon.ca, partout au Canada.", mentions: "Mentions légales et confidentialité", contact: "Contact",
       ariane: "Fil d'Ariane", menu: "Menu principal", majLe: "Mis à jour le", affil: "Contient des liens affiliés Amazon.ca", aLire: "À lire aussi",
       guidesLies: "Guides pour bien choisir", autresCats: "Autres catégories", lire: "Lire le guide →", langue: "English version", langueLabel: "Read in English" } },
-  en: { dir: "en/", html: "en-CA", og: "en_CA", base: "../", autre: "fr", code: "FR", cadeaux: "eid-gift-ideas.html", legal: "legal-notice.html",
+  en: { dir: "en/", html: "en-CA", og: "en_CA", base: "../", autre: "fr", code: "FR", cadeaux: "eid-gift-ideas.html", legal: "legal-notice.html", apropos: "about-us.html", aproposNom: "About us",
     t: { produits: "Products", guides: "Guides", cadeaux: "Eid gifts", voir: "View on Amazon.ca", accueil: "Home",
       cats: "Categories", divulg: "As an Amazon Associate, we earn from qualifying purchases. Prices and availability are those shown on Amazon.ca at the time of purchase.",
       livraison: "Shipping and returns handled by Amazon.ca, across Canada.", mentions: "Legal notice and privacy", contact: "Contact",
@@ -150,7 +150,7 @@ ${corps}
 <div><strong>${t.guides}</strong><ul>${ARTICLES[lg].slice(0, 7).map(a => `<li><a href="${a.fichier}">${esc(a.court || a.titre)}</a></li>`).join("")}</ul></div>
 </div>
 <p class="divulg">${t.divulg}</p>
-<p><a href="${L[lg].legal}">${t.mentions}</a> · ${t.contact} : ${esc(SITE.email)} · © ${new Date().getFullYear()} ${esc(SITE.nom)} · <a href="${hrefAutre}" lang="${L[autre].html}">${t.langue}</a></p>
+<p><a href="${L[lg].apropos}">${L[lg].aproposNom}</a> · <a href="${L[lg].legal}">${t.mentions}</a> · ${t.contact} : ${esc(SITE.email)} · © ${new Date().getFullYear()} ${esc(SITE.nom)} · <a href="${hrefAutre}" lang="${L[autre].html}">${t.langue}</a></p>
 </div></footer>
 <script src="${base}assets/site.js" defer></script>
 </body>
@@ -172,8 +172,25 @@ const TX = {
     guidesTitre: `Guides d'achat : tapis de prière, bakhour, Coran, Aïd | ${SITE.nom}`,
     guidesDesc: "Tous nos guides d'achat et conseils pour bien choisir vos produits islamiques au Canada : tapis de prière, bakhour, Coran pour enfant, cadeaux de l'Aïd, Ramadan.",
     guidesH1: "Nos guides d'achat", guidesIntro: "Des conseils concrets pour bien choisir, que vous prépariez le Ramadan, cherchiez un cadeau pour l'Aïd ou découvriez le bakhour.",
+    aproposTitre: "À propos de Baraka Sélection : qui sommes-nous ?",
+    aproposDesc: "Une petite équipe de Montréal qui sélectionne sur Amazon.ca des produits islamiques fiables pour la communauté musulmane du Canada.",
+    aproposH1: "À propos de Baraka Sélection",
+    aproposCorps: `<p class="bismillah">Bismillah ar-Rahman ar-Rahim.</p>
+<p>Nous sommes une petite équipe musulmane de Montréal qui a créé Baraka Sélection pour une raison simple : nous ne trouvions pas facilement ce dont nos familles avaient besoin.</p>
+<h2>Pourquoi ce site ?</h2>
+<p>Au Canada, les boutiques islamiques sont rares en dehors de quelques quartiers, et sur Amazon, les bons produits côtoient beaucoup d'articles décevants. Nous avons nous-mêmes été déçus par des achats en ligne. Chaque Ramadan et chaque Aïd, il fallait chercher longtemps pour offrir quelque chose de beau à nos proches.</p>
+<p>Nous avons donc voulu un seul endroit, simple, qui réunit tout ce qui accompagne la vie d'un foyer musulman : la prière, le Coran, le Ramadan, les enfants, la mode pudique, les parfums, la décoration et le bakhour.</p>
+<h2>Comment nous choisissons les produits</h2>
+<ul>
+<li>Une note d'au moins 4,3 étoiles, avec de nombreux avis.</li>
+<li>Un vendeur fiable : vendu ou expédié par Amazon de préférence.</li>
+<li>La lecture des avis négatifs récents, pour repérer les défauts et les contrefaçons.</li>
+<li>Une livraison rapide partout au Canada, avec les retours gérés par Amazon.ca.</li>
+</ul>
+<p>Nous ne vendons rien nous-mêmes. Lorsque vous achetez par nos liens, Amazon nous verse une petite commission, sans aucun coût supplémentaire pour vous. Cela nous permet de faire vivre le site.</p>
+<p class="baraka">Nous demandons à Allah de mettre la baraka dans chaque foyer qui nous fait confiance, dans vos prières, vos repas partagés et vos moments en famille.</p>`,
     legalTitre: "Mentions légales et confidentialité",
-    legalCorps: `<h2>Éditeur</h2><p>${esc(SITE.nom)}, site exploité depuis l'Ontario (Canada). Contact : ${esc(SITE.email)}.</p>
+    legalCorps: `<h2>Éditeur</h2><p>${esc(SITE.nom)}, site exploité depuis Montréal (Québec, Canada). Contact : ${esc(SITE.email)}.</p>
 <h2>Hébergement</h2><p>Cloudflare Pages, Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis.</p>
 <h2>Affiliation Amazon</h2><p>En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises. Les liens « Voir sur Amazon.ca » sont des liens affiliés : ils ne changent pas le prix que vous payez. Amazon et le logo Amazon sont des marques de commerce d'Amazon.com, Inc. ou de ses sociétés affiliées.</p>
 <h2>Prix et disponibilité</h2><p>Les prix et la disponibilité des produits sont fixés par Amazon.ca et peuvent changer à tout moment. Seules les informations affichées sur Amazon.ca au moment de l'achat font foi.</p>
@@ -192,8 +209,25 @@ const TX = {
     guidesTitre: `Buying guides: prayer rugs, bakhoor, Quran, Eid | ${SITE.nom}`,
     guidesDesc: "All our buying guides and tips to choose Islamic products in Canada: prayer rugs, bakhoor, Quran for kids, Eid gifts, Ramadan.",
     guidesH1: "Our buying guides", guidesIntro: "Practical advice to help you choose, whether you are getting ready for Ramadan, looking for an Eid gift or discovering bakhoor.",
+    aproposTitre: "About Baraka Sélection: who we are",
+    aproposDesc: "A small team from Montreal selecting reliable Islamic products on Amazon.ca for the Muslim community in Canada.",
+    aproposH1: "About Baraka Sélection",
+    aproposCorps: `<p class="bismillah">Bismillah ar-Rahman ar-Rahim.</p>
+<p>We are a small Muslim team from Montreal who created Baraka Sélection for a simple reason: we could not easily find what our families needed.</p>
+<h2>Why this site?</h2>
+<p>In Canada, Islamic shops are rare outside a few neighbourhoods, and on Amazon good products sit next to many disappointing ones. We have been let down by online purchases ourselves. Every Ramadan and every Eid, it took a long search to give our loved ones something beautiful.</p>
+<p>So we wanted one simple place that brings together everything for a Muslim home: prayer, the Quran, Ramadan, kids, modest fashion, fragrances, home decor and bakhoor.</p>
+<h2>How we choose products</h2>
+<ul>
+<li>A rating of at least 4.3 stars, with many reviews.</li>
+<li>A reliable seller: sold or shipped by Amazon whenever possible.</li>
+<li>A close read of recent negative reviews, to spot defects and counterfeits.</li>
+<li>Fast delivery across Canada, with returns handled by Amazon.ca.</li>
+</ul>
+<p>We do not sell anything ourselves. When you buy through our links, Amazon pays us a small commission at no extra cost to you. That is what keeps the site running.</p>
+<p class="baraka">We ask Allah to place baraka in every home that trusts us: in your prayers, your shared meals and your family moments.</p>`,
     legalTitre: "Legal notice and privacy",
-    legalCorps: `<h2>Publisher</h2><p>${esc(SITE.nom)}, a website run from Ontario, Canada. Contact: ${esc(SITE.email)}.</p>
+    legalCorps: `<h2>Publisher</h2><p>${esc(SITE.nom)}, a website run from Montreal, Quebec, Canada. Contact: ${esc(SITE.email)}.</p>
 <h2>Hosting</h2><p>Cloudflare Pages, Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA.</p>
 <h2>Amazon affiliate disclosure</h2><p>As an Amazon Associate, we earn from qualifying purchases. The "View on Amazon.ca" links are affiliate links: they do not change the price you pay. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
 <h2>Prices and availability</h2><p>Product prices and availability are set by Amazon.ca and may change at any time. Only the information shown on Amazon.ca at the time of purchase applies.</p>
@@ -224,7 +258,7 @@ ${grille(PRODUITS, lg, true)}<p class="vide" id="vide" hidden>${x.vide}</p>
 <p class="voir-tout"><button class="btn sec" id="tout" type="button">${x.voirTout(PRODUITS.length)}</button></p></section>
 <section><h2>${x.nosGuides}</h2><p class="sous">${x.nosGuidesP}</p>
 <div class="guides">${ARTICLES[lg].map(a => `<a class="guide" href="${a.fichier}"><h3>${esc(a.titre)}</h3><p>${esc(a.description)}</p><span>${t.lire}</span></a>`).join("")}</div></section>
-<section class="apropos"><h2>${x.pourquoi}</h2>${x.apropos}</section>
+<section class="apropos"><h2>${x.pourquoi}</h2>${x.apropos}<p><a href="${L[lg].apropos}">${L[lg].aproposNom} →</a></p></section>
 </main>` });
 
   for (const c of C) {
@@ -268,6 +302,11 @@ ${blocsProduits(ar.corps, lg)}
 <div class="guides">${ARTICLES[lg].map(y => `<a class="guide" href="${y.fichier}"><h2>${esc(y.titre)}</h2><p>${esc(y.description)}</p><span>${t.lire}</span></a>`).join("")}</div></section></main>` });
   }
 
+  { const a = fil([{ nom: t.accueil, href: "index.html" }, { nom: L[lg].aproposNom, href: L[lg].apropos }], lg);
+    pages.push({ lg, fichier: L[lg].apropos, alt: L[autre].apropos, titre: `${x.aproposTitre}`, description: x.aproposDesc,
+      ld: [a.ld, { "@context": "https://schema.org", "@type": "AboutPage", name: x.aproposH1, url: abs(lg, L[lg].apropos), inLanguage: L[lg].html,
+        about: { "@type": "Organization", name: SITE.nom, url: SITE.url + "/", email: SITE.email, address: { "@type": "PostalAddress", addressLocality: "Montréal", addressRegion: "QC", addressCountry: "CA" } } }],
+      corps: `<main class="wrap"><section>${a.html}<div class="article"><h1>${x.aproposH1}</h1>${x.aproposCorps}</div></section></main>` }); }
   pages.push({ lg, fichier: L[lg].legal, alt: L[autre].legal, robots: "noindex,follow", titre: `${x.legalTitre} | ${SITE.nom}`, description: x.legalTitre,
     corps: `<main class="wrap"><section><div class="article"><h1>${x.legalTitre}</h1>${x.legalCorps}</div></section></main>` });
 }
