@@ -31,7 +31,8 @@ const L = {
       ariane: "Breadcrumb", menu: "Main menu", majLe: "Updated", affil: "Contains Amazon.ca affiliate links", aLire: "Read next",
       guidesLies: "Buying guides", autresCats: "Other categories", lire: "Read the guide →", langue: "Version française", langueLabel: "Lire en français" } }
 };
-const abs = (lg, f) => SITE.url + "/" + L[lg].dir + (f === "index.html" ? "" : f);
+// Adresses publiques sans « .html » : Cloudflare Pages sert /page pour page.html
+const abs = (lg, f) => SITE.url + "/" + L[lg].dir + (f === "index.html" ? "" : f.replace(/\.html$/, ""));
 
 /* ---------- Données traduites ---------- */
 const catLg = (c, lg) => lg === "en" ? { ...c, ...CATEGORIES_EN[c.id] } : c;
