@@ -182,7 +182,7 @@ const TX = {
 <p>Nous avons donc voulu un seul endroit, simple, qui réunit tout ce qui accompagne la vie d'un foyer musulman : la prière, le Coran, le Ramadan, les enfants, la mode pudique, les parfums, la décoration et le bakhour.</p>
 <h2>Comment nous choisissons les produits</h2>
 <ul>
-<li>Une note d'au moins 4,3 étoiles, avec de nombreux avis.</li>
+<li>Une note d'au moins 3 étoiles, avec de nombreux avis.</li>
 <li>Un vendeur fiable : vendu ou expédié par Amazon de préférence.</li>
 <li>La lecture des avis négatifs récents, pour repérer les défauts et les contrefaçons.</li>
 <li>Une livraison rapide partout au Canada, avec les retours gérés par Amazon.ca.</li>
@@ -219,7 +219,7 @@ const TX = {
 <p>So we wanted one simple place that brings together everything for a Muslim home: prayer, the Quran, Ramadan, kids, modest fashion, fragrances, home decor and bakhoor.</p>
 <h2>How we choose products</h2>
 <ul>
-<li>A rating of at least 4.3 stars, with many reviews.</li>
+<li>A rating of at least 3 stars, with many reviews.</li>
 <li>A reliable seller: sold or shipped by Amazon whenever possible.</li>
 <li>A close read of recent negative reviews, to spot defects and counterfeits.</li>
 <li>Fast delivery across Canada, with returns handled by Amazon.ca.</li>
