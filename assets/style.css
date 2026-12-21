@@ -98,3 +98,6 @@ nav a.langue{border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding
 /* Page À propos */
 .bismillah{font-style:italic;color:var(--vert);font-weight:600}
 .baraka{margin-top:28px;padding:16px 20px;border-left:4px solid var(--or);background:#fff8e1;border-radius:8px;font-style:italic}
+.epingle{margin:2rem auto;max-width:320px;text-align:center}
+.epingle img{width:100%;height:auto;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.epingle figcaption{font-size:.9rem;opacity:.75;margin-top:.5rem}
