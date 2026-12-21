@@ -238,6 +238,15 @@ const TX = {
 
 /* ---------- Pages ---------- */
 const pages = [];
+/* ---------- Épingles Pinterest (Baulo) : images affichées en bas des pages FR, pour « Enregistrer depuis l'URL » ---------- */
+const PINS = JSON.parse(fs.readFileSync(path.join(ROOT, "donnees/pinterest.json"), "utf8")).epingles;
+function epingles(fichier, lg) {
+  if (lg !== "fr") return "";
+  const l = PINS.filter(p => p.page === fichier && fs.existsSync(path.join(ROOT, "assets/pins", p.id + ".jpg")));
+  if (!l.length) return "";
+  return `<div class="epingles">${l.map(p => `<figure class="epingle"><img src="assets/pins/${p.id}.jpg" alt="${esc(p.alt || p.titre)}" data-pin-description="${esc(p.description)}" width="500" height="750" loading="lazy"></figure>`).join("")}<p class="epingles-txt">Gardez ces idées sur Pinterest</p></div>`;
+}
+
 for (const lg of ["fr", "en"]) {
   const x = TX[lg], t = L[lg].t, autre = L[lg].autre;
   const C = CATEGORIES.map(c => catLg(c, lg));
@@ -271,6 +280,7 @@ ${grille(PRODUITS, lg, true)}<p class="vide" id="vide" hidden>${x.vide}</p>
       corps: `<main class="wrap"><section>${a.html}
 <h1>${esc(c.titre)}</h1><p class="intro">${esc(c.intro)}</p>
 ${grille(PRODUITS.filter(p => p.cat === c.id), lg)}
+${epingles(f, lg)}
 ${guidesLies.length ? `<h2>${t.guidesLies}</h2><ul class="liste-guides">${guidesLies.map(g => `<li><a href="${g.fichier}">${esc(g.titre)}</a></li>`).join("")}</ul>` : ""}
 <h2>${t.autresCats}</h2><p class="autres">${C.filter(y => y !== c).map(y => `<a href="${y.slug}.html">${esc(y.nom)}</a>`).join(" · ")}</p>
 </section></main>` });
@@ -291,7 +301,7 @@ ${guidesLies.length ? `<h2>${t.guidesLies}</h2><ul class="liste-guides">${guides
 <h1>${esc(ar.titre)}</h1>
 <p class="meta">${t.majLe} ${dateTxt} · ${t.affil}</p>
 ${blocsProduits(ar.corps, lg)}
-${ar.epingle ? `<figure class="epingle"><img src="${L[lg].base || ""}assets/pins/${ar.epingle}" alt="${esc(ar.titre)}" data-pin-description="${esc(ar.description)}" width="500" height="750" loading="lazy"><figcaption>${lg === "fr" ? "Gardez ce guide sur Pinterest" : "Save this guide on Pinterest"}</figcaption></figure>` : ""}
+${epingles(ar.fichier, lg)}
 <aside class="a-lire"><h2>${t.aLire}</h2><ul>${autres.map(y => `<li><a href="${y.fichier}">${esc(y.titre)}</a></li>`).join("")}</ul></aside>
 </article></section></main>` });
   }
