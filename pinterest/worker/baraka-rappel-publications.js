@@ -1,6 +1,9 @@
 // Worker « baraka-rappel-publications » : rappel des séances (1 vendredi sur 2, 9 h Montréal)
-// + récap Pinterest de Baulo et récap Facebook de Faysal (chaque vendredi, 18 h Montréal). Adresse et horaires du rappel : variables du Worker.
+// + récap Pinterest de Baulo et récap Facebook de Faysal (chaque vendredi, 18 h Montréal)
+// + contrôle quotidien du site par Amin (amin.js, alerte seulement si problème, bulletin le vendredi). Adresse et horaires du rappel : variables du Worker.
 import { EmailMessage } from "cloudflare:email";
+import { controleAmin } from "./amin.js"; // Amin, l'agent Cloudflare (contrôle quotidien du site)
+const CRON_AMIN = "37 12 * * *"; // chaque jour, 7 h 37 (hiver) ou 8 h 37 (été) à Montréal
 const SRC = "https://raw.githubusercontent.com/abyane/baraka-selection/main/donnees/pinterest.json";
 const SITE = "https://barakaselection.ca";
 const enc = s => "=?UTF-8?B?" + btoa(String.fromCharCode(...new TextEncoder().encode(s))) + "?=";
@@ -99,6 +102,11 @@ const HEURE_RECAP = 18;
 export default {
   async scheduled(evt, env) {
     const { date, hour } = mtl(new Date(evt.scheduledTime));
+    if (evt.cron === CRON_AMIN) {
+      const vendredi = new Date(evt.scheduledTime).getUTCDay() === 5;
+      console.log(await controleAmin(env, date, vendredi));
+      return;
+    }
     if (hour === HEURE_RECAP) {
       const r = await Promise.allSettled([recap(env, date), recapFacebook(env, date)]);
       for (const x of r) if (x.status === "rejected") console.error(x.reason);
