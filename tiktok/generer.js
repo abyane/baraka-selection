@@ -19,14 +19,15 @@ const { spawn } = require("child_process");
 const { chromium } = require("playwright");
 
 const ROOT = path.join(__dirname, "..");
-const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, "donnees/tiktok.json"), "utf8"));
-const OUT_V = path.join(__dirname, "videos");
-const OUT_C = path.join(ROOT, "assets/tiktok");
+// Youba (YouTube) réutilise ce moteur : youtube/generer.js passe ses propres chemins par ces variables.
+const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, process.env.VIDEOS_DONNEES || "donnees/tiktok.json"), "utf8"));
+const OUT_V = process.env.VIDEOS_SORTIE ? path.join(ROOT, process.env.VIDEOS_SORTIE) : path.join(__dirname, "videos");
+const OUT_C = path.join(ROOT, process.env.VIDEOS_COUVERTURES || "assets/tiktok");
 const FPS = 30;
 const police = f => "data:font/woff2;base64," + fs.readFileSync(path.join(ROOT, "pinterest/polices", f)).toString("base64");
 const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const icone = n => n ? fs.readFileSync(path.join(ROOT, "assets/ill", n + ".svg"), "utf8") : "";
-const mots = s => esc(s).split(/\s+/).map(m => `<span class="m">${m}</span>`).join(" ");
+const mots = s => esc(s).split(/[ \t\n]+/).map(m => `<span class="m">${m}</span>`).join(" ");
 const taille = (t, paliers) => { for (const [n, px] of paliers) if (String(t).length > n) return px; return paliers[paliers.length - 1][1]; };
 const etoile = c => `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cpolygon points='70,35 80,60 105,70 80,80 70,105 60,80 35,70 60,60' fill='none' stroke='%23${c}' stroke-width='2'/%3E%3C/svg%3E")`;
 const DUREE = { accroche: 2600, point: 3300, liste: 5200, duel: 4200, compte: 3200, texte: 3400, citation: 4800, cta: 3200 };
