@@ -1,7 +1,8 @@
 // Cherif, la vigie des liens affiliés de Baraka Sélection (fiche : amazon/CHERIF.md).
-// Module du Worker « baraka-rappel-publications ». Chaque vendredi, les 4 crons du vendredi
-// (13 h, 14 h, 22 h et 23 h UTC) contrôlent chacun un quart des produits (limite de 50
-// sous-requêtes par exécution sur le plan gratuit). Le dernier envoie le rapport par e-mail.
+// Module du Worker « baraka-rappel-publications ». Toutes les 48 h (les jours impairs du mois,
+// heure de Montréal), les 4 crons de 13 h, 14 h, 22 h et 23 h UTC contrôlent chacun un quart
+// des produits (limite de 50 sous-requêtes par exécution sur le plan gratuit). Le dernier fait
+// le rapport : e-mail tout de suite s'il y a un lien à corriger, sinon un bilan par semaine.
 // Pour chaque lien SiteStripe (link.amazon/…) : il doit rediriger vers une fiche produit
 // amazon.ca, avec le tag ideescadeau0b-20, et toujours vers le même produit (ASIN) que la
 // référence enregistrée au premier passage. Si la fiche Amazon est lisible, Cherif vérifie
@@ -13,7 +14,10 @@ const NOM = "Cherif";
 const TAG = "ideescadeau0b-20";
 const SRC = "https://raw.githubusercontent.com/abyane/baraka-selection/main/donnees/produits.js";
 const SITE = "https://barakaselection.ca";
-export const CRONS_CHERIF = ["0 13 * * 5", "0 14 * * 5", "0 22 * * FRI", "0 23 * * FRI"]; // lots 0 à 3
+export const CRONS_CHERIF = ["0 13 * * *", "0 14 * * *", "0 22 * * *", "0 23 * * *"]; // lots 0 à 3
+// Jour de vigie : un jour sur deux (jours impairs du mois ; le 31 puis le 1er font exception).
+export const jourDeVigie = date => +date.slice(8, 10) % 2 === 1;
+const BILAN_JOURS = 6; // sans problème, un bilan par e-mail au plus tous les 6 jours
 const UA = { "User-Agent": "Mozilla/5.0 (compatible; cherif-baraka-selection; +https://barakaselection.ca)", "Accept-Language": "fr-CA,fr;q=0.9" };
 
 const enc = s => "=?UTF-8?B?" + btoa(String.fromCharCode(...new TextEncoder().encode(s))) + "?=";
@@ -147,7 +151,8 @@ async function envoyer(env, sujet, html) {
   await env.MAIL.send(new EmailMessage("contact@barakaselection.ca", env.DEST, raw));
 }
 
-// Rassemble les 4 lots du jour, garde le rapport pour la revue et envoie l'e-mail.
+// Rassemble les 4 lots du jour, garde le rapport pour la revue et envoie l'e-mail
+// (toujours s'il y a un lien à corriger, sinon seulement si le dernier bilan date de 6 jours ou plus).
 export async function rapportCherif(env, date) {
   const lots = await Promise.all([0, 1, 2, 3].map(n => env.CHERIF.get(`lot:${date}:${n}`, "json")));
   const R = lots.filter(Boolean).flatMap(l => l.resultats);
@@ -155,15 +160,17 @@ export async function rapportCherif(env, date) {
   const graves = R.filter(r => r.gravite === "grave"), attention = R.filter(r => r.gravite === "attention");
   const lisibles = R.filter(r => r.lisible).length, nouvelles = R.filter(r => r.nouvelleReference).length;
   await env.CHERIF.put("dernier-rapport", JSON.stringify({ date, graves, attention, ok: R.length - graves.length - attention.length, total: R.length, lisibles, manquants }));
+  const dernier = await env.CHERIF.get("dernier-envoi");
+  if (!graves.length && dernier && (Date.parse(date) - Date.parse(dernier)) / 86400000 < BILAN_JOURS) return "rien à signaler, pas d'e-mail";
   const table = l => `<table cellpadding="0" cellspacing="0">${l.map(ligne).join("")}</table>`;
   const titre = (t, c) => `<h2 style="font:600 18px Georgia,serif;color:${c};margin:22px 0 6px">${t}</h2>`;
   const intro = graves.length
-    ? `J'ai contrôlé <b>${R.length} liens affiliés</b> cette semaine : <b>${graves.length} à corriger</b>. Je les suspends sur le site (il renvoie vers une recherche Amazon avec ton identifiant, donc aucune vente perdue) et je te demanderai un nouveau lien SiteStripe dans le projet Claude.`
-    : `J'ai contrôlé <b>${R.length} liens affiliés</b> cette semaine : tous mènent au bon produit sur Amazon.ca, avec ton identifiant ${TAG}.`;
+    ? `J'ai contrôlé <b>${R.length} liens affiliés</b> ce ${esc(jourFr(date).split(" ")[0])} : <b>${graves.length} à corriger</b>. Je les suspends sur le site (il renvoie vers une recherche Amazon avec ton identifiant, donc aucune vente perdue) et je te demanderai un nouveau lien SiteStripe dans le projet Claude.`
+    : `J'ai contrôlé <b>${R.length} liens affiliés</b> (contrôle toutes les 48 h) : tous mènent au bon produit sur Amazon.ca, avec ton identifiant ${TAG}.`;
   const notes = [
     nouvelles ? `${nouvelles} lien(s) contrôlé(s) pour la première fois : j'ai enregistré leur produit comme référence.` : "",
     lisibles < R.length ? `Amazon m'a laissé lire ${lisibles} fiche(s) sur ${R.length} ; pour les autres, j'ai vérifié l'adresse (produit et identifiant), pas la disponibilité.` : "",
-    manquants.length ? `Lot(s) ${manquants.join(", ")} non exécuté(s) cette semaine : je les reprends vendredi prochain.` : ""
+    manquants.length ? `Lot(s) ${manquants.join(", ")} non exécuté(s) ce jour-là : je les reprends au prochain contrôle, dans 48 h.` : ""
   ].filter(Boolean).map(t => `<p style="font:13px/1.5 Georgia,serif;color:#6b6b6b">${esc(t)}</p>`).join("");
   const html = `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e4"><div style="max-width:600px;margin:0 auto;background:#fff;padding:28px 30px">
 <div style="background:#0c5544;color:#fbf6e9;padding:20px 24px;border-radius:10px;font:600 22px Georgia,serif">Baraka <span style="color:#e0bd5c">Sélection</span> · Liens Amazon<br><span style="font:14px Georgia,serif;color:#e9dfc4">Vigie du ${esc(jourFr(date))}</span></div>
@@ -175,5 +182,6 @@ ${notes}
 <p style="font:italic 14px Georgia,serif;color:#6b6b6b">${NOM}, la vigie des liens affiliés de Baraka Sélection</p></div></body></html>`;
   const sujet = graves.length ? `${NOM} · Liens Amazon : ${graves.length} à corriger` : `${NOM} · Liens Amazon : ${R.length} liens en ordre${attention.length ? `, ${attention.length} à surveiller` : ""}`;
   await envoyer(env, sujet, html);
+  await env.CHERIF.put("dernier-envoi", date);
   return sujet;
 }
