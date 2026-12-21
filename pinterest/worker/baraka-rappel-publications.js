@@ -1,8 +1,10 @@
 // Worker « baraka-rappel-publications » : rappel des séances (1 vendredi sur 2, 9 h Montréal)
 // + récaps de Baulo (Pinterest), Faysal (Facebook) et Takwa (TikTok) (chaque vendredi, 18 h Montréal)
-// + contrôle quotidien du site par Amin (amin.js, alerte seulement si problème, bulletin le vendredi). Adresse et horaires du rappel : variables du Worker.
+// + contrôle quotidien du site par Amin (amin.js, alerte seulement si problème, bulletin le vendredi)
+// + vigie des liens Amazon par Cherif (cherif.js, un quart des liens sur chacun des 4 crons du vendredi, rapport à 23 h UTC). Adresse et horaires du rappel : variables du Worker.
 import { EmailMessage } from "cloudflare:email";
 import { controleAmin } from "./amin.js"; // Amin, l'agent Cloudflare (contrôle quotidien du site)
+import { CRONS_CHERIF, lotCherif, rapportCherif } from "./cherif.js"; // Cherif, la vigie des liens affiliés (chaque vendredi)
 const CRON_AMIN = "37 12 * * *"; // chaque jour, 7 h 37 (hiver) ou 8 h 37 (été) à Montréal
 const SRC = "https://raw.githubusercontent.com/abyane/baraka-selection/main/donnees/pinterest.json";
 const SITE = "https://barakaselection.ca";
@@ -138,6 +140,18 @@ async function envoyer(env, dateTxt) {
 const HEURE_RECAP = 18;
 export default {
   async scheduled(evt, env) {
+    try { await taches(evt, env); } catch (e) { console.error(e); }
+    // Cherif passe après les autres tâches : s'il manque de temps, rappel et récaps sont déjà partis.
+    const lot = CRONS_CHERIF.indexOf(evt.cron);
+    if (lot >= 0 && env.CHERIF) {
+      const { date } = mtl(new Date(evt.scheduledTime));
+      await lotCherif(env, date, lot);
+      if (lot === 3) console.log(await rapportCherif(env, date));
+    }
+  },
+  async fetch() { return new Response("ok"); }
+};
+async function taches(evt, env) {
     const { date, hour } = mtl(new Date(evt.scheduledTime));
     if (evt.cron === CRON_AMIN) {
       const vendredi = new Date(evt.scheduledTime).getUTCDay() === 5;
@@ -153,6 +167,4 @@ export default {
     const jours = Math.round((Date.parse(date + "T00:00:00Z") - Date.parse(env.DEBUT + "T00:00:00Z")) / 86400000);
     if (jours < 0 || jours % 14 !== 0) return;
     await envoyer(env, date);
-  },
-  async fetch() { return new Response("ok"); }
-};
+}
