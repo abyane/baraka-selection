@@ -13,7 +13,7 @@ Compte Google créé avec contact@barakaselection.ca (choix d'Aby), chaîne « B
 - `youtube/chaine/` : bannière (2560 x 1440, zone sûre 1546 x 423 au centre) et photo de la chaîne (800 x 800), fabriquées par `node youtube/chaine/generer.js`.
 
 ## Ligne éditoriale
-- YouTube est un moteur de recherche : le titre dit ce que les gens tapent (« tapis de prière », « sourate Al-Kahf », « mabkhara »), moins de 70 caractères, terminé par #Shorts. Description : 1 à 2 phrases utiles, la référence du hadith ou du verset, le lien de la page du site (non cliquable dans un Short, mais copiable), puis la signature.
+- YouTube est un moteur de recherche : le titre dit ce que les gens tapent (« tapis de prière », « sourate Al-Kahf », « mabkhara »), moins de 70 caractères, terminé par #Shorts. Description : 1 à 2 phrases utiles, la référence du hadith ou du verset, « 👉 Le guide complet : lien sur la chaîne » (YouTube refuse les liens externes dans les descriptions tant que la chaîne n'est pas vérifiée par téléphone ; une fois vérifiée, mettre l'adresse de la page), puis la signature.
 - Ton : vouvoiement (la chaîne se veut une référence), chaleureux, phrases courtes. Jamais d'affirmation non vérifiée sur un produit. Versets et hadiths : sources sûres, avec la référence.
 - Les 2 premières secondes décident : accroche lisible sans le son, texte animé mot par mot.
 - Formats qui alternent : guide d'achat (3 critères), comparatif, duel (vote en commentaire, résultat la semaine suivante), rappel / sunna, vendredi (Jumu'a), idées cadeaux, Ramadan et Aïd. Jamais deux fois le même d'affilée, et sujets différents de ceux de Takwa la même semaine.
