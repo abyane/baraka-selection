@@ -28,3 +28,28 @@
 ## Chaque vendredi
 - Programmer les 7 jours suivants, garder au moins 14 jours de publications en réserve dans `facebook.json`.
 - Regarder les statistiques de la page (portée, réactions, clics) et refaire plus de ce qui marche.
+
+## Instagram (@barakaselection)
+- Mêmes publications que Facebook, aux mêmes heures, programmées depuis Business Suite (le compte doit être relié à la page dans Business Suite).
+- Bio : version courte (150 caractères max) de la bio Facebook. Jamais d'adresse postale sur le profil.
+- Suivis : seulement des comptes de la même niche (vie musulmane, mode pudique, parfums orientaux, livres, associations musulmanes du Canada). Quelques-uns par séance, jamais en masse (compte neuf).
+
+## Reels (Aby, 21/12 : un reel tous les deux jours, Facebook + Instagram)
+- `donnees/reels.json` : un reel = accroche, 3 points, appel à l'action, texte promo, graine de musique, visuel de la publication liée.
+- `reels/generer.js` : vidéo 1080 x 1920, 15 s, 30 i/s (`node reels/generer.js --tout`), dans `assets/reels/`.
+- `reels/musique.py` : musique originale sans droits, douce, sobre et orientale (oud en maqâm Hijaz, nappe, darbouka légère). Une graine différente par reel, pour ne jamais répéter le même morceau.
+- Programmation : Business Suite > Créer un reel, Facebook + Instagram, option « Partager dans la story Facebook » activée.
+
+## Stories (Aby, 21/12 : toute publication va aussi en story)
+- Visuel « Nouvelle publication » 1080 x 1920 par publication (`node reels/generer.js --stories`, dans `assets/stories/`).
+- Business Suite > Créer une story, Facebook + Instagram, programmée 5 minutes après la publication, avec le lien « balayer vers le haut » vers la page du site (lien visible sur Facebook seulement).
+
+## Gagner des abonnés au Canada
+1. **Mots-clics locaux** dans chaque texte : #MusulmansDuCanada, #Montréal, #Québec, #MuslimCanada, #Toronto selon le sujet, en plus de #BarakaSélection.
+2. **Lieu** : ajouter « Montréal, Québec » comme lieu sur les reels et publications Instagram quand l'outil le permet.
+3. **Heures de l'Est** : publier à l'heure de Montréal (19 h en semaine, midi le week-end, 9 h le vendredi), quand la communauté canadienne est en ligne.
+4. **Calendrier canadien** : Ramadan et Aïd vus d'ici (horaires de prière à Montréal, jeûne en hiver, iftars communautaires), livraison partout au Canada mise en avant.
+5. **Communauté locale** : suivre et commenter avec soin (sans pub) les comptes musulmans canadiens de la niche (mosquées, associations, créateurs montréalais), partager leurs événements en story quand c'est pertinent.
+6. **Collaborations** : proposer plus tard des publications en collaboration (« Collab » Instagram) avec de petits créateurs musulmans canadiens. Tout message envoyé au nom d'Aby lui est d'abord soumis.
+7. **Bilingue** : texte en français, avec une phrase en anglais de temps en temps pour toucher l'Ontario et l'Ouest, et le lien vers la version anglaise du site.
+8. **Mesurer** : chaque vendredi, regarder la part d'abonnés au Canada (statistiques Instagram et Facebook, villes) et garder ce qui marche.

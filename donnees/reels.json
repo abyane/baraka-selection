@@ -3,7 +3,7 @@
   "reels": [
     {
       "id": "reel-01-coin-priere",
-      "date": "2026-12-22", "heure": "17:30", "statut": "à publier", "musique": 11,
+      "date": "2026-12-22", "heure": "17:30", "statut": "programmé", "musique": 11,
       "visuel": "fb-08-coin-priere", "page": "decoration-islamique-maison.html",
       "accroche": { "sur": "COIN PRIÈRE", "grand": "3 détails qui changent tout" },
       "points": ["Un tapis épais et doux", "Une lumière tamisée", "Le Coran à portée de main"],
@@ -12,7 +12,7 @@
     },
     {
       "id": "reel-02-oud-musc",
-      "date": "2026-12-24", "heure": "17:30", "statut": "à publier", "musique": 22,
+      "date": "2026-12-24", "heure": "17:30", "statut": "programmé", "musique": 22,
       "visuel": "fb-03-duel-oud-musc", "page": "musc-parfum-oud-et-soins.html",
       "accroche": { "sur": "LE GRAND DÉBAT", "grand": "Oud ou musc ?" },
       "points": ["Oud : boisé, profond, envoûtant", "Musc : doux, propre, réconfortant", "Et vous, team oud ou team musc ?"],
@@ -21,7 +21,7 @@
     },
     {
       "id": "reel-03-bakhour",
-      "date": "2026-12-26", "heure": "11:30", "statut": "à publier", "musique": 33,
+      "date": "2026-12-26", "heure": "11:30", "statut": "programmé", "musique": 33,
       "visuel": "fb-05-saviez-bakhour", "page": "choisir-bakhour.html",
       "accroche": { "sur": "RITUEL", "grand": "Le bakhour, l'art de recevoir" },
       "points": ["On chauffe le charbon ou la mabkhara", "Quelques copeaux, pas plus", "On parfume la maison avant les invités"],
@@ -30,7 +30,7 @@
     },
     {
       "id": "reel-04-cadeaux",
-      "date": "2026-12-28", "heure": "17:30", "statut": "à publier", "musique": 44,
+      "date": "2026-12-28", "heure": "17:30", "statut": "programmé", "musique": 44,
       "visuel": "fb-07-cadeaux-qui", "page": "cadeaux-aid.html",
       "accroche": { "sur": "IDÉES CADEAUX", "grand": "Un cadeau qui a du sens" },
       "points": ["Pour maman : un coffret de musc", "Pour papa : l'horloge Azan", "Pour les petits : le stylo lecteur de Coran"],
@@ -39,7 +39,7 @@
     },
     {
       "id": "reel-05-tapis",
-      "date": "2026-12-30", "heure": "17:30", "statut": "à publier", "musique": 55,
+      "date": "2026-12-30", "heure": "17:30", "statut": "programmé", "musique": 55,
       "visuel": "fb-09-duel-tapis", "page": "meilleur-tapis-de-priere.html",
       "accroche": { "sur": "TAPIS DE PRIÈRE", "grand": "Velours ou rembourré ?" },
       "points": ["Velours turc : motifs et tradition", "Rembourré : le confort des genoux", "Notre comparatif vous aide à choisir"],
@@ -48,7 +48,7 @@
     },
     {
       "id": "reel-06-coran",
-      "date": "2027-01-01", "heure": "12:30", "statut": "à publier", "musique": 66,
+      "date": "2027-01-01", "heure": "12:30", "statut": "programmé", "musique": 66,
       "visuel": "fb-11-vedette-coran", "page": "coran-et-livres-islamiques.html",
       "accroche": { "sur": "RÉSOLUTION 2027", "grand": "Lire le Coran, pour de vrai" },
       "points": ["Le texte arabe", "La traduction française", "La phonétique, côte à côte"],
@@ -57,7 +57,7 @@
     },
     {
       "id": "reel-07-deco-ramadan",
-      "date": "2027-01-03", "heure": "17:30", "statut": "à publier", "musique": 77,
+      "date": "2027-01-03", "heure": "17:30", "statut": "programmé", "musique": 77,
       "visuel": "fb-13-compte-deco", "page": "decoration-ramadan-et-aid.html",
       "accroche": { "sur": "J-36 AVANT LE RAMADAN", "grand": "La maison se prépare" },
       "points": ["Guirlande lune et étoiles", "Lanternes et bannières", "Le calendrier du Ramadan des enfants"],
