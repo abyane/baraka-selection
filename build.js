@@ -291,6 +291,7 @@ ${guidesLies.length ? `<h2>${t.guidesLies}</h2><ul class="liste-guides">${guides
 <h1>${esc(ar.titre)}</h1>
 <p class="meta">${t.majLe} ${dateTxt} · ${t.affil}</p>
 ${blocsProduits(ar.corps, lg)}
+${ar.epingle ? `<figure class="epingle"><img src="${L[lg].base || ""}assets/pins/${ar.epingle}" alt="${esc(ar.titre)}" data-pin-description="${esc(ar.description)}" width="500" height="750" loading="lazy"><figcaption>${lg === "fr" ? "Gardez ce guide sur Pinterest" : "Save this guide on Pinterest"}</figcaption></figure>` : ""}
 <aside class="a-lire"><h2>${t.aLire}</h2><ul>${autres.map(y => `<li><a href="${y.fichier}">${esc(y.titre)}</a></li>`).join("")}</ul></aside>
 </article></section></main>` });
   }
