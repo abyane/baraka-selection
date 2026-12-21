@@ -33,7 +33,8 @@ const CATEGORIES = [
     intro: "Bakhour au oud, copeaux de bois d'agar, mélanges émiratis, brûleurs électriques ou traditionnels : tout pour parfumer la maison à l'orientale, comme dans le Golfe." }
 ];
 
-/* Chaque produit : nom, cat, desc, recherche (mots-clés Amazon), badge optionnel, asin optionnel */
+/* Chaque produit : nom, cat, desc, recherche (mots-clés Amazon), badge optionnel, asin optionnel,
+   lien (SiteStripe), lienSuspendu:"raison" optionnel (posé par Cherif quand le lien est cassé : le site renvoie vers la recherche) */
 const PRODUITS = [
   { cat:"priere", nom:"Tapis de prière rembourré", titre:"Tapis de prière épais et moelleux", lien:"https://link.amazon/A06O4B1Hb", desc:"Très rembourré, doux pour les genoux, livré avec un chapelet. Pour hommes et femmes.", recherche:"tapis de prière épais rembourré", badge:"Populaire" },
   { cat:"priere", nom:"Tapis de prière turc en velours", titre:"Tapis de prière Mihrab Modefa", lien:"https://link.amazon/B0eRrPq9f", desc:"Motif mihrab traditionnel rouge profond, de la marque turque Modefa.", recherche:"tapis de prière turc velours" },

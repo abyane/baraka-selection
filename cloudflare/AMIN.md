@@ -27,4 +27,4 @@
 ## Fichiers
 - `pinterest/worker/amin.js` : le contrôle du site et les e-mails d'Amin (module du Worker).
 - `pinterest/worker/baraka-rappel-publications.js` : le Worker principal ; le cron `37 12 * * *` appelle Amin.
-- Redéployer le Worker = envoyer **les deux fichiers** (`worker.js` principal + `amin.js`), avec `keep_bindings` pour garder l'adresse et l'envoi d'e-mail.
+- Redéployer le Worker = envoyer **les trois fichiers** (`worker.js` principal + `amin.js` + `cherif.js`), avec `keep_bindings` pour garder l'adresse, l'envoi d'e-mail et le KV `CHERIF` de Cherif (vigie des liens Amazon, voir `amazon/CHERIF.md`).

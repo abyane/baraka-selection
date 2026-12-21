@@ -47,7 +47,8 @@ function lienAmazon(p, lg) {
   const tag = encodeURIComponent(SITE.tagAmazon);
   const rechEn = lg === "en" && PRODUITS_EN[p.nom] && PRODUITS_EN[p.nom][2];
   if (rechEn) return `${base}/s?k=${encodeURIComponent(rechEn)}&tag=${tag}&language=en_CA`;
-  if (p.lien) return p.lien; // lien affilié choisi à la main (SiteStripe)
+  // lien affilié choisi à la main (SiteStripe) ; lienSuspendu (posé par Cherif) = lien cassé, on renvoie vers la recherche en attendant
+  if (p.lien && !p.lienSuspendu) return p.lien;
   const langue = lg === "en" ? "&language=en_CA" : "";
   return p.asin ? `${base}/dp/${p.asin}?tag=${tag}${langue}` : `${base}/s?k=${encodeURIComponent(p.recherche)}&tag=${tag}${langue}`;
 }
