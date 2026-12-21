@@ -1,0 +1,711 @@
+{
+ "note": "Shorts gérés par Youba, l'agent YouTube de Baraka Sélection. statut : à publier | programmée | publiée. date et heure = mise en ligne (heure de Montréal). Vidéo : assets/youtube/<id>.mp4, miniature : assets/youtube/<id>.jpg, fabriquées par youtube/generer.js à partir de scenes. titre et description = textes YouTube ; playlist = playlist de la chaîne.",
+ "chaine": "https://www.youtube.com/channel/UCVspiZanwlSC9a48DaequwA",
+ "videos": [
+  {
+   "id": "yt-01-tapis-3-criteres",
+   "date": "2026-12-22",
+   "heure": "17:00",
+   "format": "guide",
+   "page": "meilleur-tapis-de-priere.html",
+   "playlist": "Guides d'achat",
+   "titre": "Tapis de prière : 3 critères avant d'acheter #Shorts",
+   "description": "Avant d'acheter un tapis de prière, regardez ces 3 points : le confort, la taille et l'entretien. Notre comparatif complet est en lien.\n\n👉 https://barakaselection.ca/meilleur-tapis-de-priere\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "tapis de prière",
+    "sajjada",
+    "prière",
+    "islam",
+    "musulman canada"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Guide d'achat",
+     "grand": "Tapis de prière : 3 critères avant d'acheter",
+     "icone": "priere"
+    },
+    {
+     "type": "point",
+     "n": "01",
+     "titre": "Le confort",
+     "texte": "Un tapis rembourré protège les genoux, surtout sur un sol dur.",
+     "icone": "priere"
+    },
+    {
+     "type": "point",
+     "n": "02",
+     "titre": "La taille",
+     "texte": "Assez long pour la prosternation : comptez au moins 110 cm.",
+     "icone": "priere"
+    },
+    {
+     "type": "point",
+     "n": "03",
+     "titre": "L'entretien",
+     "texte": "Vérifiez s'il passe en machine ou se nettoie facilement.",
+     "icone": "priere"
+    },
+    {
+     "type": "cta",
+     "grand": "Notre comparatif complet",
+     "petit": "Lien sur la chaîne · barakaselection.ca",
+     "bouton": "Abonnez-vous"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-02-oud-musc-ambre",
+   "date": "2026-12-23",
+   "heure": "17:00",
+   "format": "comparatif",
+   "page": "musc-parfum-oud-et-soins.html",
+   "playlist": "Bakhour et parfums",
+   "titre": "Oud, musc, ambre : la différence en 20 secondes #Shorts",
+   "description": "Trois senteurs qu'on adore, trois caractères différents. Laquelle est la vôtre ? Dites-le en commentaire.\n\n👉 https://barakaselection.ca/musc-parfum-oud-et-soins\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "oud",
+    "musc",
+    "ambre",
+    "parfum sans alcool",
+    "bakhour"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Parfums",
+     "grand": "Oud, musc, ambre : quelle différence ?",
+     "icone": "parfums"
+    },
+    {
+     "type": "liste",
+     "sur": "En bref",
+     "titre": "Trois caractères",
+     "items": [
+      "Oud : boisé, profond, intense",
+      "Musc : doux, propre, discret",
+      "Ambre : chaud, rond, enveloppant"
+     ],
+     "d": 5600
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Le matin, plutôt musc. Le soir, plutôt oud.",
+     "petit": "Et l'ambre ? Pour les jours de fête."
+    },
+    {
+     "type": "cta",
+     "icone": "parfums",
+     "grand": "Vous êtes plutôt lequel ?",
+     "petit": "Répondez en commentaire.",
+     "bouton": "Commentez"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-03-entrer-chez-soi",
+   "date": "2026-12-24",
+   "heure": "17:00",
+   "format": "rappel",
+   "page": "decoration-islamique-maison.html",
+   "playlist": "Rappels et sunna",
+   "titre": "Ce que le Prophète ﷺ conseille en entrant chez soi #Shorts",
+   "description": "Un geste tout simple, à faire chaque jour en franchissant la porte. Hadith rapporté par Muslim (2018).\n\n👉 https://barakaselection.ca/decoration-islamique-maison\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "sunna",
+    "hadith",
+    "rappel islam",
+    "bismillah",
+    "maison musulmane"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Rappel",
+     "grand": "Le geste à faire en entrant chez soi",
+     "icone": "maison"
+    },
+    {
+     "type": "citation",
+     "sur": "Parole du Prophète",
+     "grand": "Quand l'homme entre chez lui et mentionne Allah en entrant et en mangeant, le diable dit : pas de gîte ni de dîner pour vous.",
+     "ref": "Rapporté par Muslim (2018)",
+     "icone": "maison",
+     "d": 6200
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Bismillah, en passant la porte.",
+     "petit": "Et Bismillah, avant de manger."
+    },
+    {
+     "type": "cta",
+     "icone": "maison",
+     "grand": "Partagez ce rappel à votre famille",
+     "bouton": "Partagez"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-04-kahf-vendredi",
+   "date": "2026-12-25",
+   "heure": "08:00",
+   "format": "vendredi",
+   "page": "coran-et-livres-islamiques.html",
+   "playlist": "Rappels et sunna",
+   "titre": "Sourate Al-Kahf : pourquoi la lire le vendredi ? #Shorts",
+   "description": "La lecture de sourate Al-Kahf le vendredi, une sunna à ne pas oublier. Hadith rapporté par al-Hakim, authentifié par al-Albani (Sahih al-Jami' 6470). Jumu'a Mubarak !\n\n👉 https://barakaselection.ca/coran-et-livres-islamiques\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "sourate al kahf",
+    "vendredi",
+    "jumua",
+    "coran",
+    "sunna"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Jumu'a Mubarak",
+     "grand": "Pourquoi lire Al-Kahf le vendredi ?",
+     "icone": "coran"
+    },
+    {
+     "type": "citation",
+     "sur": "Parole du Prophète",
+     "grand": "Celui qui lit sourate Al-Kahf le vendredi, une lumière l'éclairera d'un vendredi à l'autre.",
+     "ref": "Rapporté par al-Hakim, Sahih al-Jami' (6470)",
+     "icone": "coran",
+     "d": 5600
+    },
+    {
+     "type": "liste",
+     "fond": "nuit",
+     "sur": "Astuce",
+     "titre": "110 versets, sans pression :",
+     "items": [
+      "Quelques versets après chaque prière",
+      "Ou en audio sur le trajet",
+      "Pour finir avant le maghrib"
+     ]
+    },
+    {
+     "type": "cta",
+     "icone": "coran",
+     "grand": "Jumu'a Mubarak",
+     "petit": "Partagez à quelqu'un qui oublie souvent 🤍",
+     "bouton": "Partagez"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-05-cadeaux-enfants",
+   "date": "2026-12-26",
+   "heure": "11:00",
+   "format": "liste",
+   "page": "cadeaux-islamiques-enfants.html",
+   "playlist": "Ramadan et Aïd 2027",
+   "titre": "4 cadeaux islamiques que les enfants adorent #Shorts",
+   "description": "Des idées qui font plaisir et qui transmettent : pour l'Aïd, une réussite ou juste pour le plaisir.\n\n👉 https://barakaselection.ca/cadeaux-islamiques-enfants\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "cadeau enfant musulman",
+    "aïd",
+    "livre islamique enfant",
+    "éducation islamique"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Idées cadeaux",
+     "grand": "4 cadeaux islamiques que les enfants adorent",
+     "icone": "enfants"
+    },
+    {
+     "type": "liste",
+     "sur": "Notre sélection",
+     "titre": "Pour les petits :",
+     "items": [
+      "Un tapis de prière à leur taille",
+      "Des cartes de l'alphabet arabe",
+      "Un livre « Qui est Allah ? »",
+      "Le Juz Amma expliqué aux enfants"
+     ],
+     "d": 6000
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Le meilleur cadeau ? Le temps passé à lire avec eux.",
+     "petit": "Les objets aident, la présence fait le reste."
+    },
+    {
+     "type": "cta",
+     "icone": "enfants",
+     "grand": "Toute la sélection enfants",
+     "petit": "Lien sur la chaîne",
+     "bouton": "Abonnez-vous"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-06-duel-bakhour",
+   "date": "2026-12-27",
+   "heure": "11:00",
+   "format": "duel",
+   "page": "choisir-bakhour.html",
+   "playlist": "Bakhour et parfums",
+   "titre": "Bakhour : morceaux ou bâtonnets ? Votez ! #Shorts",
+   "description": "Le grand duel du week-end : bakhour en morceaux sur la mabkhara, ou bâtonnets d'encens ? Votez en commentaire, résultat dimanche prochain.\n\n👉 https://barakaselection.ca/choisir-bakhour\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "bakhour",
+    "encens",
+    "oud",
+    "mabkhara",
+    "dukhoon"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Le duel",
+     "grand": "Bakhour : vous êtes team morceaux ou team bâtonnets ?",
+     "icone": "bakhour"
+    },
+    {
+     "type": "duel",
+     "question": "Team",
+     "a": "MORCEAUX",
+     "pa": "Sur la mabkhara, parfum riche",
+     "b": "BÂTONNETS",
+     "pb": "Simple, rapide, sans charbon",
+     "icone_a": "bakhour",
+     "icone_b": "parfums",
+     "vote": "Votez en commentaire",
+     "d": 4800
+    },
+    {
+     "type": "cta",
+     "icone": "bakhour",
+     "grand": "Résultat dimanche prochain",
+     "petit": "Notre guide pour bien choisir son bakhour : lien sur la chaîne.",
+     "bouton": "Commentez"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-07-coran-phonetique",
+   "date": "2026-12-28",
+   "heure": "17:00",
+   "format": "guide",
+   "page": "coran-et-livres-islamiques.html",
+   "playlist": "Guides d'achat",
+   "titre": "Coran arabe-français-phonétique : pour qui ? #Shorts",
+   "description": "Vous apprenez à lire l'arabe, ou vous voulez comprendre ce que vous récitez ? Le Coran trilingue est fait pour vous. Nos conseils en 30 secondes.\n\n👉 https://barakaselection.ca/coran-et-livres-islamiques\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "coran français",
+    "coran phonétique",
+    "apprendre le coran",
+    "nouveau musulman",
+    "livre islamique"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Guide",
+     "grand": "Le Coran phonétique, c'est pour qui ?",
+     "icone": "coran"
+    },
+    {
+     "type": "point",
+     "n": "01",
+     "titre": "Pour comprendre",
+     "texte": "Le texte arabe, sa traduction en français, côte à côte.",
+     "icone": "coran"
+    },
+    {
+     "type": "point",
+     "n": "02",
+     "titre": "Pour commencer à réciter",
+     "texte": "La phonétique aide les débutants et les nouveaux musulmans.",
+     "icone": "coran"
+    },
+    {
+     "type": "point",
+     "n": "03",
+     "titre": "Une étape, pas une fin",
+     "texte": "Le but reste d'apprendre l'arabe, avec un professeur si possible.",
+     "icone": "coran"
+    },
+    {
+     "type": "cta",
+     "icone": "coran",
+     "grand": "Nos Corans et livres préférés",
+     "petit": "Lien sur la chaîne",
+     "bouton": "Abonnez-vous"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-08-preparer-ramadan",
+   "date": "2026-12-29",
+   "heure": "17:00",
+   "format": "ramadan",
+   "page": "preparer-ramadan-2027.html",
+   "playlist": "Ramadan et Aïd 2027",
+   "titre": "Ramadan 2027 : 3 choses à préparer dès maintenant #Shorts",
+   "description": "Le Ramadan 1448 commence vers le 8 février 2027 (selon l'observation de la lune). Trois choses à mettre en place dès aujourd'hui pour bien le vivre.\n\n👉 https://barakaselection.ca/preparer-ramadan-2027\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "ramadan 2027",
+    "préparer ramadan",
+    "jeûne",
+    "ramadan canada",
+    "islam"
+   ],
+   "scenes": [
+    {
+     "type": "compte",
+     "sur": "Ramadan 2027",
+     "nombre": "41",
+     "grand": "jours avant le Ramadan",
+     "petit": "Vers le 8 février, selon la lune.",
+     "icone": "ramadan"
+    },
+    {
+     "type": "liste",
+     "sur": "À préparer",
+     "titre": "Dès maintenant :",
+     "items": [
+      "Rattraper les jours manqués",
+      "Prendre l'habitude du Coran chaque jour",
+      "Jeûner quelques lundis et jeudis"
+     ],
+     "d": 5600
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Un Ramadan réussi commence avant le Ramadan.",
+     "petit": "Petit à petit, sans pression."
+    },
+    {
+     "type": "cta",
+     "icone": "ramadan",
+     "grand": "Notre guide pour préparer le Ramadan",
+     "petit": "Lien sur la chaîne",
+     "bouton": "Abonnez-vous"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-09-tasbih-100",
+   "date": "2026-12-30",
+   "heure": "17:00",
+   "format": "sunna",
+   "page": "tapis-de-priere-et-accessoires.html",
+   "playlist": "Rappels et sunna",
+   "titre": "33, 33, 33… et le 100e : le dhikr après la prière #Shorts",
+   "description": "Le dhikr enseigné par le Prophète ﷺ après chaque prière, avec la récompense promise. Hadith rapporté par Muslim (597).\n\n👉 https://barakaselection.ca/tapis-de-priere-et-accessoires\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "tasbih",
+    "dhikr",
+    "après la prière",
+    "sunna",
+    "subhanallah"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Après la prière",
+     "grand": "33, 33, 33… et le 100e ?",
+     "icone": "priere"
+    },
+    {
+     "type": "liste",
+     "sur": "La sunna",
+     "titre": "Après chaque prière :",
+     "items": [
+      "33 fois SubhanAllah",
+      "33 fois Alhamdulillah",
+      "33 fois Allahu akbar",
+      "Puis : La ilaha illa Allah wahdahu la sharika lah…"
+     ],
+     "d": 6200
+    },
+    {
+     "type": "citation",
+     "fond": "nuit",
+     "grand": "Ses péchés lui seront pardonnés, même s'ils étaient comme l'écume de la mer.",
+     "ref": "Rapporté par Muslim (597)",
+     "icone": "priere",
+     "d": 5000
+    },
+    {
+     "type": "cta",
+     "icone": "priere",
+     "grand": "Enregistrez pour ne pas oublier",
+     "petit": "Tasbih et compteurs : lien sur la chaîne.",
+     "bouton": "Abonnez-vous"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-10-deco-ramadan",
+   "date": "2026-12-31",
+   "heure": "17:00",
+   "format": "idees",
+   "page": "decoration-ramadan-et-aid.html",
+   "playlist": "Ramadan et Aïd 2027",
+   "titre": "Déco du Ramadan : 3 idées simples pour la maison #Shorts",
+   "description": "Pas besoin de tout changer : trois idées faciles pour que la maison respire le Ramadan, et que les enfants comptent les jours.\n\n👉 https://barakaselection.ca/decoration-ramadan-et-aid\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "déco ramadan",
+    "décoration ramadan",
+    "ramadan kareem",
+    "lanterne",
+    "calendrier ramadan"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Déco",
+     "grand": "3 idées simples pour une maison qui respire le Ramadan",
+     "icone": "ramadan"
+    },
+    {
+     "type": "point",
+     "n": "01",
+     "titre": "La lumière",
+     "texte": "Une guirlande lune et étoiles, allumée à l'iftar.",
+     "icone": "ramadan"
+    },
+    {
+     "type": "point",
+     "n": "02",
+     "titre": "La lanterne",
+     "texte": "Sur la table du ftour, elle change toute l'ambiance.",
+     "icone": "maison"
+    },
+    {
+     "type": "point",
+     "n": "03",
+     "titre": "Le calendrier",
+     "texte": "Les enfants ouvrent une case par jour jusqu'à l'Aïd.",
+     "icone": "enfants"
+    },
+    {
+     "type": "cta",
+     "icone": "ramadan",
+     "grand": "Toute notre déco Ramadan et Aïd",
+     "petit": "Lien sur la chaîne",
+     "bouton": "Abonnez-vous"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-11-heure-exaucee",
+   "date": "2027-01-01",
+   "heure": "08:00",
+   "format": "vendredi",
+   "page": "tapis-de-priere-et-accessoires.html",
+   "playlist": "Rappels et sunna",
+   "titre": "Le vendredi, il y a une heure où les invocations sont exaucées #Shorts",
+   "description": "Une heure précieuse chaque vendredi. Hadith rapporté par al-Bukhari (935) et Muslim (852). Jumu'a Mubarak et bonne année à tous !\n\n👉 https://barakaselection.ca/tapis-de-priere-et-accessoires\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "vendredi",
+    "dua",
+    "invocation",
+    "jumua",
+    "sunna"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Jumu'a Mubarak",
+     "grand": "Une heure à ne pas manquer chaque vendredi",
+     "icone": "priere"
+    },
+    {
+     "type": "citation",
+     "sur": "Parole du Prophète",
+     "grand": "Il y a le vendredi une heure où aucun musulman ne demande un bien à Allah, en priant, sans qu'Il le lui accorde.",
+     "ref": "Rapporté par al-Bukhari (935) et Muslim (852)",
+     "icone": "priere",
+     "d": 6200
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Beaucoup de savants la cherchent en fin d'après-midi.",
+     "petit": "Préparez vos invocations dès ce matin."
+    },
+    {
+     "type": "cta",
+     "icone": "priere",
+     "grand": "Quelle invocation faites-vous aujourd'hui ?",
+     "bouton": "Commentez"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-12-duel-mabkhara",
+   "date": "2027-01-02",
+   "heure": "11:00",
+   "format": "duel",
+   "page": "utiliser-mabkhara.html",
+   "playlist": "Bakhour et parfums",
+   "titre": "Mabkhara électrique ou à charbon ? #Shorts",
+   "description": "Le duel de la semaine : la mabkhara électrique, pratique et sans fumée de charbon, ou la mabkhara traditionnelle au charbon ? Votez en commentaire !\n\n👉 https://barakaselection.ca/utiliser-mabkhara\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "mabkhara",
+    "bakhour",
+    "encensoir",
+    "oud",
+    "encens"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Le duel",
+     "grand": "Mabkhara : électrique ou à charbon ?",
+     "icone": "bakhour"
+    },
+    {
+     "type": "duel",
+     "question": "Team",
+     "a": "ÉLECTRIQUE",
+     "pa": "Pratique, sans charbon",
+     "b": "CHARBON",
+     "pb": "Traditionnelle, parfum intense",
+     "icone_a": "maison",
+     "icone_b": "bakhour",
+     "vote": "Votez en commentaire",
+     "d": 4800
+    },
+    {
+     "type": "cta",
+     "icone": "bakhour",
+     "grand": "Comment bien utiliser une mabkhara",
+     "petit": "Notre guide pas à pas : lien sur la chaîne.",
+     "bouton": "Commentez"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-13-taille-abaya",
+   "date": "2027-01-03",
+   "heure": "11:00",
+   "format": "guide",
+   "page": "mode-pudique-hijab-abaya-qamis.html",
+   "playlist": "Guides d'achat",
+   "titre": "Abaya, qamis : 3 réflexes pour la bonne taille en ligne #Shorts",
+   "description": "Acheter une abaya ou un qamis en ligne sans se tromper de taille : nos trois réflexes.\n\n👉 https://barakaselection.ca/mode-pudique-hijab-abaya-qamis\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "abaya",
+    "qamis",
+    "mode pudique",
+    "hijab",
+    "mode musulmane"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Mode pudique",
+     "grand": "Abaya, qamis : la bonne taille du premier coup",
+     "icone": "mode"
+    },
+    {
+     "type": "point",
+     "n": "01",
+     "titre": "Mesurez un vêtement que vous aimez",
+     "texte": "Sa longueur, des épaules jusqu'en bas.",
+     "icone": "mode"
+    },
+    {
+     "type": "point",
+     "n": "02",
+     "titre": "Lisez le guide du vendeur",
+     "texte": "Les tailles changent d'une marque à l'autre.",
+     "icone": "mode"
+    },
+    {
+     "type": "point",
+     "n": "03",
+     "titre": "Fouillez les avis",
+     "texte": "« Taille petit » ou « taille grand » : les acheteurs le disent.",
+     "icone": "mode"
+    },
+    {
+     "type": "cta",
+     "icone": "mode",
+     "grand": "Notre sélection de mode pudique",
+     "petit": "Lien sur la chaîne",
+     "bouton": "Abonnez-vous"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "yt-14-cadeaux-elle",
+   "date": "2027-01-04",
+   "heure": "17:00",
+   "format": "liste",
+   "page": "cadeaux-aid.html",
+   "playlist": "Ramadan et Aïd 2027",
+   "titre": "Cadeau de l'Aïd pour elle : 4 idées qui touchent #Shorts",
+   "description": "Pour une mère, une sœur, une épouse ou une amie : quatre idées de cadeaux de l'Aïd qui font vraiment plaisir.\n\n👉 https://barakaselection.ca/cadeaux-aid\n\nBaraka Sélection : des produits musulmans choisis avec soin, livrés partout au Canada. Abonnez-vous pour un Short par jour.\n\n#Shorts #BarakaSélection #musulman",
+   "tags": [
+    "cadeau aïd",
+    "idée cadeau femme musulmane",
+    "aïd moubarak",
+    "musc",
+    "hijab"
+   ],
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Idées cadeaux",
+     "grand": "Cadeau de l'Aïd pour elle : 4 idées qui touchent",
+     "icone": "parfums"
+    },
+    {
+     "type": "liste",
+     "sur": "Notre sélection",
+     "titre": "Pour elle :",
+     "items": [
+      "Un coffret de musc tahara",
+      "Une abaya de prière",
+      "Un tableau Ayat al-Kursi",
+      "Un coffret de bakhour"
+     ],
+     "d": 6000
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Et un mot écrit à la main.",
+     "petit": "C'est souvent lui qu'on garde."
+    },
+    {
+     "type": "cta",
+     "icone": "parfums",
+     "grand": "Toutes nos idées cadeaux de l'Aïd",
+     "petit": "Lien sur la chaîne",
+     "bouton": "Abonnez-vous"
+    }
+   ],
+   "statut": "à publier"
+  }
+ ]
+}
