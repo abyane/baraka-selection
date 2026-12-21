@@ -17,7 +17,7 @@
 2. **Domaines** : `barakaselection.ca` et `www` actifs, certificat valide. Domaine : renouvellement automatique actif, échéance (19/12/2027).
 3. **DNS** : les enregistrements attendus sont là (CNAME apex + www vers `barakaselection.pages.dev`, MX/SPF/DKIM d'Email Routing, TXT Google). Signaler tout ajout inconnu.
 4. **E-mail** : Email Routing activé, règle `contact@` active, adresse de destination vérifiée.
-5. **Worker** : déployé, liaisons présentes (`MAIL`, `DEST`, `DEBUT`, `HEURE`, `HEURE_ENVOI`), 5 crons en place, pas d'erreurs dans les dernières exécutions.
+5. **Worker** : déployé, liaisons présentes (`MAIL`, `DEST`, `DEBUT`, `HEURE`, `HEURE_ENVOI`), 5 crons en place (`0 13 * * *`, `0 14 * * *`, `0 22 * * *`, `0 23 * * *` : rappel et récaps le vendredi seulement, Cherif un jour sur deux ; `37 12 * * *` : Amin), pas d'erreurs dans les dernières exécutions.
 6. **Réglages de la zone** : SSL `full`, « Always Use HTTPS » activé.
 
 ## Ce qu'Amin fait seul / ce qu'il demande
