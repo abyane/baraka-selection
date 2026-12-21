@@ -1,0 +1,580 @@
+{
+ "note": "Vidéos gérées par Takwa, l'agent TikTok de Baraka Sélection. statut : à publier | programmée | publiée. date et heure = publication (heure de Montréal). Vidéo : tiktok/videos/<id>.mp4, couverture : assets/tiktok/<id>.jpg, fabriquées par tiktok/generer.js à partir du champ scenes. legende = texte TikTok (lien en bio, pas de lien cliquable).",
+ "compte": "",
+ "videos": [
+  {
+   "id": "tt-01-pov-tapis",
+   "date": "2026-12-22",
+   "heure": "19:00",
+   "format": "pov",
+   "page": "a-propos.html",
+   "legende": "POV : tu cherches un beau tapis de prière au Canada 😅 On a vécu ça aussi, alors on a fait le tri pour toi. Abonne-toi : chaque jour une idée, un rappel ou une trouvaille 🤍 Lien en bio. #BarakaSélection #musulman #islam #muslimtiktok #montreal #tapisdepriere",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "POV",
+     "grand": "Tu cherches un beau tapis de prière au Canada…",
+     "icone": "priere"
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Trop fin. Introuvable. Ou 3 semaines de livraison.",
+     "petit": "On connaît. On est passés par là."
+    },
+    {
+     "type": "texte",
+     "grand": "Alors on a fait le tri pour toi.",
+     "petit": "Prière, Coran, bakhour, déco, cadeaux de l'Aïd."
+    },
+    {
+     "type": "liste",
+     "sur": "Notre règle",
+     "titre": "Avant de recommander, on vérifie :",
+     "items": [
+      "Le confort et la qualité",
+      "Les avis de vrais acheteurs",
+      "La livraison au Canada"
+     ]
+    },
+    {
+     "type": "cta",
+     "grand": "Bienvenue chez Baraka Sélection",
+     "petit": "Une idée, un rappel ou une trouvaille par jour.",
+     "bouton": "Abonne-toi"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-02-erreurs-bakhour",
+   "date": "2026-12-23",
+   "heure": "19:00",
+   "format": "erreurs",
+   "page": "utiliser-mabkhara.html",
+   "legende": "3 erreurs avec le bakhour (la n°2, tout le monde la fait 👀). Enregistre la vidéo pour ta prochaine mabkhara, et le guide complet est en bio. #BarakaSélection #musulman #islam #muslimtiktok #bakhour #oud #mabkhara",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Bakhour",
+     "grand": "3 erreurs que tout le monde fait avec le bakhour",
+     "icone": "bakhour"
+    },
+    {
+     "type": "point",
+     "n": "01",
+     "titre": "Poser le bakhour trop tôt",
+     "texte": "Attends 3 à 5 minutes que le charbon se couvre de cendre grise."
+    },
+    {
+     "type": "point",
+     "fond": "nuit",
+     "n": "02",
+     "titre": "En mettre beaucoup trop",
+     "texte": "Un morceau de la taille d'un petit pois suffit pour une pièce."
+    },
+    {
+     "type": "point",
+     "n": "03",
+     "titre": "Oublier le brûleur électrique",
+     "texte": "En appartement : pas de flamme, beaucoup moins de fumée."
+    },
+    {
+     "type": "cta",
+     "icone": "bakhour",
+     "grand": "Le guide complet t'attend",
+     "petit": "Mabkhara, charbon, électrique : tout est expliqué.",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-03-duel-oud-musc",
+   "date": "2026-12-24",
+   "heure": "19:00",
+   "format": "duel",
+   "page": "musc-parfum-oud-et-soins.html",
+   "legende": "Le grand débat 🔥 Team OUD ou Team MUSC ? Réponds en commentaire, on annonce le résultat la semaine prochaine. #BarakaSélection #musulman #islam #muslimtiktok #oud #musc #parfum",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Le grand débat",
+     "grand": "Tu es plutôt oud ou plutôt musc ?",
+     "icone": "parfums"
+    },
+    {
+     "type": "duel",
+     "question": "Team",
+     "a": "OUD",
+     "pa": "Boisé, chaud, profond",
+     "b": "MUSC",
+     "pb": "Doux, propre, léger",
+     "icone_a": "bakhour",
+     "icone_b": "parfums",
+     "vote": "Commente OUD ou MUSC",
+     "d": 4600
+    },
+    {
+     "type": "cta",
+     "icone": "parfums",
+     "grand": "On annonce le gagnant la semaine prochaine",
+     "bouton": "Abonne-toi pour voir"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-04-vendredi-4-gestes",
+   "date": "2026-12-25",
+   "heure": "09:00",
+   "format": "rituel",
+   "page": "musc-parfum-oud-et-soins.html",
+   "legende": "Jumu'a Mubarak 🤍 Ton vendredi en 4 gestes, d'après la Sunna. Lequel tu oublies le plus souvent ? #BarakaSélection #musulman #islam #muslimtiktok #jumuamubarak #vendredi #sunna",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Jumu'a Mubarak",
+     "grand": "Ton vendredi en 4 gestes",
+     "icone": "priere"
+    },
+    {
+     "type": "liste",
+     "sur": "D'après la Sunna",
+     "titre": "Avant la prière du vendredi :",
+     "items": [
+      "Le ghusl, le grand lavage",
+      "Tes plus beaux habits",
+      "Un peu de parfum (pour les hommes)",
+      "Partir tôt à la mosquée"
+     ],
+     "d": 5600
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Et écouter le sermon sans parler.",
+     "petit": "D'après les hadiths rapportés par al-Bukhari (883 et 934)."
+    },
+    {
+     "type": "cta",
+     "icone": "parfums",
+     "grand": "Jumu'a Mubarak à toute la famille",
+     "petit": "Partage à quelqu'un qui va à la mosquée aujourd'hui.",
+     "bouton": "Partage 🤍"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-05-compte-ramadan-44",
+   "date": "2026-12-26",
+   "heure": "12:00",
+   "format": "compte",
+   "page": "preparer-ramadan-2027.html",
+   "legende": "Le Ramadan commence dans environ 44 jours 🌙 (vers le 8 février 2027, selon l'observation de la lune). Voici ce qu'on peut préparer dès maintenant. Guide complet en bio. #BarakaSélection #musulman #islam #muslimtiktok #ramadan2027 #ramadan",
+   "scenes": [
+    {
+     "type": "compte",
+     "sur": "Ramadan 2027",
+     "nombre": "44",
+     "grand": "jours avant le Ramadan",
+     "petit": "Vers le 8 février, selon la lune.",
+     "icone": "ramadan"
+    },
+    {
+     "type": "accroche",
+     "fond": "nuit",
+     "grand": "Les meilleurs Ramadans se préparent avant."
+    },
+    {
+     "type": "liste",
+     "sur": "Dès maintenant",
+     "titre": "4 choses à commencer cette semaine",
+     "items": [
+      "Reprendre la lecture du Coran",
+      "Jeûner quelques lundis et jeudis",
+      "Installer un coin prière",
+      "Prévoir les cadeaux de l'Aïd"
+     ],
+     "d": 5600
+    },
+    {
+     "type": "cta",
+     "icone": "ramadan",
+     "grand": "Notre guide pour préparer le Ramadan 2027",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-06-coeurs-apaises",
+   "date": "2026-12-27",
+   "heure": "20:00",
+   "format": "citation",
+   "page": "tapis-de-priere-et-accessoires.html",
+   "legende": "Si ton cœur est fatigué ce soir, cette vidéo est pour toi 🤍 Partage-la à quelqu'un qui en a besoin. #BarakaSélection #musulman #islam #muslimtiktok #rappel #dhikr #coran",
+   "scenes": [
+    {
+     "type": "accroche",
+     "fond": "nuit",
+     "grand": "Si ton cœur est fatigué ce soir…"
+    },
+    {
+     "type": "citation",
+     "sur": "Sourate Ar-Ra'd",
+     "grand": "N'est-ce point par l'évocation d'Allah que se tranquillisent les cœurs ?",
+     "ref": "Coran 13:28",
+     "icone": "coran",
+     "d": 5200
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Une minute de dhikr après la prière.",
+     "petit": "33 SubhanAllah, 33 Alhamdulillah, 33 Allahu Akbar (Muslim, 597)."
+    },
+    {
+     "type": "cta",
+     "icone": "priere",
+     "grand": "Envoie cette vidéo à quelqu'un qui en a besoin",
+     "bouton": "Partage 🤍"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-07-saviez-siwak",
+   "date": "2026-12-28",
+   "heure": "19:00",
+   "format": "saviez",
+   "page": "musc-parfum-oud-et-soins.html",
+   "legende": "Ce petit bâton est utilisé depuis plus de 1 400 ans 🌿 Tu as déjà essayé le siwak ? #BarakaSélection #musulman #islam #muslimtiktok #siwak #miswak #sunna",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Le saviez-vous ?",
+     "grand": "Ce petit bâton traverse les siècles",
+     "icone": "parfums"
+    },
+    {
+     "type": "citation",
+     "sur": "Le siwak",
+     "grand": "Le siwak purifie la bouche et satisfait le Seigneur.",
+     "ref": "Rapporté par an-Nasa'i (5)",
+     "d": 4600
+    },
+    {
+     "type": "liste",
+     "fond": "nuit",
+     "sur": "Mode d'emploi",
+     "titre": "L'utiliser en 3 gestes",
+     "items": [
+      "Retire 1 cm d'écorce",
+      "Mâchouille le bout pour l'assouplir",
+      "Frotte doucement les dents"
+     ]
+    },
+    {
+     "type": "cta",
+     "icone": "parfums",
+     "grand": "Tu l'as déjà essayé ?",
+     "petit": "Dis-nous en commentaire.",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-08-duel-tapis",
+   "date": "2026-12-29",
+   "heure": "19:00",
+   "format": "duel",
+   "page": "meilleur-tapis-de-priere.html",
+   "legende": "Tapis épais pour la maison ou tapis de voyage avec boussole ? Les deux ont leur camp 😄 Notre comparatif complet est en bio. #BarakaSélection #musulman #islam #muslimtiktok #tapisdepriere #priere",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Tapis de prière",
+     "grand": "Il n'y a pas de mauvaise réponse… ou si ?",
+     "icone": "priere"
+    },
+    {
+     "type": "duel",
+     "question": "Ton tapis",
+     "a": "Épais et moelleux",
+     "pa": "Pour tes genoux, à la maison",
+     "b": "De voyage",
+     "pb": "Avec boussole, pour le travail",
+     "icone_a": "priere",
+     "icone_b": "maison",
+     "vote": "Commente A ou B",
+     "d": 4800
+    },
+    {
+     "type": "cta",
+     "icone": "priere",
+     "grand": "Notre comparatif des meilleurs tapis",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-09-coran-enfant",
+   "date": "2026-12-30",
+   "heure": "19:00",
+   "format": "top",
+   "page": "coran-pour-enfant.html",
+   "legende": "Ton enfant veut apprendre le Coran ? 3 outils qui rendent ça ludique 📖 Enregistre pour plus tard, le guide complet est en bio. #BarakaSélection #musulman #islam #muslimtiktok #enfantmusulman #coran #parentsmusulmans",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Parents",
+     "grand": "Ton enfant veut apprendre le Coran ? Commence par ça.",
+     "icone": "enfants"
+    },
+    {
+     "type": "point",
+     "n": "01",
+     "titre": "Le Juz Amma expliqué aux enfants",
+     "texte": "Les courtes sourates, avec des mots simples.",
+     "icone": "coran"
+    },
+    {
+     "type": "point",
+     "fond": "nuit",
+     "n": "02",
+     "titre": "Un stylo lecteur",
+     "texte": "Il touche la page, le stylo récite."
+    },
+    {
+     "type": "point",
+     "n": "03",
+     "titre": "Les cartes de l'alphabet arabe",
+     "texte": "Pour apprendre les lettres en jouant.",
+     "icone": "enfants"
+    },
+    {
+     "type": "cta",
+     "icone": "enfants",
+     "grand": "Notre guide du Coran pour enfant",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-10-niyyas-2027",
+   "date": "2026-12-31",
+   "heure": "18:00",
+   "format": "intentions",
+   "page": "preparer-ramadan-2027.html",
+   "legende": "Pas de résolutions cette année. Des intentions 🤍 Écris ta niyya pour 2027 en commentaire, on fera des dou'as pour toutes. #BarakaSélection #musulman #islam #muslimtiktok #2027 #niyya",
+   "scenes": [
+    {
+     "type": "accroche",
+     "fond": "nuit",
+     "sur": "2027",
+     "grand": "Pas de résolutions. Des intentions."
+    },
+    {
+     "type": "citation",
+     "grand": "Les actions ne valent que par les intentions.",
+     "ref": "Rapporté par al-Bukhari (1) et Muslim (1907)",
+     "icone": "coran",
+     "d": 4400
+    },
+    {
+     "type": "liste",
+     "sur": "Mes niyyas",
+     "titre": "Pour 2027, in sha Allah :",
+     "items": [
+      "Prier à l'heure",
+      "Une page de Coran par jour",
+      "Plus de temps en famille",
+      "Un Ramadan mieux préparé"
+     ],
+     "d": 5600
+    },
+    {
+     "type": "cta",
+     "icone": "ramadan",
+     "grand": "Et toi, c'est quoi ta niyya ?",
+     "petit": "Écris-la en commentaire.",
+     "bouton": "Commente 🤍"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-11-coin-priere",
+   "date": "2027-01-01",
+   "heure": "10:00",
+   "format": "inspiration",
+   "page": "decoration-islamique-maison.html",
+   "legende": "Un coin du salon, 3 objets, et la prière devient un vrai moment de calme 🕌 Tu as un coin prière chez toi ? #BarakaSélection #musulman #islam #muslimtiktok #coinpriere #decoislamique",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Inspiration",
+     "grand": "Transforme un coin du salon en coin prière",
+     "icone": "maison"
+    },
+    {
+     "type": "point",
+     "n": "01",
+     "titre": "Un beau tapis",
+     "texte": "C'est le cœur du coin. Choisis-le confortable.",
+     "icone": "priere"
+    },
+    {
+     "type": "point",
+     "fond": "nuit",
+     "n": "02",
+     "titre": "Un support pour le Coran",
+     "texte": "Le Coran toujours à portée, en hauteur.",
+     "icone": "coran"
+    },
+    {
+     "type": "point",
+     "n": "03",
+     "titre": "Une lumière douce",
+     "texte": "Une lanterne, et la pièce change d'ambiance.",
+     "icone": "ramadan"
+    },
+    {
+     "type": "cta",
+     "icone": "maison",
+     "grand": "Nos idées de déco islamique",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-12-salawat-vendredi",
+   "date": "2027-01-02",
+   "heure": "09:00",
+   "format": "rappel",
+   "page": "coran-et-livres-islamiques.html",
+   "legende": "Jumu'a Mubarak 🤍 Le rappel du vendredi : multiplie les prières sur le Prophète ﷺ. Combien tu en fais aujourd'hui ? #BarakaSélection #musulman #islam #muslimtiktok #jumuamubarak #salawat",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Jumu'a Mubarak",
+     "grand": "Le rappel du vendredi",
+     "icone": "coran"
+    },
+    {
+     "type": "citation",
+     "grand": "Multipliez les prières sur moi le jour du vendredi.",
+     "ref": "Rapporté par Abou Dawoud (1047)",
+     "d": 4400
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "sur": "Défi du jour",
+     "grand": "Allahumma salli 'ala Muhammad",
+     "petit": "100 fois aujourd'hui. Tu relèves le défi ?"
+    },
+    {
+     "type": "cta",
+     "icone": "coran",
+     "grand": "Écris ton compteur en commentaire",
+     "bouton": "Commente 🤍"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-13-cadeaux-lui",
+   "date": "2027-01-03",
+   "heure": "12:00",
+   "format": "top",
+   "page": "cadeau-aid-homme.html",
+   "legende": "Il a déjà tout ? 4 idées de cadeaux pour lui (Aïd, anniversaire ou juste pour faire plaisir) 🎁 Toutes nos idées sont en bio. #BarakaSélection #musulman #islam #muslimtiktok #cadeauhomme #aid",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Idées cadeaux",
+     "grand": "Il a déjà tout ? Pas ça.",
+     "icone": "bakhour"
+    },
+    {
+     "type": "liste",
+     "sur": "Pour lui",
+     "titre": "4 idées qui font plaisir",
+     "items": [
+      "Un coffret de bakhour",
+      "Un qamis pour le vendredi",
+      "Un tasbih en bois de santal",
+      "Un parfum de voiture au oud"
+     ],
+     "d": 5600
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Garde cette vidéo pour l'Aïd.",
+     "petit": "Il arrive plus vite qu'on ne le pense."
+    },
+    {
+     "type": "cta",
+     "icone": "bakhour",
+     "grand": "Toutes nos idées cadeaux pour lui",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-14-compte-deco",
+   "date": "2027-01-04",
+   "heure": "19:00",
+   "format": "compte",
+   "page": "decoration-ramadan-et-aid.html",
+   "legende": "Encore 35 jours avant le Ramadan 🌙 Ta déco est prête ? 3 idées pour faire briller la maison (et les yeux des enfants). #BarakaSélection #musulman #islam #muslimtiktok #ramadan2027 #decoramadan",
+   "scenes": [
+    {
+     "type": "compte",
+     "sur": "Ramadan 2027",
+     "nombre": "35",
+     "grand": "jours. Ta déco est prête ?",
+     "icone": "ramadan"
+    },
+    {
+     "type": "point",
+     "n": "01",
+     "titre": "Une guirlande lune et étoiles",
+     "texte": "Dans le salon, dès le premier soir.",
+     "icone": "ramadan"
+    },
+    {
+     "type": "point",
+     "fond": "nuit",
+     "n": "02",
+     "titre": "Une lanterne à bougie",
+     "texte": "Sur la table de l'iftar.",
+     "icone": "maison"
+    },
+    {
+     "type": "point",
+     "n": "03",
+     "titre": "Un calendrier pour les enfants",
+     "texte": "Une surprise par jour jusqu'à l'Aïd.",
+     "icone": "enfants"
+    },
+    {
+     "type": "cta",
+     "icone": "ramadan",
+     "grand": "Toute notre déco du Ramadan",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  }
+ ]
+}
