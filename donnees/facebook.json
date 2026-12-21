@@ -16,7 +16,7 @@
     "texte": "Une petite équipe de Montréal, une sélection faite avec soin, livrée partout au Canada.",
     "bouton": "NOTRE HISTOIRE"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-02-compte-ramadan",
@@ -34,7 +34,7 @@
     "bouton": "TÉLÉCHARGER LA CHECKLIST",
     "icone": "ramadan"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-03-duel-oud-musc",
@@ -59,7 +59,7 @@
     "bouton": "VOTEZ EN COMMENTAIRE : 🔥 OU 🤍",
     "grand": "Oud ou musc ?"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-04-rituel-vendredi",
@@ -92,7 +92,7 @@
     ],
     "bouton": "MUSC ET SOINS DE LA SUNNA"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-05-saviez-bakhour",
@@ -108,7 +108,7 @@
     "bouton": "CHOISIR SON BAKHOUR",
     "icone": "bakhour"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-06-citation-coeurs",
@@ -125,7 +125,7 @@
     "bouton": "PARTAGEZ CE RAPPEL",
     "icone": "priere"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-07-cadeaux-qui",
@@ -162,7 +162,7 @@
     ],
     "bouton": "TOUTES NOS IDÉES"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-08-coin-priere",
@@ -195,7 +195,7 @@
     ],
     "bouton": "DÉCO ISLAMIQUE"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-09-duel-tapis",
@@ -220,7 +220,7 @@
     "bouton": "VOTEZ EN COMMENTAIRE : ✨ OU ☁️",
     "grand": "Velours ou rembourré ?"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-10-invocation-2027",
@@ -237,7 +237,7 @@
     "bouton": "VOTRE INTENTION EN COMMENTAIRE",
     "icone": "coran"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-11-vedette-coran",
@@ -245,7 +245,7 @@
    "heure": "19:00",
    "type": "produit vedette",
    "page": "coran-et-livres-islamiques.html",
-   "texte": "📖 Le livre qu'on ouvre en premier en 2027.\n\nVous comprenez mal l'arabe mais vous voulez lire le Coran pour de vrai ? C'est exactement pour vous que ce Coran existe : le texte arabe, la traduction française et la phonétique, côte à côte, sur chaque page.\n\nOn lit le verset, on comprend son sens, et on peut le prononcer même sans maîtriser l'alphabet. Beaucoup de convertis et de parents qui apprennent avec leurs enfants nous en parlent comme du livre qui a tout débloqué.\n\nUne résolution qui tient, c'est une résolution facile à commencer 😉\n\n👉 https://barakaselection.ca/coran-et-livres-islamiques\n\n#Coran #NouvelleAnnée #BarakaSélection",
+   "texte": "📖 Le livre qu'on ouvre en premier en 2027.\n\nVous comprenez mal l'arabe mais vous voulez lire le Coran pour de vrai ? C'est exactement pour vous que ce Coran existe : le texte arabe, la traduction française et la phonétique, côte à côte, sur chaque page.\n\nOn lit le verset, on comprend son sens, et on peut le prononcer même sans maîtriser l'alphabet. Idéal pour les convertis, et pour les parents qui apprennent avec leurs enfants.\n\nUne résolution qui tient, c'est une résolution facile à commencer 😉\n\n👉 https://barakaselection.ca/coran-et-livres-islamiques\n\n#Coran #NouvelleAnnée #BarakaSélection",
    "visuel": {
     "modele": "vedette",
     "surtitre": "NOTRE COUP DE CŒUR",
@@ -254,7 +254,7 @@
     "bouton": "DÉCOUVRIR",
     "icone": "coran"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-12-saviez-tasbih",
@@ -270,7 +270,7 @@
     "bouton": "TASBIH ET COMPTEURS",
     "icone": "priere"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-13-compte-deco",
@@ -288,7 +288,7 @@
     "bouton": "VOIR LA DÉCO",
     "icone": "ramadan"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "fb-14-coulisses",
@@ -296,7 +296,7 @@
    "heure": "19:00",
    "type": "coulisses",
    "page": "a-propos.html",
-   "texte": "🔍 Dans les coulisses : comment on choisit ce qu'on vous recommande.\n\nPour chaque produit, avant qu'il arrive sur le site :\n\n✅ On lit les avis, surtout les mauvais : ce qui déçoit les clients nous intéresse plus que les étoiles\n✅ On vérifie qu'il est livrable partout au Canada\n✅ On se pose une seule question : est-ce qu'on l'offrirait à notre propre famille ?\n\nSi la réponse est non, il ne passe pas. C'est pour ça que la sélection est courte : on préfère 40 bons produits à 400 moyens.\n\nUn produit que vous aimeriez qu'on teste ? Dites-le-nous en commentaire 👇\n\n👉 https://barakaselection.ca/a-propos\n\n#BarakaSélection",
+   "texte": "🔍 Dans les coulisses : comment on choisit ce qu'on vous recommande.\n\nPour chaque produit, avant qu'il arrive sur le site :\n\n✅ On lit les avis, surtout les mauvais : ce qui déçoit les clients nous intéresse plus que les étoiles\n✅ On vérifie qu'il est livrable partout au Canada\n✅ On se pose une seule question : est-ce qu'on l'offrirait à notre propre famille ?\n\nSi la réponse est non, il ne passe pas. C'est pour ça que la sélection reste courte : on préfère quelques dizaines de bons produits à des centaines de moyens.\n\nUn produit que vous aimeriez qu'on teste ? Dites-le-nous en commentaire 👇\n\n👉 https://barakaselection.ca/a-propos\n\n#BarakaSélection",
    "visuel": {
     "modele": "etapes",
     "surtitre": "DANS LES COULISSES",
@@ -317,7 +317,7 @@
     ],
     "bouton": "NOTRE HISTOIRE"
    },
-   "statut": "à publier"
+   "statut": "programmée"
   }
  ]
 }
