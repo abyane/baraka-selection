@@ -15,6 +15,8 @@
 
 Gravité : **grave** (lien mort, plus de fiche produit, mauvais tag, autre produit, fiche supprimée) ; **à surveiller** (indisponible, titre changé, autre variante, lien déjà suspendu).
 
+Premier contrôle (21/12/2026, depuis Claude) : **37/37 liens OK** (fiche produit amazon.ca, tag présent, produit conforme à la fiche du site). Les 37 ASIN ont servi de références (clé KV `references`). Les liens `link.amazon/A…` vont directement sur amazon.ca ; les liens `link.amazon/B…` passent d'abord par `amzlinks.in` (2 redirections, gérées par Cherif).
+
 ## Rectifications (revue du samedi)
 - **Grave** : poser `lienSuspendu:"raison, date"` sur le produit dans `donnees/produits.js` (PR). Le site renvoie alors vers une recherche Amazon avec le tag : aucun lien mort, aucune vente perdue. Puis demander à Aby, dans le projet, un nouveau lien SiteStripe pour ce produit (Amazon.ca est bloqué pour Claude, c'est Aby qui choisit le produit).
 - **Nouveau lien reçu** : remplacer `lien`, retirer `lienSuspendu`, adapter `titre`/`desc` si le produit change (et `donnees/en.js`). Cherif enregistre la nouvelle référence tout seul au contrôle suivant (la référence suit le lien).
