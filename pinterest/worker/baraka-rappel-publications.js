@@ -1,5 +1,5 @@
-// Baulo : récap Pinterest envoyé chaque vendredi à 18 h (Montréal).
-// Lit donnees/pinterest.json sur GitHub (branche main). Déployé sur Cloudflare Workers : « baulo-recap-pinterest ».
+// Worker « baraka-rappel-publications » : rappel des séances (1 vendredi sur 2, 9 h Montréal)
+// + récap Pinterest de Baulo (chaque vendredi, 18 h Montréal). Adresse et horaires du rappel : variables du Worker.
 import { EmailMessage } from "cloudflare:email";
 const SRC = "https://raw.githubusercontent.com/abyane/baraka-selection/main/donnees/pinterest.json";
 const SITE = "https://barakaselection.ca";
@@ -22,7 +22,7 @@ function carte(p) {
 const bloc = (titre, l, vide) => `<h2 style="font:600 18px Georgia,serif;color:#0c5544;margin:26px 0 6px">${titre}</h2>` +
   (l.length ? `<table cellpadding="0" cellspacing="0">${l.map(carte).join("")}</table>` : `<p style="font:14px Georgia,serif;color:#6b6b6b">${vide}</p>`);
 
-export async function recap(env, aujourdhui) {
+async function recap(env, aujourdhui) {
   const data = await (await fetch(SRC, { headers: { "User-Agent": "baulo-recap" } })).json();
   const E = data.epingles;
   const debut = plus(aujourdhui, -6);
@@ -49,11 +49,23 @@ ${bloc("Au programme la semaine prochaine", avenir, "Rien de programmé pour l'i
   await env.MAIL.send(new EmailMessage("contact@barakaselection.ca", env.DEST, raw));
   return sujet;
 }
+async function envoyer(env, dateTxt) {
+  const sujet = "Baraka Sélection : séance de publications à " + env.HEURE + " h aujourd'hui";
+  const texte = "Salam Aby,\n\nC'est le vendredi de la séance de publications (" + dateTxt + ", " + env.HEURE + " h).\n\nAu programme, pour les deux semaines à venir :\n- Pinterest : Baulo publie une épingle par jour (récap ce soir)\n- Facebook : publications dans les groupes et sur la page\n- Instagram : publications et stories\n- TikTok : idées de courtes vidéos\n\nOuvre le projet Baraka Sélection dans Claude et écris « On prépare les publications » : on les prépare ensemble.\n\nPlan de suivi : https://claude.ai/artifact/BP5aZb4rqNPM7uGNgsXLJe\nSite : https://barakaselection.ca\nStatistiques : https://barakaselection.goatcounter.com\n\nBaraka Sélection";
+  const raw = ["From: " + enc("Baraka Sélection") + " <contact@barakaselection.ca>", "To: " + env.DEST, "Subject: " + enc(sujet),
+    "Date: " + new Date().toUTCString(), "Message-ID: <" + crypto.randomUUID() + "@barakaselection.ca>", "MIME-Version: 1.0",
+    "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", b64(texte)].join("\r\n");
+  await env.MAIL.send(new EmailMessage("contact@barakaselection.ca", env.DEST, raw));
+}
+const HEURE_RECAP = 18;
 export default {
   async scheduled(evt, env) {
     const { date, hour } = mtl(new Date(evt.scheduledTime));
+    if (hour === HEURE_RECAP) return void await recap(env, date);
     if (hour !== +env.HEURE_ENVOI) return;
-    await recap(env, date);
+    const jours = Math.round((Date.parse(date + "T00:00:00Z") - Date.parse(env.DEBUT + "T00:00:00Z")) / 86400000);
+    if (jours < 0 || jours % 14 !== 0) return;
+    await envoyer(env, date);
   },
-  async fetch() { return new Response("Baulo"); }
+  async fetch() { return new Response("ok"); }
 };

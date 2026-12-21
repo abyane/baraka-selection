@@ -2,7 +2,7 @@
 
 **Mission** : promouvoir Baraka Sélection, mettre en avant les produits et garder la page Pinterest à jour et soignée.
 
-**Rythme** : 1 épingle par jour. Récap e-mail chaque vendredi à 18 h (Montréal), envoyé par le Worker Cloudflare `baulo-recap-pinterest` (code : `pinterest/worker/baulo-recap.js`).
+**Rythme** : 1 épingle par jour. Récap e-mail chaque vendredi à 18 h (Montréal), envoyé par le Worker Cloudflare `baraka-rappel-publications` (même Worker que le rappel des séances) (code : `pinterest/worker/baraka-rappel-publications.js`).
 
 ## Fichiers
 - `donnees/pinterest.json` : la liste des épingles (titre, description, texte alt, page du site, tableau, date, statut, visuel). Source de vérité : le récap du vendredi la lit sur GitHub.
