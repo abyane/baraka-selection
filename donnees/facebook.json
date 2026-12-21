@@ -1,0 +1,104 @@
+{
+ "note": "Publications gérées par l'agent Facebook de Baraka Sélection. statut : à publier | programmée | publiée. date = jour de publication (heure de Montréal), heure = heure de publication conseillée. Image : assets/facebook/<id>.jpg (1080 x 1350), générée par facebook/generer.js à partir du champ visuel.",
+ "page": "",
+ "publications": [
+  {
+   "id": "fb-01-bienvenue",
+   "date": "2026-12-22", "heure": "19:00", "statut": "à publier", "type": "présentation",
+   "page": "",
+   "texte": "Assalamou alaykoum et bienvenue sur la page de Baraka Sélection ✨\n\nNous sommes une petite équipe musulmane de Montréal. Notre idée est simple : réunir au même endroit les produits utiles à la vie musulmane au quotidien (tapis de prière, Coran, bakhour, mode pudique, déco du Ramadan, cadeaux de l'Aïd), choisis avec soin et livrables partout au Canada.\n\nIci, vous trouverez nos guides, nos coups de cœur et des idées pour préparer les grands moments de l'année, à commencer par le Ramadan 2027.\n\n👉 Toute la sélection : https://barakaselection.ca\n\nAbonnez-vous pour ne rien manquer, et que la baraka soit dans vos foyers 🤲",
+   "visuel": { "surtitre": "BIENVENUE", "grand": "Le meilleur pour la vie musulmane au quotidien", "texte": "Prière, Coran, bakhour, mode pudique, Ramadan et Aïd : notre sélection pour le Canada.", "bouton": "DÉCOUVRIR LA SÉLECTION", "icone": "maison" }
+  },
+  {
+   "id": "fb-02-ramadan-checklist",
+   "date": "2026-12-23", "heure": "19:00", "statut": "à publier", "type": "guide",
+   "page": "preparer-ramadan-2027.html",
+   "texte": "🌙 Le Ramadan 1448 devrait commencer vers le lundi 8 février 2027 au Canada. C'est dans moins de 7 semaines !\n\nPour l'aborder sereinement, nous avons préparé une checklist complète : le coin prière, la décoration, les repas du ftour et du shour, et des activités pour que les enfants vivent pleinement le mois béni.\n\n📋 La checklist : https://barakaselection.ca/preparer-ramadan-2027\n\nEt vous, par quoi commencez-vous vos préparatifs ? Dites-le-nous en commentaire 👇\n\n#Ramadan2027 #RamadanCanada #MusulmansDuQuébec",
+   "visuel": { "surtitre": "RAMADAN 2027", "grand": "La checklist pour bien se préparer", "texte": "Prière, décoration, repas et enfants : tout ce qu’il faut prévoir avant le 8 février.", "bouton": "LIRE LE GUIDE", "icone": "ramadan" }
+  },
+  {
+   "id": "fb-03-horloge-azan",
+   "date": "2026-12-24", "heure": "19:00", "statut": "à publier", "type": "produit",
+   "page": "tapis-de-priere-et-accessoires.html",
+   "texte": "🕌 Notre coup de cœur de la semaine : l'horloge Azan.\n\nElle affiche les heures des cinq prières et joue l'adhan au bon moment. Pratique pour toute la famille, et une très belle idée cadeau pour les parents ou un nouveau foyer.\n\n👉 À découvrir avec nos autres accessoires de prière : https://barakaselection.ca/tapis-de-priere-et-accessoires\n\n#Adhan #Salat #CadeauMusulman",
+   "visuel": { "surtitre": "COUP DE CŒUR", "grand": "L’horloge qui annonce l’adhan", "texte": "Les cinq prières à l’heure, pour toute la famille. Une belle idée cadeau.", "bouton": "DÉCOUVRIR", "icone": "priere" }
+  },
+  {
+   "id": "fb-04-question-cadeau",
+   "date": "2026-12-25", "heure": "12:00", "statut": "à publier", "type": "question",
+   "page": "cadeaux-aid.html",
+   "texte": "🎁 Petite question pour la communauté :\n\nQuel est le plus beau cadeau de l'Aïd que vous ayez reçu ou offert ? Un parfum, un livre, un tapis de prière brodé, un objet de famille… Racontez-nous en commentaire, vos idées en inspireront d'autres 💛\n\nEn panne d'inspiration ? Nos idées pour toute la famille : https://barakaselection.ca/cadeaux-aid",
+   "visuel": { "surtitre": "À VOUS LA PAROLE", "grand": "Votre plus beau cadeau de l’Aïd ?", "texte": "Racontez-nous en commentaire : vos idées en inspireront d’autres.", "bouton": "PARTAGEZ EN COMMENTAIRE", "icone": "ramadan" }
+  },
+  {
+   "id": "fb-05-choisir-bakhour",
+   "date": "2026-12-26", "heure": "19:00", "statut": "à publier", "type": "guide",
+   "page": "choisir-bakhour.html",
+   "texte": "🔥 Bakhour, oud, dukhoun… on s'y perd vite !\n\nDans notre guide, nous expliquons les différentes sortes de bakhour, comment reconnaître une bonne qualité et lequel choisir selon l'ambiance que vous voulez créer à la maison.\n\n👉 Le guide : https://barakaselection.ca/choisir-bakhour\n\n#Bakhour #Oud #Encens",
+   "visuel": { "surtitre": "LE GUIDE", "grand": "Comment choisir son bakhour", "texte": "Oud, musc, ambre : les différences, et comment reconnaître la qualité.", "bouton": "LIRE LE GUIDE", "icone": "bakhour" }
+  },
+  {
+   "id": "fb-06-rappel-dhikr",
+   "date": "2026-12-27", "heure": "10:00", "statut": "à publier", "type": "rappel",
+   "page": "tapis-de-priere-et-accessoires.html",
+   "texte": "🤍 « N'est-ce point par l'évocation d'Allah que se tranquillisent les cœurs ? » (sourate Ar-Ra'd, 13:28)\n\nUn petit rappel pour commencer ce dimanche. Un tasbih dans la poche ou un compteur de dhikr au doigt aide à garder cette évocation tout au long de la journée.\n\n👉 Tasbih et accessoires : https://barakaselection.ca/tapis-de-priere-et-accessoires",
+   "visuel": { "surtitre": "RAPPEL", "grand": "C’est par l’évocation d’Allah que les cœurs s’apaisent", "texte": "Sourate Ar-Ra’d, verset 28", "bouton": "BON DIMANCHE", "icone": "priere" }
+  },
+  {
+   "id": "fb-07-coran-enfant",
+   "date": "2026-12-28", "heure": "19:00", "statut": "à publier", "type": "guide",
+   "page": "coran-pour-enfant.html",
+   "texte": "📖 Quel Coran choisir pour un enfant ?\n\nSelon l'âge, on ne choisit pas le même : Juz Amma illustré pour les petits, phonétique pour ceux qui débutent l'arabe, stylo lecteur pour apprendre en écoutant. Notre guide fait le tour des options.\n\n👉 https://barakaselection.ca/coran-pour-enfant\n\n#EnfantsMusulmans #Coran #ApprendreLarabe",
+   "visuel": { "surtitre": "LE GUIDE", "grand": "Quel Coran pour mon enfant ?", "texte": "Juz Amma illustré, phonétique ou stylo lecteur : le bon choix selon l’âge.", "bouton": "LIRE LE GUIDE", "icone": "enfants" }
+  },
+  {
+   "id": "fb-08-tapis-de-priere",
+   "date": "2026-12-29", "heure": "19:00", "statut": "à publier", "type": "guide",
+   "page": "meilleur-tapis-de-priere.html",
+   "texte": "🧎 Rembourré, en velours turc, de voyage avec boussole ou pour enfant : quel tapis de prière vous convient ?\n\nNotre comparatif vous aide à choisir selon votre usage, votre confort et votre budget. Pensez aussi aux genoux de nos aînés : un tapis épais change tout.\n\n👉 Le comparatif : https://barakaselection.ca/meilleur-tapis-de-priere\n\n#TapisDePriere #Salat",
+   "visuel": { "surtitre": "LE COMPARATIF", "grand": "Quel tapis de prière choisir ?", "texte": "Rembourré, en velours, de voyage ou pour enfant : le bon tapis pour chacun.", "bouton": "LIRE LE COMPARATIF", "icone": "priere" }
+  },
+  {
+   "id": "fb-09-coffret-bakhour",
+   "date": "2026-12-30", "heure": "19:00", "statut": "à publier", "type": "produit",
+   "page": "bakhour-oud-et-brule-encens.html",
+   "texte": "✨ Idée cadeau : le coffret de bakhour Dukhni.\n\nUn assortiment de plusieurs bakhours au oud, parfait pour découvrir les senteurs et trouver sa préférée. Joliment présenté, il fait un cadeau tout trouvé pour l'Aïd ou une pendaison de crémaillère.\n\n👉 Tous nos bakhours et brûleurs : https://barakaselection.ca/bakhour-oud-et-brule-encens\n\n#Bakhour #IdéeCadeau",
+   "visuel": { "surtitre": "IDÉE CADEAU", "grand": "Le coffret découverte de bakhour", "texte": "Plusieurs senteurs d’oud à découvrir, joliment présentées.", "bouton": "DÉCOUVRIR", "icone": "bakhour" }
+  },
+  {
+   "id": "fb-10-nouvelle-annee",
+   "date": "2026-12-31", "heure": "12:00", "statut": "à publier", "type": "question",
+   "page": "guides.html",
+   "texte": "🌟 Une nouvelle année commence demain. C'est l'occasion de poser quelques intentions : lire un peu de Coran chaque jour, ne plus rater le fajr, apprendre l'arabe, préparer le Ramadan plus tôt…\n\nEt vous, quelle est votre bonne résolution pour 2027 ? Partagez-la en commentaire, on se motive ensemble 💪\n\n👉 Nos guides pour vous accompagner : https://barakaselection.ca/guides",
+   "visuel": { "surtitre": "BIENVENUE 2027", "grand": "Quelle intention pour cette année ?", "texte": "Coran, prière, arabe, Ramadan : partagez la vôtre en commentaire.", "bouton": "PARTAGEZ EN COMMENTAIRE", "icone": "coran" }
+  },
+  {
+   "id": "fb-11-cadeaux-homme",
+   "date": "2027-01-01", "heure": "19:00", "statut": "à publier", "type": "guide",
+   "page": "cadeau-aid-homme.html",
+   "texte": "🎁 Trouver un cadeau pour un homme, c'est souvent le casse-tête : père, mari, frère, fils…\n\nQamis, musc, tasbih en bois de santal, bakhour, beaux livres : nos idées de cadeaux pour lui, à garder en tête pour l'Aïd ou n'importe quelle occasion.\n\n👉 https://barakaselection.ca/cadeau-aid-homme\n\n#CadeauAid #CadeauHomme",
+   "visuel": { "surtitre": "IDÉES CADEAUX", "grand": "Cadeaux de l’Aïd pour lui", "texte": "Qamis, musc, tasbih, bakhour, livres : de quoi faire plaisir à coup sûr.", "bouton": "VOIR LES IDÉES", "icone": "parfums" }
+  },
+  {
+   "id": "fb-12-mode-pudique",
+   "date": "2027-01-02", "heure": "19:00", "statut": "à publier", "type": "sélection",
+   "page": "mode-pudique-hijab-abaya-qamis.html",
+   "texte": "🧕 Mode pudique : notre sélection du moment.\n\nHijabs instantanés en jersey, bonnets sous-hijab, abaya de prière à capuche, qamis pour homme : des pièces simples et confortables pour le quotidien comme pour la prière.\n\n👉 https://barakaselection.ca/mode-pudique-hijab-abaya-qamis\n\n#ModePudique #Hijab #Abaya",
+   "visuel": { "surtitre": "NOTRE SÉLECTION", "grand": "Hijab, abaya et qamis", "texte": "Des pièces simples et confortables, pour le quotidien comme pour la prière.", "bouton": "VOIR LA SÉLECTION", "icone": "mode" }
+  },
+  {
+   "id": "fb-13-mabkhara",
+   "date": "2027-01-03", "heure": "11:00", "statut": "à publier", "type": "guide",
+   "page": "utiliser-mabkhara.html",
+   "texte": "💨 Première fois avec une mabkhara ? Charbon, brûleur électrique, quantité de bakhour, sécurité avec les enfants : on vous explique tout, étape par étape.\n\n👉 Le guide : https://barakaselection.ca/utiliser-mabkhara\n\n#Mabkhara #Bakhour #Oud",
+   "visuel": { "surtitre": "PAS À PAS", "grand": "Bien utiliser sa mabkhara", "texte": "Charbon ou électrique, la bonne quantité et les règles de sécurité.", "bouton": "LIRE LE GUIDE", "icone": "bakhour" }
+  },
+  {
+   "id": "fb-14-deco-ramadan",
+   "date": "2027-01-04", "heure": "19:00", "statut": "à publier", "type": "sélection",
+   "page": "decoration-ramadan-et-aid.html",
+   "texte": "🏮 Plus que 5 semaines avant le Ramadan ! C'est le bon moment pour commander la décoration, surtout avec les délais de livraison d'hiver.\n\nGuirlandes lune et étoiles, lanternes, bannières Ramadan Mubarak, et le calendrier du Ramadan qui fait le bonheur des enfants.\n\n👉 https://barakaselection.ca/decoration-ramadan-et-aid\n\n#Ramadan2027 #DécoRamadan",
+   "visuel": { "surtitre": "J – 35", "grand": "La déco du Ramadan, c’est maintenant", "texte": "Guirlandes, lanternes, bannières et calendrier pour les enfants.", "bouton": "VOIR LA DÉCO", "icone": "ramadan" }
+  }
+ ]
+}
