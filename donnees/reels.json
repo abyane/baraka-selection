@@ -1,0 +1,68 @@
+{
+  "note": "Reels de Faysal (Facebook + Instagram, partagés en story), un tous les deux jours. date/heure = heure de Montréal. visuel = image de assets/facebook/ montrée au milieu du reel. musique = graine de reels/musique.py (musique originale, sans droits). Vidéo : assets/reels/<id>.mp4 (1080x1920, 15 s), générée par node reels/generer.js.",
+  "reels": [
+    {
+      "id": "reel-01-coin-priere",
+      "date": "2026-12-22", "heure": "17:30", "statut": "à publier", "musique": 11,
+      "visuel": "fb-08-coin-priere", "page": "decoration-islamique-maison.html",
+      "accroche": { "sur": "COIN PRIÈRE", "grand": "3 détails qui changent tout" },
+      "points": ["Un tapis épais et doux", "Une lumière tamisée", "Le Coran à portée de main"],
+      "cta": "Créez le vôtre",
+      "texte": "Un coin prière où l'on a envie de s'attarder, ça tient à trois détails 🤍\n\n1. Un tapis épais : les genoux disent merci, surtout pendant les longues nuits du Ramadan\n2. Une lumière douce : une lanterne plutôt que le plafonnier\n3. Un rehal en bois pour garder le Coran à portée de main\n\nEnregistrez ce reel pour plus tard et montrez-nous votre coin prière en commentaire 📸\n\n👉 Nos idées déco : barakaselection.ca/decoration-islamique-maison (lien dans la bio)\n\n#CoinPrière #DécoIslamique #MusulmansDuCanada #Montréal #BarakaSélection"
+    },
+    {
+      "id": "reel-02-oud-musc",
+      "date": "2026-12-24", "heure": "17:30", "statut": "à publier", "musique": 22,
+      "visuel": "fb-03-duel-oud-musc", "page": "musc-parfum-oud-et-soins.html",
+      "accroche": { "sur": "LE GRAND DÉBAT", "grand": "Oud ou musc ?" },
+      "points": ["Oud : boisé, profond, envoûtant", "Musc : doux, propre, réconfortant", "Et vous, team oud ou team musc ?"],
+      "cta": "Trouvez votre parfum",
+      "texte": "Oud ou musc ? Le débat qui divise les familles depuis toujours 😄\n\n🪵 Team oud : boisé, profond, il reste sur les vêtements jusqu'au lendemain\n🤍 Team musc : doux, propre, celui qu'on porte pour la prière du vendredi\n\nVotez en commentaire avec 🪵 ou 🤍 !\n\n👉 Notre sélection de muscs, ouds et soins : barakaselection.ca/musc-parfum-oud-et-soins (lien dans la bio)\n\n#Oud #MuscTahara #ParfumOriental #MusulmansDuCanada #BarakaSélection"
+    },
+    {
+      "id": "reel-03-bakhour",
+      "date": "2026-12-26", "heure": "11:30", "statut": "à publier", "musique": 33,
+      "visuel": "fb-05-saviez-bakhour", "page": "choisir-bakhour.html",
+      "accroche": { "sur": "RITUEL", "grand": "Le bakhour, l'art de recevoir" },
+      "points": ["On chauffe le charbon ou la mabkhara", "Quelques copeaux, pas plus", "On parfume la maison avant les invités"],
+      "cta": "Choisir son bakhour",
+      "texte": "Dans le Golfe, on fait passer la mabkhara parmi les invités pour qu'ils repartent parfumés. Une façon élégante de dire « revenez vite » ✨\n\nChez vous aussi, quelques copeaux suffisent : la maison prend une odeur qu'on reconnaît dès la porte.\n\n👉 Oud, musc, ambre : notre guide pour choisir son bakhour, sur barakaselection.ca/choisir-bakhour (lien dans la bio)\n\n#Bakhour #Oud #MaisonMusulmane #MusulmansDuCanada #BarakaSélection"
+    },
+    {
+      "id": "reel-04-cadeaux",
+      "date": "2026-12-28", "heure": "17:30", "statut": "à publier", "musique": 44,
+      "visuel": "fb-07-cadeaux-qui", "page": "cadeaux-aid.html",
+      "accroche": { "sur": "IDÉES CADEAUX", "grand": "Un cadeau qui a du sens" },
+      "points": ["Pour maman : un coffret de musc", "Pour papa : l'horloge Azan", "Pour les petits : le stylo lecteur de Coran"],
+      "cta": "Toutes nos idées",
+      "texte": "Vous ne savez jamais quoi offrir ? On a fait l'exercice pour vous 🎁\n\n👩 Maman : un coffret de musc tahara\n👨 Papa : l'horloge Azan, pour ne plus rater une prière\n🧒 Les petits : le stylo lecteur de Coran\n\nMariage, naissance, Aïd ou simple « je pensais à toi » : une attention qui a du sens touche toujours plus.\n\nIdentifiez la personne qui mérite un cadeau 👇\n👉 barakaselection.ca/cadeaux-aid (lien dans la bio)\n\n#CadeauMusulman #IdéeCadeau #MusulmansDuCanada #BarakaSélection"
+    },
+    {
+      "id": "reel-05-tapis",
+      "date": "2026-12-30", "heure": "17:30", "statut": "à publier", "musique": 55,
+      "visuel": "fb-09-duel-tapis", "page": "meilleur-tapis-de-priere.html",
+      "accroche": { "sur": "TAPIS DE PRIÈRE", "grand": "Velours ou rembourré ?" },
+      "points": ["Velours turc : motifs et tradition", "Rembourré : le confort des genoux", "Notre comparatif vous aide à choisir"],
+      "cta": "Voir le comparatif",
+      "texte": "Pour la prière, vous êtes plutôt… ✨ velours turc ou ☁️ rembourré ?\n\nLe velours, c'est le tapis qu'on se transmet, avec ses motifs de mihrab. Le rembourré, c'est le meilleur ami des genoux (et des grands-parents).\n\nVotez en commentaire avec ✨ ou ☁️ !\n\n👉 Notre comparatif des tapis de prière : barakaselection.ca/meilleur-tapis-de-priere (lien dans la bio)\n\n#TapisDePrière #Salat #MusulmansDuCanada #Québec #BarakaSélection"
+    },
+    {
+      "id": "reel-06-coran",
+      "date": "2027-01-01", "heure": "12:30", "statut": "à publier", "musique": 66,
+      "visuel": "fb-11-vedette-coran", "page": "coran-et-livres-islamiques.html",
+      "accroche": { "sur": "RÉSOLUTION 2027", "grand": "Lire le Coran, pour de vrai" },
+      "points": ["Le texte arabe", "La traduction française", "La phonétique, côte à côte"],
+      "cta": "Commencer cette année",
+      "texte": "Une résolution qui tient, c'est une résolution facile à commencer 📖\n\nCe Coran met côte à côte le texte arabe, la traduction française et la phonétique. On lit le verset, on comprend son sens, et on peut le prononcer même sans maîtriser l'alphabet.\n\nIdéal pour les convertis, et pour les parents qui apprennent avec leurs enfants.\n\n👉 barakaselection.ca/coran-et-livres-islamiques (lien dans la bio)\n\n#Coran #NouvelleAnnée #MusulmansDuCanada #BarakaSélection"
+    },
+    {
+      "id": "reel-07-deco-ramadan",
+      "date": "2027-01-03", "heure": "17:30", "statut": "à publier", "musique": 77,
+      "visuel": "fb-13-compte-deco", "page": "decoration-ramadan-et-aid.html",
+      "accroche": { "sur": "J-36 AVANT LE RAMADAN", "grand": "La maison se prépare" },
+      "points": ["Guirlande lune et étoiles", "Lanternes et bannières", "Le calendrier du Ramadan des enfants"],
+      "cta": "Toute la déco",
+      "texte": "J-36 avant le Ramadan 🌙 et les colis mettent plus de temps en hiver au Canada !\n\nC'est le bon moment pour commander ce qui fera briller la maison dès le premier soir : guirlande lune et étoiles, lanternes, bannières… et le calendrier du Ramadan pour les enfants, une petite surprise par jour.\n\n👉 barakaselection.ca/decoration-ramadan-et-aid (lien dans la bio)\n\n#Ramadan2027 #DécoRamadan #MusulmansDuCanada #Montréal #BarakaSélection"
+    }
+  ]
+}
