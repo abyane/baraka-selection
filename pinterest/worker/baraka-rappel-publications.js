@@ -1,5 +1,5 @@
 // Worker « baraka-rappel-publications » : rappel des séances (1 vendredi sur 2, 9 h Montréal)
-// + récap Pinterest de Baulo (chaque vendredi, 18 h Montréal). Adresse et horaires du rappel : variables du Worker.
+// + récap Pinterest de Baulo et récap Facebook de Faysal (chaque vendredi, 18 h Montréal). Adresse et horaires du rappel : variables du Worker.
 import { EmailMessage } from "cloudflare:email";
 const SRC = "https://raw.githubusercontent.com/abyane/baraka-selection/main/donnees/pinterest.json";
 const SITE = "https://barakaselection.ca";
@@ -49,9 +49,47 @@ ${bloc("Au programme la semaine prochaine", avenir, "Rien de programmé pour l'i
   await env.MAIL.send(new EmailMessage("contact@barakaselection.ca", env.DEST, raw));
   return sujet;
 }
+// ---- Récap Facebook de Faysal (chaque vendredi, 18 h Montréal), lit donnees/facebook.json ----
+const SRC_FB = "https://raw.githubusercontent.com/abyane/baraka-selection/main/donnees/facebook.json";
+const NOM_FB = "Faysal"; // nom de l'agent Facebook
+const lienFb = p => SITE + (p.page ? "/" + p.page.replace(/\.html$/, "") : "");
+function carteFb(p) {
+  return `<tr><td style="padding:8px 12px 8px 0;vertical-align:top"><img src="${SITE}/assets/facebook/${p.id}.jpg" width="72" height="90" alt="" style="border-radius:6px;display:block"></td>
+<td style="padding:8px 0;vertical-align:top;font:14px/1.45 Georgia,serif;color:#1d2b26"><b>${esc(p.visuel ? p.visuel.grand : p.id)}</b><br><span style="color:#6b6b6b">${esc(jour(p.date))} · ${esc(p.type)}</span><br>
+<a href="${lienFb(p)}" style="color:#0c5544">${esc(lienFb(p).replace("https://", ""))}</a></td></tr>`;
+}
+const blocFb = (titre, l, vide) => `<h2 style="font:600 18px Georgia,serif;color:#0c5544;margin:26px 0 6px">${titre}</h2>` +
+  (l.length ? `<table cellpadding="0" cellspacing="0">${l.map(carteFb).join("")}</table>` : `<p style="font:14px Georgia,serif;color:#6b6b6b">${vide}</p>`);
+
+async function recapFacebook(env, aujourdhui) {
+  const data = await (await fetch(SRC_FB, { headers: { "User-Agent": "recap-facebook" } })).json();
+  const E = data.publications;
+  const debut = plus(aujourdhui, -6);
+  const publiees = E.filter(p => p.statut === "publiée" && p.date >= debut && p.date <= aujourdhui);
+  const ratees = E.filter(p => p.statut !== "publiée" && p.date >= debut && p.date <= aujourdhui);
+  const avenir = E.filter(p => p.statut !== "publiée" && p.date > aujourdhui && p.date <= plus(aujourdhui, 7));
+  const stock = E.filter(p => p.statut !== "publiée" && p.date > aujourdhui).length;
+  const total = E.filter(p => p.statut === "publiée").length;
+  const alerte = stock < 7 ? `<p style="font:14px Georgia,serif;background:#fff8e1;border-left:4px solid #d4af37;padding:10px 14px">Il me reste ${stock} publication(s) en réserve : j'en prépare de nouvelles à la prochaine séance.</p>` : "";
+  const html = `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e4"><div style="max-width:600px;margin:0 auto;background:#fff;padding:28px 30px">
+<div style="background:#0c5544;color:#fbf6e9;padding:20px 24px;border-radius:10px;font:600 22px Georgia,serif">Baraka <span style="color:#e0bd5c">Sélection</span> · Facebook<br><span style="font:14px Georgia,serif;color:#e9dfc4">Récap de la semaine par ${esc(NOM_FB)}, du ${esc(jour(debut))} au ${esc(jour(aujourdhui))}</span></div>
+<p style="font:15px/1.5 Georgia,serif;color:#1d2b26;margin-top:22px">Salam Aby,<br>Cette semaine, j'ai publié <b>${publiees.length} publication(s)</b> sur la page Facebook. Depuis le début : ${total} publication(s).</p>
+${alerte}
+${blocFb("Publiées cette semaine", publiees, "Aucune publication cette semaine.")}
+${ratees.length ? blocFb("Prévues mais pas encore publiées", ratees, "") : ""}
+${blocFb("Au programme la semaine prochaine", avenir, "Rien de programmé pour l'instant.")}
+<p style="font:14px/1.5 Georgia,serif;color:#1d2b26;margin-top:26px">${data.page ? `La page : <a href="${data.page}" style="color:#0c5544">Facebook Baraka Sélection</a> · ` : ""}Site : <a href="${SITE}" style="color:#0c5544">barakaselection.ca</a> · Visites : <a href="https://barakaselection.goatcounter.com" style="color:#0c5544">GoatCounter</a></p>
+<p style="font:italic 14px Georgia,serif;color:#6b6b6b">${esc(NOM_FB)}, l'agent Facebook de Baraka Sélection</p></div></body></html>`;
+  const sujet = `${NOM_FB} · Facebook : ${publiees.length} publication(s) cette semaine`;
+  const raw = ["From: " + enc(NOM_FB + " · Baraka Sélection") + " <contact@barakaselection.ca>", "To: " + env.DEST, "Subject: " + enc(sujet),
+    "Date: " + new Date().toUTCString(), "Message-ID: <" + crypto.randomUUID() + "@barakaselection.ca>", "MIME-Version: 1.0",
+    "Content-Type: text/html; charset=UTF-8", "Content-Transfer-Encoding: base64", "", b64(html)].join("\r\n");
+  await env.MAIL.send(new EmailMessage("contact@barakaselection.ca", env.DEST, raw));
+  return sujet;
+}
 async function envoyer(env, dateTxt) {
   const sujet = "Baraka Sélection : séance de publications à " + env.HEURE + " h aujourd'hui";
-  const texte = "Salam Aby,\n\nC'est le vendredi de la séance de publications (" + dateTxt + ", " + env.HEURE + " h).\n\nAu programme, pour les deux semaines à venir :\n- Pinterest : Baulo publie une épingle par jour (récap ce soir)\n- Facebook : publications dans les groupes et sur la page\n- Instagram : publications et stories\n- TikTok : idées de courtes vidéos\n\nOuvre le projet Baraka Sélection dans Claude et écris « On prépare les publications » : on les prépare ensemble.\n\nPlan de suivi : https://claude.ai/artifact/BP5aZb4rqNPM7uGNgsXLJe\nSite : https://barakaselection.ca\nStatistiques : https://barakaselection.goatcounter.com\n\nBaraka Sélection";
+  const texte = "Salam Aby,\n\nC'est le vendredi de la séance de publications (" + dateTxt + ", " + env.HEURE + " h).\n\nAu programme, pour les deux semaines à venir :\n- Pinterest : Baulo publie une épingle par jour (récap ce soir)\n- Facebook : Faysal publie une publication par jour sur la page (récap ce soir)\n- Instagram : Faysal y publie les mêmes visuels que sur Facebook\n- TikTok : idées de courtes vidéos\n\nOuvre le projet Baraka Sélection dans Claude et écris « On prépare les publications » : on les prépare ensemble.\n\nPlan de suivi : https://claude.ai/artifact/BP5aZb4rqNPM7uGNgsXLJe\nSite : https://barakaselection.ca\nStatistiques : https://barakaselection.goatcounter.com\n\nBaraka Sélection";
   const raw = ["From: " + enc("Baraka Sélection") + " <contact@barakaselection.ca>", "To: " + env.DEST, "Subject: " + enc(sujet),
     "Date: " + new Date().toUTCString(), "Message-ID: <" + crypto.randomUUID() + "@barakaselection.ca>", "MIME-Version: 1.0",
     "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", b64(texte)].join("\r\n");
@@ -61,7 +99,11 @@ const HEURE_RECAP = 18;
 export default {
   async scheduled(evt, env) {
     const { date, hour } = mtl(new Date(evt.scheduledTime));
-    if (hour === HEURE_RECAP) return void await recap(env, date);
+    if (hour === HEURE_RECAP) {
+      const r = await Promise.allSettled([recap(env, date), recapFacebook(env, date)]);
+      for (const x of r) if (x.status === "rejected") console.error(x.reason);
+      return;
+    }
     if (hour !== +env.HEURE_ENVOI) return;
     const jours = Math.round((Date.parse(date + "T00:00:00Z") - Date.parse(env.DEBUT + "T00:00:00Z")) / 86400000);
     if (jours < 0 || jours % 14 !== 0) return;
