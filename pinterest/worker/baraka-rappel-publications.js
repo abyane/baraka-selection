@@ -1,5 +1,5 @@
 // Worker « baraka-rappel-publications » : rappel des séances (1 vendredi sur 2, 9 h Montréal)
-// + récap Pinterest de Baulo et récap Facebook de l'agent Facebook (chaque vendredi, 18 h Montréal). Adresse et horaires du rappel : variables du Worker.
+// + récap Pinterest de Baulo et récap Facebook de Faysal (chaque vendredi, 18 h Montréal). Adresse et horaires du rappel : variables du Worker.
 import { EmailMessage } from "cloudflare:email";
 const SRC = "https://raw.githubusercontent.com/abyane/baraka-selection/main/donnees/pinterest.json";
 const SITE = "https://barakaselection.ca";
@@ -49,9 +49,9 @@ ${bloc("Au programme la semaine prochaine", avenir, "Rien de programmé pour l'i
   await env.MAIL.send(new EmailMessage("contact@barakaselection.ca", env.DEST, raw));
   return sujet;
 }
-// ---- Récap Facebook de l'agent Facebook (chaque vendredi, 18 h Montréal), lit donnees/facebook.json ----
+// ---- Récap Facebook de Faysal (chaque vendredi, 18 h Montréal), lit donnees/facebook.json ----
 const SRC_FB = "https://raw.githubusercontent.com/abyane/baraka-selection/main/donnees/facebook.json";
-const NOM_FB = "Agent Facebook"; // nom de l'agent Facebook
+const NOM_FB = "Faysal"; // nom de l'agent Facebook
 const lienFb = p => SITE + (p.page ? "/" + p.page.replace(/\.html$/, "") : "");
 function carteFb(p) {
   return `<tr><td style="padding:8px 12px 8px 0;vertical-align:top"><img src="${SITE}/assets/facebook/${p.id}.jpg" width="72" height="90" alt="" style="border-radius:6px;display:block"></td>
@@ -89,7 +89,7 @@ ${blocFb("Au programme la semaine prochaine", avenir, "Rien de programmé pour l
 }
 async function envoyer(env, dateTxt) {
   const sujet = "Baraka Sélection : séance de publications à " + env.HEURE + " h aujourd'hui";
-  const texte = "Salam Aby,\n\nC'est le vendredi de la séance de publications (" + dateTxt + ", " + env.HEURE + " h).\n\nAu programme, pour les deux semaines à venir :\n- Pinterest : Baulo publie une épingle par jour (récap ce soir)\n- Facebook : l'agent Facebook publie une publication par jour sur la page (récap ce soir)\n- Instagram : publications et stories\n- TikTok : idées de courtes vidéos\n\nOuvre le projet Baraka Sélection dans Claude et écris « On prépare les publications » : on les prépare ensemble.\n\nPlan de suivi : https://claude.ai/artifact/BP5aZb4rqNPM7uGNgsXLJe\nSite : https://barakaselection.ca\nStatistiques : https://barakaselection.goatcounter.com\n\nBaraka Sélection";
+  const texte = "Salam Aby,\n\nC'est le vendredi de la séance de publications (" + dateTxt + ", " + env.HEURE + " h).\n\nAu programme, pour les deux semaines à venir :\n- Pinterest : Baulo publie une épingle par jour (récap ce soir)\n- Facebook : Faysal publie une publication par jour sur la page (récap ce soir)\n- Instagram : publications et stories\n- TikTok : idées de courtes vidéos\n\nOuvre le projet Baraka Sélection dans Claude et écris « On prépare les publications » : on les prépare ensemble.\n\nPlan de suivi : https://claude.ai/artifact/BP5aZb4rqNPM7uGNgsXLJe\nSite : https://barakaselection.ca\nStatistiques : https://barakaselection.goatcounter.com\n\nBaraka Sélection";
   const raw = ["From: " + enc("Baraka Sélection") + " <contact@barakaselection.ca>", "To: " + env.DEST, "Subject: " + enc(sujet),
     "Date: " + new Date().toUTCString(), "Message-ID: <" + crypto.randomUUID() + "@barakaselection.ca>", "MIME-Version: 1.0",
     "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", b64(texte)].join("\r\n");

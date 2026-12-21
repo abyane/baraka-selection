@@ -1,4 +1,4 @@
-/* Agent Facebook : génère les images des publications Facebook (1080 x 1350, format 4:5, JPG) à partir de donnees/facebook.json.
+/* Faysal (agent Facebook) : génère les images des publications Facebook (1080 x 1350, format 4:5, JPG) à partir de donnees/facebook.json.
    Seules les publications qui ont un champ "visuel" et pas encore d'image sont générées (--tout pour tout refaire).
    Usage : node facebook/generer.js [--tout] [id ...]
    Sortie : assets/facebook/<id>.jpg (polices partagées avec Baulo : pinterest/polices) */
