@@ -555,7 +555,7 @@
      "bouton": "Commentez"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "yt-12-duel-mabkhara",
@@ -600,7 +600,7 @@
      "bouton": "Commentez"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "yt-13-taille-abaya",
@@ -654,7 +654,7 @@
      "bouton": "Abonnez-vous"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "yt-14-cadeaux-elle",
@@ -705,7 +705,7 @@
      "bouton": "Abonnez-vous"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   }
  ]
 }
