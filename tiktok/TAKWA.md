@@ -12,7 +12,7 @@
 - Les 2 premières secondes décident de tout : chaque vidéo s'ouvre sur une accroche (POV, « 3 erreurs… », question, chiffre). Texte animé mot par mot, lisible sans le son.
 - Jamais deux fois le même format d'affilée : pov, erreurs, duel (vote en commentaire, résultat la semaine suivante), rituel, compte à rebours, citation, le saviez-vous, top / liste, inspiration, intentions.
 - Ton TikTok : tutoiement, phrases courtes, chaleureux, une touche d'humour. Jamais d'affirmation non vérifiée sur un produit. Versets et hadiths : sources sûres, avec la référence.
-- Pas de musique avec instruments (beaucoup d'abonnés l'évitent) : vidéo publiée telle quelle, ou avec un son sans instruments choisi dans TikTok.
+- Musique (demande d'Aby, 23/12) : chaque vidéo a une musique orientale douce et sobre, originale et sans droits, générée par `reels/musique.py` (oud en maqam Hijaz, nappe, darbouka feutrée). Une graine différente par vidéo, pour ne jamais répéter la même musique. Graines TikTok déjà utilisées : 107 à 198 (pas de 7, dans l'ordre des id). Prendre des graines à partir de 1000 pour les nouvelles vidéos, et ne pas reprendre celles de YouTube. Ajout : `python3 reels/musique.py <graine> <durée> m.wav`, puis `ffmpeg -i video.mp4 -i m.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -ac 2 -shortest`.
 - Légende : accroche, appel à l'action (commente, enregistre, partage), « lien en bio » (les liens ne sont pas cliquables dans les légendes TikTok), 4 à 6 mots-clics dont #BarakaSélection.
 - Calendrier : Ramadan 1448 vers le 8 février 2027, Aïd el-Fitr vers le 9 ou 10 mars, Aïd el-Adha vers le 16 mai 2027.
 - Heures : 19 h en semaine, midi le week-end, 9 h le vendredi (Jumu'a), heure de Montréal.
