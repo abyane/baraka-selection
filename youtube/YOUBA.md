@@ -17,7 +17,7 @@ Compte Google créé avec contact@barakaselection.ca (choix d'Aby), chaîne « B
 - Ton : vouvoiement (la chaîne se veut une référence), chaleureux, phrases courtes. Jamais d'affirmation non vérifiée sur un produit. Versets et hadiths : sources sûres, avec la référence.
 - Les 2 premières secondes décident : accroche lisible sans le son, texte animé mot par mot.
 - Formats qui alternent : guide d'achat (3 critères), comparatif, duel (vote en commentaire, résultat la semaine suivante), rappel / sunna, vendredi (Jumu'a), idées cadeaux, Ramadan et Aïd. Jamais deux fois le même d'affilée, et sujets différents de ceux de Takwa la même semaine.
-- Pas de musique avec instruments : Short publié tel quel, ou avec un son sans instruments.
+- Musique (Aby, 23/12) : une musique orientale originale sur chaque Short, jamais la même : `node youtube/musique.js` (après `generer.js`) choisit maqam, tempo et graine dans le champ `musique` et remplace la piste son.
 - Playlists : « Guides d'achat », « Rappels et sunna », « Bakhour et parfums », « Ramadan et Aïd 2027 ». Chaque Short va dans sa playlist (champ `playlist`).
 - Heures (Montréal) : 17 h en semaine, 11 h le week-end, 8 h le vendredi.
 - Calendrier : Ramadan 1448 vers le 8 février 2027, Aïd el-Fitr vers le 9 ou 10 mars, Aïd el-Adha vers le 16 mai 2027.
