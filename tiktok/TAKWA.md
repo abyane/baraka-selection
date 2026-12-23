@@ -17,11 +17,14 @@
 - Calendrier : Ramadan 1448 vers le 8 février 2027, Aïd el-Fitr vers le 9 ou 10 mars, Aïd el-Adha vers le 16 mai 2027.
 - Heures : 19 h en semaine, midi le week-end, 9 h le vendredi (Jumu'a), heure de Montréal.
 
-## Publier (TikTok Studio, compte Baraka Sélection)
-1. tiktok.com/tiktokstudio/upload > importer `tiktok/videos/<id>.mp4`.
-2. Coller la `legende`, choisir la couverture (1re image), « Programmer » à la date et l'heure prévues (jusqu'à 10 jours d'avance).
-3. Passer le `statut` à `programmée` (puis `publiée`) dans `donnees/tiktok.json`, commit sur main.
-4. Répondre aux commentaires à chaque passage, avec le même ton.
+## Publier (Buffer, canal TikTok @barakaselection)
+TikTok Studio bloque l'import de fichiers par script : Takwa programme via Buffer (compte « effet papillon », forfait gratuit, 10 publications programmées à la fois par canal).
+- Canal Buffer de Baraka Sélection : `6b2c368501be4a856ccf8dcb` (https://publish.buffer.com/channels/6b2c368501be4a856ccf8dcb/schedule). Les autres canaux du même compte Buffer appartiennent à d'autres projets : ne jamais publier ailleurs.
+1. Ouvrir la file du canal ci-dessus, vérifier que l'en-tête affiche « barakaselection », puis « Nouvel article ».
+2. Charger la vidéo depuis l'URL publique (`videos_url` + `<id>.mp4`, branche `claude/takwa-videos-…`) : dans la page Buffer, `fetch` de l'URL puis `DataTransfer` vers le champ `input[type=file]` (Buffer accepte, contrairement à TikTok).
+3. Coller la `legende`, puis « Prochain disponible » > « Définir la date et l'heure ». Astuce : si l'heure tapée ne s'applique pas, taper d'abord une autre heure puis la bonne ; midi pile ne passe pas (utiliser 12:15).
+4. « Programmer une publication », puis passer le `statut` à `programmée` dans `donnees/tiktok.json`.
+5. Nouvelles vidéos : les fabriquer avec `tiktok/generer.js` et les pousser sur une branche `claude/takwa-videos-<horodatage>` pour avoir une URL publique.
 
 ## Chaque vendredi
 - Programmer les 7 jours suivants, garder au moins 14 jours de vidéos en réserve.
