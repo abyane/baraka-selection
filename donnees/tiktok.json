@@ -44,7 +44,7 @@
      "bouton": "Abonne-toi"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-04-vendredi-4-gestes",
@@ -86,12 +86,12 @@
      "bouton": "Partage 🤍"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-02-erreurs-bakhour",
    "date": "2026-12-26",
-   "heure": "12:00",
+   "heure": "12:15",
    "format": "erreurs",
    "page": "utiliser-mabkhara.html",
    "legende": "3 erreurs avec le bakhour (la n°2, tout le monde la fait 👀). Enregistre la vidéo pour ta prochaine mabkhara, et le guide complet est en bio. #BarakaSélection #musulman #islam #muslimtiktok #bakhour #oud #mabkhara",
@@ -129,7 +129,7 @@
      "bouton": "Lien en bio"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-06-coeurs-apaises",
@@ -165,7 +165,7 @@
      "bouton": "Partage 🤍"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-05-compte-ramadan-42",
@@ -207,7 +207,7 @@
      "bouton": "Lien en bio"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-03-duel-oud-musc",
@@ -242,7 +242,7 @@
      "bouton": "Abonne-toi pour voir"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-07-saviez-siwak",
@@ -284,12 +284,12 @@
      "bouton": "Lien en bio"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-10-niyyas-2027",
    "date": "2026-12-31",
-   "heure": "18:00",
+   "heure": "18:15",
    "format": "intentions",
    "page": "preparer-ramadan-2027.html",
    "legende": "Pas de résolutions cette année. Des intentions 🤍 Écris ta niyya pour 2027 en commentaire, on fera des dou'as pour toutes. #BarakaSélection #musulman #islam #muslimtiktok #2027 #niyya",
@@ -327,7 +327,7 @@
      "bouton": "Commente 🤍"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-12-salawat-vendredi",
@@ -363,12 +363,12 @@
      "bouton": "Commente 🤍"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-11-coin-priere",
    "date": "2027-01-02",
-   "heure": "12:00",
+   "heure": "12:15",
    "format": "inspiration",
    "page": "decoration-islamique-maison.html",
    "legende": "Un coin du salon, 3 objets, et la prière devient un vrai moment de calme 🕌 Tu as un coin prière chez toi ? #BarakaSélection #musulman #islam #muslimtiktok #coinpriere #decoislamique",
@@ -408,12 +408,12 @@
      "bouton": "Lien en bio"
     }
    ],
-   "statut": "à publier"
+   "statut": "programmée"
   },
   {
    "id": "tt-09-coran-enfant",
    "date": "2027-01-03",
-   "heure": "12:00",
+   "heure": "12:15",
    "format": "top",
    "page": "coran-pour-enfant.html",
    "legende": "Ton enfant veut apprendre le Coran ? 3 outils qui rendent ça ludique 📖 Enregistre pour plus tard, le guide complet est en bio. #BarakaSélection #musulman #islam #muslimtiktok #enfantmusulman #coran #parentsmusulmans",
@@ -576,5 +576,10 @@
    ],
    "statut": "à publier"
   }
- ]
+ ],
+ "buffer": {
+  "canal": "6b2c368501be4a856ccf8dcb",
+  "url": "https://publish.buffer.com/channels/6b2c368501be4a856ccf8dcb/schedule"
+ },
+ "videos_url": "https://raw.githubusercontent.com/abyane/baraka-selection/claude/takwa-videos-1798054679/tiktok/videos/"
 }
