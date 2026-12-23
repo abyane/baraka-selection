@@ -2,19 +2,30 @@
 Style demandé par Aby : douce, sobre, orientale, « sensationnelle ».
 Synthèse maison : nappe (bourdon ré + la), oud pincé (Karplus-Strong) en maqam Hijaz,
 darbouka feutrée (dum / tek) et réverbération. Chaque graine donne une mélodie différente.
-Usage : python3 reels/musique.py <graine> <durée_s> <sortie.wav>"""
+Usage : python3 reels/musique.py <graine> <durée_s> <sortie.wav> [maqam] [bpm]
+maqam (facultatif, hijaz par défaut) : hijaz, nahawand, kurd, rast (approché sans quarts de ton), ajam ; bpm : 76 par défaut.
+Youba (YouTube) varie maqam, tempo et graine d'un Short à l'autre pour ne jamais répéter la même musique."""
 import sys, wave
 import numpy as np
 
 SR = 44100
 graine, duree, sortie = int(sys.argv[1]), float(sys.argv[2]), sys.argv[3]
+maqam = sys.argv[4] if len(sys.argv) > 4 else "hijaz"
+bpm = float(sys.argv[5]) if len(sys.argv) > 5 else 76
 rng = np.random.default_rng(graine)
 N = int(SR * duree)
 t = np.arange(N) / SR
 
 # Maqam Hijaz sur ré : ré mib fa# sol la sib do ré (Hz, octave 3-4)
 D3 = 146.83
-demi = [0, 1, 4, 5, 7, 8, 10, 12, 13, 16]
+MAQAMS = {
+    "hijaz":    [0, 1, 4, 5, 7, 8, 10, 12, 13, 16],
+    "nahawand": [0, 2, 3, 5, 7, 8, 11, 12, 14, 15],
+    "kurd":     [0, 1, 3, 5, 7, 8, 10, 12, 13, 15],
+    "rast":     [0, 2, 4, 5, 7, 9, 10, 12, 14, 16],
+    "ajam":     [0, 2, 4, 5, 7, 9, 11, 12, 14, 16],
+}
+demi = MAQAMS[maqam]
 gamme = [D3 * 2 ** (d / 12) for d in demi]
 
 def oud(f, dur, amp=0.5):
@@ -45,7 +56,7 @@ nappe *= 0.75 + 0.25 * np.sin(2 * np.pi * t / 7.5)
 musique += nappe
 
 # 2. Darbouka feutrée : dum (grave) / tek (léger), rythme maqsoum lent (≈ 76 bpm)
-tempo = 60 / 76
+tempo = 60 / bpm
 def dum():
     n = int(.35 * SR); x = np.arange(n) / SR
     return .55 * np.sin(2 * np.pi * (95 * np.exp(-x * 9) + 55) * x) * np.exp(-x * 11)
