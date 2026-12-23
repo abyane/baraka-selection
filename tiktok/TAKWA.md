@@ -18,11 +18,11 @@
 - Heures : 19 h en semaine, midi le week-end, 9 h le vendredi (Jumu'a), heure de Montréal.
 
 ## Publier (Buffer, canal TikTok @barakaselection)
-TikTok Studio bloque l'import de fichiers par script : Takwa programme via Buffer (compte « effet papillon », forfait gratuit, 10 publications programmées à la fois par canal).
-- Canal Buffer de Baraka Sélection : `6b2c368501be4a856ccf8dcb` (https://publish.buffer.com/channels/6b2c368501be4a856ccf8dcb/schedule). Les autres canaux du même compte Buffer appartiennent à d'autres projets : ne jamais publier ailleurs.
+TikTok Studio bloque l'import de fichiers par script : Takwa programme via le Buffer propre à Baraka Sélection (créé le 23/12 avec « Continuer avec Google » sur le compte Google de la boutique ; forfait gratuit, 10 publications programmées à la fois). Ne jamais utiliser le Buffer « effet papillon » (autre projet).
+- Canal Buffer : `6b2c3a2301be4a856cd00c50` (https://publish.buffer.com/channels/6b2c3a2301be4a856cd00c50/schedule). Si Chrome est connecté à un autre Buffer, se déconnecter puis se reconnecter avec Google (compte Baraka Selection).
 1. Ouvrir la file du canal ci-dessus, vérifier que l'en-tête affiche « barakaselection », puis « Nouvel article ».
 2. Charger la vidéo depuis l'URL publique (`videos_url` + `<id>.mp4`, branche `claude/takwa-videos-…`) : dans la page Buffer, `fetch` de l'URL puis `DataTransfer` vers le champ `input[type=file]` (Buffer accepte, contrairement à TikTok).
-3. Coller la `legende`, puis « Prochain disponible » > « Définir la date et l'heure ». Astuce : si l'heure tapée ne s'applique pas, taper d'abord une autre heure puis la bonne ; midi pile ne passe pas (utiliser 12:15).
+3. Coller la `legende`, puis « Prochain disponible » > « Définir la date et l'heure ». Astuce : dans le champ heure, taper d'abord une autre heure + Tab, puis la bonne heure + Tab (Tab, pas Entrée), et vérifier la date et l'heure affichées à côté de « Programmer une publication ».
 4. « Programmer une publication », puis passer le `statut` à `programmée` dans `donnees/tiktok.json`.
 5. Nouvelles vidéos : les fabriquer avec `tiktok/generer.js` et les pousser sur une branche `claude/takwa-videos-<horodatage>` pour avoir une URL publique.
 
