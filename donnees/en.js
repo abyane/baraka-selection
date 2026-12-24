@@ -7,7 +7,7 @@
    ============================================================ */
 const SITE_EN = {
   slogan: "The best of Amazon for everyday Muslim life",
-  description: "Prayer rugs, Quran, bakhoor, Ramadan decor, Eid gifts and modest fashion: our pick of the best products for the Muslim community in Canada, on Amazon.ca."
+  description: "Prayer rugs, the Holy Book, bakhoor, modest fashion, Ramadan and Eid decor: our pick of the best products for the Muslim community in Canada, on Amazon.ca."
 };
 
 const CATEGORIES_EN = {

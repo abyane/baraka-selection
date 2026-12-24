@@ -21,13 +21,13 @@ body{width:2560px;height:1440px;overflow:hidden;background:radial-gradient(ellip
 .logo svg{width:250px;height:250px}
 .t{text-align:left}
 .s{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.34em;font-size:26px;color:#e0bd5c}
-h1{font-weight:600;font-size:132px;line-height:1.02;margin:10px 0 6px}h1 span{background:linear-gradient(135deg,#f6e19a,#d4af37 50%,#a3801f);-webkit-background-clip:text;background-clip:text;color:transparent}
-p{font-size:40px;color:#efe6cf;font-weight:500}
+h1{font-weight:600;font-size:122px;line-height:1;margin:10px 0 6px}h1 span{background:linear-gradient(135deg,#f6e19a,#d4af37 50%,#a3801f);-webkit-background-clip:text;background-clip:text;color:transparent}
+p{font-size:42px;line-height:1.15;color:#efe6cf;font-weight:500}
 .u{font-family:Inter,sans-serif;font-size:24px;letter-spacing:.14em;color:#c9b98a;margin-top:14px}
 .l{position:absolute;top:50%;width:2px;height:520px;transform:translateY(-50%);background:linear-gradient(transparent,#c9a74e,transparent)}
 </style></head><body><div class="m"></div><div class="l" style="left:420px"></div><div class="l" style="right:420px"></div>
 <div class="sur"><div class="logo">${logo}</div><div class="t"><div class="s">UN SHORT PAR JOUR · VIE MUSULMANE AU QUOTIDIEN</div>
-<h1>Baraka <span>Sélection</span></h1><p>Prière · Coran · Bakhour · Mode pudique · Ramadan et Aïd</p><div class="u">BARAKASELECTION.CA · LIVRÉ PARTOUT AU CANADA</div></div></div></body></html>`;
+<h1>Baraka <span>Sélection</span></h1><p>Tapis de prière · Livre Saint · Bakhour<br>Mode pudique · Décoration pour Ramadan et Aïd</p><div class="u">BARAKASELECTION.CA · LIVRÉ PARTOUT AU CANADA</div></div></div></body></html>`;
 
 const PHOTO = `<!DOCTYPE html><html><body style="margin:0;width:800px;height:800px;overflow:hidden">${logo.replace(/width="\d+" height="\d+"/, 'width="800" height="800"')}</body></html>`;
 
