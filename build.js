@@ -164,7 +164,7 @@ const TX = {
   fr: {
     accueilTitre: `${SITE.nom} | Tapis de prière, bakhour, Coran et cadeaux de l'Aïd au Canada`, desc: SITE.description,
     h1: "Produits islamiques sélectionnés pour vous, livrés partout au Canada",
-    heroP: "Tapis de prière, Corans, bakhour, décoration du Ramadan, cadeaux de l'Aïd, mode pudique : nous repérons sur Amazon.ca les articles les mieux notés pour vous faire gagner du temps.",
+    heroP: "Tapis de prière, Livre Saint, bakhour, mode pudique, décoration pour Ramadan et Aïd : nous repérons sur Amazon.ca les articles les mieux notés pour vous faire gagner du temps.",
     decouvrir: "Découvrir la sélection", lireGuides: "Lire nos guides", nosCats: "Nos catégories", nosCatsP: "Choisissez un univers pour voir toute la sélection.",
     toute: "Toute la sélection", vedette: "Nos coups de cœur", voirTout: n => `Voir les ${n} produits`, nb: n => `${n} produits, livraison et retours gérés par Amazon.ca.`, rech: "Rechercher un produit", ph: "Rechercher : tapis, coran, bakhour, hijab…",
     vide: "Aucun produit trouvé.", nosGuides: "Nos guides d'achat", nosGuidesP: "Des conseils honnêtes pour bien choisir.",
@@ -201,7 +201,7 @@ const TX = {
   en: {
     accueilTitre: `${SITE.nom} | Prayer rugs, bakhoor, Quran and Eid gifts in Canada`, desc: SITE_EN.description,
     h1: "Islamic products hand-picked for you, delivered across Canada",
-    heroP: "Prayer rugs, Qurans, bakhoor, Ramadan decor, Eid gifts and modest fashion: we find the best-rated items on Amazon.ca to save you time.",
+    heroP: "Prayer rugs, the Holy Book, bakhoor, modest fashion, Ramadan and Eid decor: we find the best-rated items on Amazon.ca to save you time.",
     decouvrir: "Browse the selection", lireGuides: "Read our guides", nosCats: "Our categories", nosCatsP: "Pick a category to see the full selection.",
     toute: "The full selection", vedette: "Our top picks", voirTout: n => `See all ${n} products`, nb: n => `${n} products, shipping and returns handled by Amazon.ca.`, rech: "Search for a product", ph: "Search: prayer rug, Quran, bakhoor, hijab…",
     vide: "No products found.", nosGuides: "Our buying guides", nosGuidesP: "Honest advice to help you choose.",

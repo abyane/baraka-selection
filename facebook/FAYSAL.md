@@ -31,6 +31,7 @@
 
 ## Instagram (@barakaselection)
 - Mêmes publications que Facebook, aux mêmes heures, programmées depuis Business Suite (le compte doit être relié à la page dans Business Suite).
+- Formule de la marque (Aby, 24/12/2026), dans toutes les bios et sur tous les visuels de marque : « Tapis de prière, Livre Saint, bakhour, mode pudique, décoration pour Ramadan et Aïd » (majuscules à Livre Saint). Couverture et image de partage du site : `node facebook/page/generer.js`.
 - Bio : version courte (150 caractères max) de la bio Facebook. Jamais d'adresse postale sur le profil.
 - Suivis : seulement des comptes de la même niche (vie musulmane, mode pudique, parfums orientaux, livres, associations musulmanes du Canada). Quelques-uns par séance, jamais en masse (compte neuf).
 
