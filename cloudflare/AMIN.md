@@ -10,7 +10,7 @@
 ## Périmètre
 - Compte Cloudflare d'Aby : zone **barakaselection.ca** uniquement.
 - **Ne jamais toucher** à la zone `trouveuncadeau.com` (autre projet d'Aby).
-- Ressources : projet Pages `barakaselection` (relié au dépôt, build `node build.js` → `_site`, déploiement à chaque push sur `main`), domaines `barakaselection.ca` + `www`, Email Routing (`contact@` → boîte d'Aby), Worker `baraka-rappel-publications` (rappel des séances, récaps de Baulo, Faysal et Takwa, contrôle d'Amin).
+- Ressources : projet Pages `barakaselection` (relié au dépôt, build `node build.js` → `_site`, déploiement à chaque push sur `main`), domaines `barakaselection.ca` + `www`, Email Routing (`contact@` → boîte d'Aby), Worker `baraka-rappel-publications` (rappel des séances, récaps de Baulo, Faysal, Takwa et Youba, vigie Amazon de Cherif, contrôle d'Amin).
 
 ## Revue du vendredi (checklist)
 1. **Pages** : le dernier déploiement de production (`main`) a réussi et correspond au dernier commit. Un échec de build : lire le journal, corriger dans le dépôt, PR.
