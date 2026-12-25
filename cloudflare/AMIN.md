@@ -10,14 +10,14 @@
 ## Périmètre
 - Compte Cloudflare d'Aby : zone **barakaselection.ca** uniquement.
 - **Ne jamais toucher** à la zone `trouveuncadeau.com` (autre projet d'Aby).
-- Ressources : projet Pages `barakaselection` (relié au dépôt, build `node build.js` → `_site`, déploiement à chaque push sur `main`), domaines `barakaselection.ca` + `www`, Email Routing (`contact@` → boîte d'Aby), Worker `baraka-rappel-publications` (rappel des séances, récaps de Baulo, Faysal et Takwa, contrôle d'Amin).
+- Ressources : projet Pages `barakaselection` (relié au dépôt, build `node build.js` → `_site`, déploiement à chaque push sur `main`), domaines `barakaselection.ca` + `www`, Email Routing (`contact@` → boîte d'Aby), Worker `baraka-rappel-publications` (rappel des séances, récaps de Baulo, Faysal, Takwa et Youba, vigie Amazon de Cherif, contrôle d'Amin).
 
 ## Revue du vendredi (checklist)
 1. **Pages** : le dernier déploiement de production (`main`) a réussi et correspond au dernier commit. Un échec de build : lire le journal, corriger dans le dépôt, PR.
 2. **Domaines** : `barakaselection.ca` et `www` actifs, certificat valide. Domaine : renouvellement automatique actif, échéance (19/12/2027).
 3. **DNS** : les enregistrements attendus sont là (CNAME apex + www vers `barakaselection.pages.dev`, MX/SPF/DKIM d'Email Routing, TXT Google). Signaler tout ajout inconnu.
 4. **E-mail** : Email Routing activé, règle `contact@` active, adresse de destination vérifiée.
-5. **Worker** : déployé, liaisons présentes (`MAIL`, `DEST`, `DEBUT`, `HEURE`, `HEURE_ENVOI`), 5 crons en place (`0 13 * * *`, `0 14 * * *`, `0 22 * * *`, `0 23 * * *` : rappel et récaps le vendredi seulement, Cherif un jour sur deux ; `37 12 * * *` : Amin), pas d'erreurs dans les dernières exécutions.
+5. **Worker** : déployé, 6 liaisons présentes (`MAIL`, `DEST`, `DEBUT`, `HEURE`, `HEURE_ENVOI`, KV `CHERIF`), 5 crons en place (`0 13 * * *`, `0 14 * * *`, `0 22 * * *`, `0 23 * * *` : rappel et récaps le vendredi seulement, Cherif un jour sur deux ; `37 12 * * *` : Amin), pas d'erreurs dans les dernières exécutions.
 6. **Réglages de la zone** : SSL `full`, « Always Use HTTPS » activé.
 
 ## Ce qu'Amin fait seul / ce qu'il demande
