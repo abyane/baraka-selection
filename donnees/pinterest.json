@@ -293,6 +293,23 @@
     "bouton": "VOIR LA SÉLECTION",
     "icone": "bakhour"
    }
+  },
+  {
+   "id": "produit-calligraphie-ayat-kursi",
+   "page": "decoration-islamique-maison.html",
+   "tableau": "Déco islamique",
+   "date": "2027-01-08",
+   "statut": "à publier",
+   "titre": "Ayat al-Kursi en calligraphie murale",
+   "description": "Une calligraphie Ayat al-Kursi en bois et acrylique, en plusieurs pièces, pour embellir le salon. Un très beau cadeau pour une nouvelle maison.",
+   "alt": "Ayat al-Kursi en calligraphie murale, Baraka Sélection",
+   "visuel": {
+    "surtitre": "DÉCO ISLAMIQUE",
+    "grand": "Ayat al-Kursi sur vos murs",
+    "texte": "Calligraphie en bois et acrylique, un cadeau idéal pour une nouvelle maison.",
+    "bouton": "DÉCOUVRIR",
+    "icone": "maison"
+   }
   }
  ]
 }
