@@ -60,5 +60,5 @@
   - suivre 2 à 5 pages de la niche (mosquées et associations du Québec et du Canada, mode pudique, librairies et parfums orientaux) ;
   - aimer 3 à 5 publications récentes de ces pages et laisser 1 ou 2 commentaires sincères et courts (une invocation, un mot d'encouragement), jamais de lien ni de pub dans un commentaire.
 - Chaque texte de publication se termine par un appel à suivre la page, par exemple : « Suivez Baraka Sélection pour ne rien manquer avant le Ramadan 🤍 ».
-- Inviter à suivre la page les personnes qui aiment ou commentent nos publications (bouton « Inviter » sur la liste des réactions), selon le choix d'Aby.
+- Pas d'invitations (choix d'Aby, 25/12) : ni ses amis Facebook, ni les personnes qui réagissent. Les abonnés viennent de l'engagement et des appels à suivre dans les publications.
 - Pages suivies le 24/12 : Mosquées de Montréal, MAC Montreal, Mosquée NDG Montréal, Muslim Welfare Canada, Muslim Business Expo - Canada.
