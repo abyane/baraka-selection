@@ -1,298 +1,298 @@
 {
-  "note": "Épingles gérées par Baulo, l'agent Pinterest. statut : à publier | programmée | publiée. date = jour de publication (heure de Montréal).",
-  "tableaux": {
-    "priere": "Prière",
-    "coran": "Coran et livres islamiques",
-    "ramadan": "Ramadan",
-    "enfants": "Enfants musulmans",
-    "mode": "Mode pudique",
-    "parfums": "Musc et parfums",
-    "maison": "Déco islamique",
-    "bakhour": "Bakhour et Oud",
-    "cadeaux": "Cadeaux de l'Aïd"
+ "note": "Épingles gérées par Baulo, l'agent Pinterest. statut : à publier | programmée | publiée. date = jour de publication (heure de Montréal).",
+ "tableaux": {
+  "priere": "Prière",
+  "coran": "Coran et livres islamiques",
+  "ramadan": "Ramadan",
+  "enfants": "Enfants musulmans",
+  "mode": "Mode pudique",
+  "parfums": "Musc et parfums",
+  "maison": "Déco islamique",
+  "bakhour": "Bakhour et Oud",
+  "cadeaux": "Cadeaux de l'Aïd"
+ },
+ "epingles": [
+  {
+   "id": "epingle-1-ramadan-2027",
+   "page": "preparer-ramadan-2027.html",
+   "tableau": "Ramadan",
+   "date": "2026-12-21",
+   "statut": "publiée",
+   "titre": "Checklist Ramadan 2027 à imprimer",
+   "description": "Tout ce qu'il faut préparer pour le Ramadan : coin prière, décoration, repas et activités pour les enfants, avec les dates prévues au Canada.",
+   "alt": "Checklist pour préparer le Ramadan 2027, Baraka Sélection"
   },
-  "epingles": [
-    {
-      "id": "epingle-1-ramadan-2027",
-      "page": "preparer-ramadan-2027.html",
-      "tableau": "Ramadan",
-      "date": "2026-12-21",
-      "statut": "publiée",
-      "titre": "Checklist Ramadan 2027 à imprimer",
-      "description": "Tout ce qu'il faut préparer pour le Ramadan : coin prière, décoration, repas et activités pour les enfants, avec les dates prévues au Canada.",
-      "alt": "Checklist pour préparer le Ramadan 2027, Baraka Sélection"
-    },
-    {
-      "id": "epingle-2-tapis-de-priere",
-      "page": "meilleur-tapis-de-priere.html",
-      "tableau": "Déco islamique",
-      "date": "2026-12-21",
-      "statut": "publiée",
-      "titre": "Quel tapis de prière choisir ?",
-      "description": "Rembourré, en velours, de voyage ou pour enfant : le comparatif pour bien choisir son tapis de prière.",
-      "alt": "Guide pour choisir un tapis de prière, Baraka Sélection"
-    },
-    {
-      "id": "epingle-3-bakhour",
-      "page": "choisir-bakhour.html",
-      "tableau": "Bakhour et Oud",
-      "date": "2026-12-22",
-      "statut": "publiée",
-      "titre": "Bakhour : le guide pour débuter",
-      "description": "Bois d'oud, tablettes, dukhoon : quel bakhour choisir et comment l'utiliser pour parfumer la maison.",
-      "alt": "Guide pour bien choisir son bakhour, Baraka Sélection"
-    },
-    {
-      "id": "epingle-4-cadeaux-aid-homme",
-      "page": "cadeau-aid-homme.html",
-      "tableau": "Cadeaux de l'Aïd",
-      "date": "2026-12-23",
-      "statut": "publiée",
-      "titre": "10 idées cadeaux de l'Aïd pour homme",
-      "description": "Qamis, oud, tasbih, bakhour : des idées pour un mari, un père ou un frère.",
-      "alt": "Idées cadeaux de l'Aïd pour homme, Baraka Sélection"
-    },
-    {
-      "id": "epingle-5-coran-enfant",
-      "page": "coran-pour-enfant.html",
-      "tableau": "Enfants musulmans",
-      "date": "2026-12-24",
-      "statut": "publiée",
-      "titre": "Coran pour enfant selon l'âge",
-      "description": "Stylo lecteur, Juz Amma, Coran tajwid : lequel choisir de 3 à 15 ans.",
-      "alt": "Choisir un Coran pour enfant selon l'âge, Baraka Sélection"
-    },
-    {
-      "id": "epingle-6-mabkhara",
-      "page": "utiliser-mabkhara.html",
-      "tableau": "Bakhour et Oud",
-      "date": "2026-12-25",
-      "statut": "publiée",
-      "titre": "Comment utiliser une mabkhara",
-      "description": "Le pas-à-pas pour allumer le charbon et parfumer la maison sans fumée noire.",
-      "alt": "Comment utiliser une mabkhara, Baraka Sélection",
-      "publiee": "2026-12-25"
-    },
-    {
-      "id": "cadeaux-aid-famille",
-      "page": "cadeaux-aid.html",
-      "tableau": "Cadeaux de l'Aïd",
-      "date": "2026-12-26",
-      "statut": "à publier",
-      "titre": "Idées cadeaux de l'Aïd pour toute la famille",
-      "description": "Pour elle, pour lui, pour les enfants : nos meilleures idées cadeaux pour l'Aïd el-Fitr et l'Aïd el-Adha 2027, livrées au Canada.",
-      "alt": "Idées cadeaux de l'Aïd pour toute la famille, Baraka Sélection",
-      "visuel": {
-        "surtitre": "IDÉES CADEAUX",
-        "grand": "Cadeaux de l’Aïd pour toute la famille",
-        "texte": "Parfums, bakhour, mode pudique, livres et jouets, livrés partout au Canada.",
-        "bouton": "VOIR LES IDÉES",
-        "icone": "ramadan"
-      }
-    },
-    {
-      "id": "produit-horloge-azan",
-      "page": "tapis-de-priere-et-accessoires.html",
-      "tableau": "Prière",
-      "date": "2026-12-27",
-      "statut": "à publier",
-      "titre": "Horloge adhan : ne manquez plus une prière",
-      "description": "Une horloge qui joue l'adhan automatiquement cinq fois par jour. Notre coup de cœur pour la maison, et une belle idée cadeau.",
-      "alt": "Horloge adhan : ne manquez plus une prière, Baraka Sélection",
-      "visuel": {
-        "surtitre": "COUP DE CŒUR",
-        "grand": "L’horloge qui annonce l’adhan",
-        "texte": "Les cinq prières à l’heure, avec 5 voix au choix. Une belle idée cadeau.",
-        "bouton": "DÉCOUVRIR",
-        "icone": "priere"
-      }
-    },
-    {
-      "id": "selection-coran",
-      "page": "coran-et-livres-islamiques.html",
-      "tableau": "Coran et livres islamiques",
-      "date": "2026-12-28",
-      "statut": "à publier",
-      "titre": "Coran arabe-français et livres islamiques",
-      "description": "Coran avec traduction et phonétique, Riyad as-Salihin, méthodes pour apprendre l'arabe : notre sélection disponible au Canada.",
-      "alt": "Coran arabe-français et livres islamiques, Baraka Sélection",
-      "visuel": {
-        "surtitre": "NOTRE SÉLECTION",
-        "grand": "Coran et livres islamiques",
-        "texte": "Corans bilingues, hadiths et méthodes d’arabe, pour débuter comme pour approfondir.",
-        "bouton": "VOIR LA SÉLECTION",
-        "icone": "coran"
-      }
-    },
-    {
-      "id": "selection-mode",
-      "page": "mode-pudique-hijab-abaya-qamis.html",
-      "tableau": "Mode pudique",
-      "date": "2026-12-29",
-      "statut": "à publier",
-      "titre": "Mode pudique : hijab, abaya et qamis",
-      "description": "Hijabs en jersey, abayas, qamis et sous-hijabs : notre sélection de mode pudique élégante, livrée partout au Canada.",
-      "alt": "Mode pudique : hijab, abaya et qamis, Baraka Sélection",
-      "visuel": {
-        "surtitre": "MODE PUDIQUE",
-        "grand": "Hijab, abaya et qamis",
-        "texte": "Des pièces élégantes et confortables, choisies pour le quotidien et les jours de fête.",
-        "bouton": "VOIR LA SÉLECTION",
-        "icone": "mode"
-      }
-    },
-    {
-      "id": "produit-coffret-bakhour",
-      "page": "bakhour-oud-et-brule-encens.html",
-      "tableau": "Bakhour et Oud",
-      "date": "2026-12-30",
-      "statut": "à publier",
-      "titre": "Coffret de bakhour : l'idée cadeau parfumée",
-      "description": "Un assortiment de bakhours au bois d'agar pour découvrir plusieurs parfums. Parfait à offrir, ou pour parfumer sa maison.",
-      "alt": "Coffret de bakhour : l'idée cadeau parfumée, Baraka Sélection",
-      "visuel": {
-        "surtitre": "COUP DE CŒUR",
-        "grand": "Le coffret découverte de bakhour",
-        "texte": "Plusieurs bakhours au bois d’agar pour trouver son parfum préféré.",
-        "bouton": "DÉCOUVRIR",
-        "icone": "bakhour"
-      }
-    },
-    {
-      "id": "selection-ramadan-deco",
-      "page": "decoration-ramadan-et-aid.html",
-      "tableau": "Ramadan",
-      "date": "2026-12-31",
-      "statut": "à publier",
-      "titre": "Décoration du Ramadan et de l'Aïd",
-      "description": "Guirlandes Ramadan Kareem, lanternes, calendrier du Ramadan pour enfants : nos idées pour rendre la maison festive.",
-      "alt": "Décoration du Ramadan et de l'Aïd, Baraka Sélection",
-      "visuel": {
-        "surtitre": "DÉCORATION",
-        "grand": "Une maison festive pour le Ramadan",
-        "texte": "Guirlandes lune et étoiles, lanternes et calendrier pour les enfants.",
-        "bouton": "VOIR LA DÉCO",
-        "icone": "ramadan"
-      }
-    },
-    {
-      "id": "selection-enfants",
-      "page": "cadeaux-islamiques-enfants.html",
-      "tableau": "Enfants musulmans",
-      "date": "2027-01-01",
-      "statut": "à publier",
-      "titre": "Livres et jouets islamiques pour enfants",
-      "description": "Histoires des prophètes, Juz Amma, jeux d'alphabet arabe : des cadeaux qui transmettent les valeurs de l'islam en s'amusant.",
-      "alt": "Livres et jouets islamiques pour enfants, Baraka Sélection",
-      "visuel": {
-        "surtitre": "POUR LES ENFANTS",
-        "grand": "Transmettre l’islam en s’amusant",
-        "texte": "Histoires des prophètes, Juz Amma et jeux pour apprendre l’alphabet arabe.",
-        "bouton": "VOIR LES IDÉES",
-        "icone": "enfants"
-      }
-    },
-    {
-      "id": "produit-coran-phonetique",
-      "page": "coran-et-livres-islamiques.html",
-      "tableau": "Coran et livres islamiques",
-      "date": "2027-01-02",
-      "statut": "à publier",
-      "titre": "Coran arabe-français avec phonétique",
-      "description": "Le texte arabe, la traduction française et la phonétique côte à côte : le Coran idéal pour débuter ou pour offrir.",
-      "alt": "Coran arabe-français avec phonétique, Baraka Sélection",
-      "visuel": {
-        "surtitre": "L’ESSENTIEL",
-        "grand": "Le Coran arabe-français-phonétique",
-        "texte": "Arabe, traduction et phonétique côte à côte : idéal pour débuter.",
-        "bouton": "DÉCOUVRIR",
-        "icone": "coran"
-      }
-    },
-    {
-      "id": "selection-parfums",
-      "page": "musc-parfum-oud-et-soins.html",
-      "tableau": "Musc et parfums",
-      "date": "2027-01-03",
-      "statut": "à publier",
-      "titre": "Musc, parfums à l'oud et soins naturels",
-      "description": "Musc blanc, huiles parfumées à l'oud, huile de nigelle bio : notre sélection de parfums et de soins, livrée au Canada.",
-      "alt": "Musc, parfums à l'oud et soins naturels, Baraka Sélection",
-      "visuel": {
-        "surtitre": "MUSC ET OUD",
-        "grand": "Musc, oud et soins naturels",
-        "texte": "Musc, huiles parfumées à l’oud, huile de nigelle : l’élégance au naturel.",
-        "bouton": "VOIR LA SÉLECTION",
-        "icone": "parfums"
-      }
-    },
-    {
-      "id": "selection-maison",
-      "page": "decoration-islamique-maison.html",
-      "tableau": "Déco islamique",
-      "date": "2027-01-04",
-      "statut": "à publier",
-      "titre": "Décoration islamique pour la maison",
-      "description": "Calligraphie arabe, tableaux Ayat al-Kursi, objets de déco : des idées pour un intérieur serein qui respire la baraka.",
-      "alt": "Décoration islamique pour la maison, Baraka Sélection",
-      "visuel": {
-        "surtitre": "DÉCO ISLAMIQUE",
-        "grand": "Une maison qui respire la baraka",
-        "texte": "Calligraphies, tableaux et objets pour un intérieur serein.",
-        "bouton": "VOIR LA DÉCO",
-        "icone": "maison"
-      }
-    },
-    {
-      "id": "produit-tapis-rembourre",
-      "page": "tapis-de-priere-et-accessoires.html",
-      "tableau": "Prière",
-      "date": "2027-01-05",
-      "statut": "à publier",
-      "titre": "Tapis de prière épais et rembourré",
-      "description": "Un tapis de prière très rembourré, doux pour les genoux pendant les longues prières. Livré avec un chapelet.",
-      "alt": "Tapis de prière épais et rembourré, Baraka Sélection",
-      "visuel": {
-        "surtitre": "LE PLUS APPRÉCIÉ",
-        "grand": "Le tapis de prière épais et moelleux",
-        "texte": "Doux pour les genoux, même pendant les longues prières de tarawih.",
-        "bouton": "DÉCOUVRIR",
-        "icone": "priere"
-      }
-    },
-    {
-      "id": "selection-priere",
-      "page": "tapis-de-priere-et-accessoires.html",
-      "tableau": "Prière",
-      "date": "2027-01-06",
-      "statut": "à publier",
-      "titre": "Tapis de prière, tasbih et accessoires",
-      "description": "Tapis, chapelets, boussoles qibla et horloges adhan : les objets qui accompagnent les cinq prières du quotidien.",
-      "alt": "Tapis de prière, tasbih et accessoires, Baraka Sélection",
-      "visuel": {
-        "surtitre": "NOTRE SÉLECTION",
-        "grand": "Tout pour la prière",
-        "texte": "Tapis, tasbih, boussole qibla et horloges adhan.",
-        "bouton": "VOIR LA SÉLECTION",
-        "icone": "priere"
-      }
-    },
-    {
-      "id": "selection-bakhour",
-      "page": "bakhour-oud-et-brule-encens.html",
-      "tableau": "Bakhour et Oud",
-      "date": "2027-01-07",
-      "statut": "à publier",
-      "titre": "Bakhour, oud et brûle-encens",
-      "description": "Bakhour au bois d'oud, coffrets découverte et brûle-encens : tout pour parfumer sa maison à l'orientale.",
-      "alt": "Bakhour, oud et brûle-encens, Baraka Sélection",
-      "visuel": {
-        "surtitre": "BAKHOUR ET OUD",
-        "grand": "Parfumer sa maison à l’orientale",
-        "texte": "Bakhour, bois d’oud et brûle-encens, sélectionnés avec soin.",
-        "bouton": "VOIR LA SÉLECTION",
-        "icone": "bakhour"
-      }
-    }
-  ]
+  {
+   "id": "epingle-2-tapis-de-priere",
+   "page": "meilleur-tapis-de-priere.html",
+   "tableau": "Déco islamique",
+   "date": "2026-12-21",
+   "statut": "publiée",
+   "titre": "Quel tapis de prière choisir ?",
+   "description": "Rembourré, en velours, de voyage ou pour enfant : le comparatif pour bien choisir son tapis de prière.",
+   "alt": "Guide pour choisir un tapis de prière, Baraka Sélection"
+  },
+  {
+   "id": "epingle-3-bakhour",
+   "page": "choisir-bakhour.html",
+   "tableau": "Bakhour et Oud",
+   "date": "2026-12-22",
+   "statut": "publiée",
+   "titre": "Bakhour : le guide pour débuter",
+   "description": "Bois d'oud, tablettes, dukhoon : quel bakhour choisir et comment l'utiliser pour parfumer la maison.",
+   "alt": "Guide pour bien choisir son bakhour, Baraka Sélection"
+  },
+  {
+   "id": "epingle-4-cadeaux-aid-homme",
+   "page": "cadeau-aid-homme.html",
+   "tableau": "Cadeaux de l'Aïd",
+   "date": "2026-12-23",
+   "statut": "publiée",
+   "titre": "10 idées cadeaux de l'Aïd pour homme",
+   "description": "Qamis, oud, tasbih, bakhour : des idées pour un mari, un père ou un frère.",
+   "alt": "Idées cadeaux de l'Aïd pour homme, Baraka Sélection"
+  },
+  {
+   "id": "epingle-5-coran-enfant",
+   "page": "coran-pour-enfant.html",
+   "tableau": "Enfants musulmans",
+   "date": "2026-12-24",
+   "statut": "publiée",
+   "titre": "Coran pour enfant selon l'âge",
+   "description": "Stylo lecteur, Juz Amma, Coran tajwid : lequel choisir de 3 à 15 ans.",
+   "alt": "Choisir un Coran pour enfant selon l'âge, Baraka Sélection"
+  },
+  {
+   "id": "epingle-6-mabkhara",
+   "page": "utiliser-mabkhara.html",
+   "tableau": "Bakhour et Oud",
+   "date": "2026-12-25",
+   "statut": "publiée",
+   "titre": "Comment utiliser une mabkhara",
+   "description": "Le pas-à-pas pour allumer le charbon et parfumer la maison sans fumée noire.",
+   "alt": "Comment utiliser une mabkhara, Baraka Sélection",
+   "publiee": "2026-12-25"
+  },
+  {
+   "id": "cadeaux-aid-famille",
+   "page": "cadeaux-aid.html",
+   "tableau": "Cadeaux de l'Aïd",
+   "date": "2026-12-26",
+   "statut": "à publier",
+   "titre": "Idées cadeaux de l'Aïd pour toute la famille",
+   "description": "Pour elle, pour lui, pour les enfants : nos meilleures idées cadeaux pour l'Aïd el-Fitr et l'Aïd el-Adha 2027, livrées au Canada.",
+   "alt": "Idées cadeaux de l'Aïd pour toute la famille, Baraka Sélection",
+   "visuel": {
+    "surtitre": "IDÉES CADEAUX",
+    "grand": "Cadeaux de l’Aïd pour toute la famille",
+    "texte": "Parfums, bakhour, mode pudique, livres et jouets, livrés partout au Canada.",
+    "bouton": "VOIR LES IDÉES",
+    "icone": "ramadan"
+   }
+  },
+  {
+   "id": "produit-horloge-azan",
+   "page": "tapis-de-priere-et-accessoires.html",
+   "tableau": "Prière",
+   "date": "2026-12-27",
+   "statut": "à publier",
+   "titre": "Horloge adhan : ne manquez plus une prière",
+   "description": "Une horloge qui joue l'adhan automatiquement cinq fois par jour. Notre coup de cœur pour la maison, et une belle idée cadeau.",
+   "alt": "Horloge adhan : ne manquez plus une prière, Baraka Sélection",
+   "visuel": {
+    "surtitre": "COUP DE CŒUR",
+    "grand": "L’horloge qui annonce l’adhan",
+    "texte": "Les cinq prières à l’heure, avec 5 voix au choix. Une belle idée cadeau.",
+    "bouton": "DÉCOUVRIR",
+    "icone": "priere"
+   }
+  },
+  {
+   "id": "selection-coran",
+   "page": "coran-et-livres-islamiques.html",
+   "tableau": "Coran et livres islamiques",
+   "date": "2026-12-28",
+   "statut": "à publier",
+   "titre": "Coran arabe-français et livres islamiques",
+   "description": "Coran avec traduction et phonétique, Riyad as-Salihin, méthodes pour apprendre l'arabe : notre sélection disponible au Canada.",
+   "alt": "Coran arabe-français et livres islamiques, Baraka Sélection",
+   "visuel": {
+    "surtitre": "NOTRE SÉLECTION",
+    "grand": "Coran et livres islamiques",
+    "texte": "Corans bilingues, hadiths et méthodes d’arabe, pour débuter comme pour approfondir.",
+    "bouton": "VOIR LA SÉLECTION",
+    "icone": "coran"
+   }
+  },
+  {
+   "id": "selection-mode",
+   "page": "mode-pudique-hijab-abaya-qamis.html",
+   "tableau": "Mode pudique",
+   "date": "2026-12-29",
+   "statut": "à publier",
+   "titre": "Mode pudique : hijab, abaya et qamis",
+   "description": "Hijabs en jersey, abayas, qamis et sous-hijabs : notre sélection de mode pudique élégante, livrée partout au Canada.",
+   "alt": "Mode pudique : hijab, abaya et qamis, Baraka Sélection",
+   "visuel": {
+    "surtitre": "MODE PUDIQUE",
+    "grand": "Hijab, abaya et qamis",
+    "texte": "Des pièces élégantes et confortables, choisies pour le quotidien et les jours de fête.",
+    "bouton": "VOIR LA SÉLECTION",
+    "icone": "mode"
+   }
+  },
+  {
+   "id": "produit-coffret-bakhour",
+   "page": "bakhour-oud-et-brule-encens.html",
+   "tableau": "Bakhour et Oud",
+   "date": "2026-12-30",
+   "statut": "à publier",
+   "titre": "Coffret de bakhour : l'idée cadeau parfumée",
+   "description": "Un assortiment de bakhours au bois d'agar pour découvrir plusieurs parfums. Parfait à offrir, ou pour parfumer sa maison.",
+   "alt": "Coffret de bakhour : l'idée cadeau parfumée, Baraka Sélection",
+   "visuel": {
+    "surtitre": "COUP DE CŒUR",
+    "grand": "Le coffret découverte de bakhour",
+    "texte": "Plusieurs bakhours au bois d’agar pour trouver son parfum préféré.",
+    "bouton": "DÉCOUVRIR",
+    "icone": "bakhour"
+   }
+  },
+  {
+   "id": "selection-ramadan-deco",
+   "page": "decoration-ramadan-et-aid.html",
+   "tableau": "Ramadan",
+   "date": "2026-12-31",
+   "statut": "à publier",
+   "titre": "Décoration du Ramadan et de l'Aïd",
+   "description": "Guirlandes Ramadan Kareem, lanternes, calendrier du Ramadan pour enfants : nos idées pour rendre la maison festive.",
+   "alt": "Décoration du Ramadan et de l'Aïd, Baraka Sélection",
+   "visuel": {
+    "surtitre": "DÉCORATION",
+    "grand": "Une maison festive pour le Ramadan",
+    "texte": "Guirlandes lune et étoiles, lanternes et calendrier pour les enfants.",
+    "bouton": "VOIR LA DÉCO",
+    "icone": "ramadan"
+   }
+  },
+  {
+   "id": "selection-enfants",
+   "page": "cadeaux-islamiques-enfants.html",
+   "tableau": "Enfants musulmans",
+   "date": "2027-01-01",
+   "statut": "à publier",
+   "titre": "Livres et jouets islamiques pour enfants",
+   "description": "Histoires des prophètes, Juz Amma, jeux d'alphabet arabe : des cadeaux qui transmettent les valeurs de l'islam en s'amusant.",
+   "alt": "Livres et jouets islamiques pour enfants, Baraka Sélection",
+   "visuel": {
+    "surtitre": "POUR LES ENFANTS",
+    "grand": "Transmettre l’islam en s’amusant",
+    "texte": "Histoires des prophètes, Juz Amma et jeux pour apprendre l’alphabet arabe.",
+    "bouton": "VOIR LES IDÉES",
+    "icone": "enfants"
+   }
+  },
+  {
+   "id": "produit-coran-phonetique",
+   "page": "coran-et-livres-islamiques.html",
+   "tableau": "Coran et livres islamiques",
+   "date": "2027-01-02",
+   "statut": "à publier",
+   "titre": "Coran arabe-français avec phonétique",
+   "description": "Le texte arabe, la traduction française et la phonétique côte à côte : le Coran idéal pour débuter ou pour offrir.",
+   "alt": "Coran arabe-français avec phonétique, Baraka Sélection",
+   "visuel": {
+    "surtitre": "L’ESSENTIEL",
+    "grand": "Le Coran arabe-français-phonétique",
+    "texte": "Arabe, traduction et phonétique côte à côte : idéal pour débuter.",
+    "bouton": "DÉCOUVRIR",
+    "icone": "coran"
+   }
+  },
+  {
+   "id": "selection-parfums",
+   "page": "musc-parfum-oud-et-soins.html",
+   "tableau": "Musc et parfums",
+   "date": "2027-01-03",
+   "statut": "à publier",
+   "titre": "Musc, parfums à l'oud et soins naturels",
+   "description": "Musc blanc, huiles parfumées à l'oud, huile de nigelle bio : notre sélection de parfums et de soins, livrée au Canada.",
+   "alt": "Musc, parfums à l'oud et soins naturels, Baraka Sélection",
+   "visuel": {
+    "surtitre": "MUSC ET OUD",
+    "grand": "Musc, oud et soins naturels",
+    "texte": "Musc, huiles parfumées à l’oud, huile de nigelle : l’élégance au naturel.",
+    "bouton": "VOIR LA SÉLECTION",
+    "icone": "parfums"
+   }
+  },
+  {
+   "id": "selection-maison",
+   "page": "decoration-islamique-maison.html",
+   "tableau": "Déco islamique",
+   "date": "2027-01-04",
+   "statut": "à publier",
+   "titre": "Décoration islamique pour la maison",
+   "description": "Calligraphie arabe, tableaux Ayat al-Kursi, objets de déco : des idées pour un intérieur serein qui respire la baraka.",
+   "alt": "Décoration islamique pour la maison, Baraka Sélection",
+   "visuel": {
+    "surtitre": "DÉCO ISLAMIQUE",
+    "grand": "Une maison qui respire la baraka",
+    "texte": "Calligraphies, tableaux et objets pour un intérieur serein.",
+    "bouton": "VOIR LA DÉCO",
+    "icone": "maison"
+   }
+  },
+  {
+   "id": "produit-tapis-rembourre",
+   "page": "tapis-de-priere-et-accessoires.html",
+   "tableau": "Prière",
+   "date": "2027-01-05",
+   "statut": "à publier",
+   "titre": "Tapis de prière épais et rembourré",
+   "description": "Un tapis de prière très rembourré, doux pour les genoux pendant les longues prières. Livré avec un chapelet.",
+   "alt": "Tapis de prière épais et rembourré, Baraka Sélection",
+   "visuel": {
+    "surtitre": "LE PLUS APPRÉCIÉ",
+    "grand": "Le tapis de prière épais et moelleux",
+    "texte": "Doux pour les genoux, même pendant les longues prières de tarawih.",
+    "bouton": "DÉCOUVRIR",
+    "icone": "priere"
+   }
+  },
+  {
+   "id": "selection-priere",
+   "page": "tapis-de-priere-et-accessoires.html",
+   "tableau": "Prière",
+   "date": "2027-01-06",
+   "statut": "à publier",
+   "titre": "Tapis de prière, tasbih et accessoires",
+   "description": "Tapis, chapelets, boussoles qibla et horloges adhan : les objets qui accompagnent les cinq prières du quotidien.",
+   "alt": "Tapis de prière, tasbih et accessoires, Baraka Sélection",
+   "visuel": {
+    "surtitre": "NOTRE SÉLECTION",
+    "grand": "Tout pour la prière",
+    "texte": "Tapis, tasbih, boussole qibla et horloges adhan.",
+    "bouton": "VOIR LA SÉLECTION",
+    "icone": "priere"
+   }
+  },
+  {
+   "id": "selection-bakhour",
+   "page": "bakhour-oud-et-brule-encens.html",
+   "tableau": "Bakhour et Oud",
+   "date": "2027-01-07",
+   "statut": "à publier",
+   "titre": "Bakhour, oud et brûle-encens",
+   "description": "Bakhour au bois d'oud, coffrets découverte et brûle-encens : tout pour parfumer sa maison à l'orientale.",
+   "alt": "Bakhour, oud et brûle-encens, Baraka Sélection",
+   "visuel": {
+    "surtitre": "BAKHOUR ET OUD",
+    "grand": "Parfumer sa maison à l’orientale",
+    "texte": "Bakhour, bois d’oud et brûle-encens, sélectionnés avec soin.",
+    "bouton": "VOIR LA SÉLECTION",
+    "icone": "bakhour"
+   }
+  }
+ ]
 }
