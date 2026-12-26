@@ -78,7 +78,7 @@
    "page": "cadeaux-aid.html",
    "tableau": "Cadeaux de l'Aïd",
    "date": "2026-12-26",
-   "statut": "à publier",
+   "statut": "publiée",
    "titre": "Idées cadeaux de l'Aïd pour toute la famille",
    "description": "Pour elle, pour lui, pour les enfants : nos meilleures idées cadeaux pour l'Aïd el-Fitr et l'Aïd el-Adha 2027, livrées au Canada.",
    "alt": "Idées cadeaux de l'Aïd pour toute la famille, Baraka Sélection",
@@ -88,7 +88,8 @@
     "texte": "Parfums, bakhour, mode pudique, livres et jouets, livrés partout au Canada.",
     "bouton": "VOIR LES IDÉES",
     "icone": "ramadan"
-   }
+   },
+   "publiee": "2026-12-26"
   },
   {
    "id": "produit-horloge-azan",
