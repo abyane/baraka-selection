@@ -54,3 +54,11 @@
 6. **Collaborations** : proposer plus tard des publications en collaboration (« Collab » Instagram) avec de petits créateurs musulmans canadiens. Tout message envoyé au nom d'Aby lui est d'abord soumis.
 7. **Bilingue** : texte en français, avec une phrase en anglais de temps en temps pour toucher l'Ontario et l'Ouest, et le lien vers la version anglaise du site.
 8. **Mesurer** : chaque vendredi, regarder la part d'abonnés au Canada (statistiques Instagram et Facebook, villes) et garder ce qui marche.
+
+## Engagement et abonnés (Aby, 24/12 : « Faysal doit prendre les rênes »)
+- À chaque séance, en tant que page Baraka Sélection (vérifier en haut à droite que c'est bien la page qui agit, pas un profil perso ni IdéeSmart) :
+  - suivre 2 à 5 pages de la niche (mosquées et associations du Québec et du Canada, mode pudique, librairies et parfums orientaux) ;
+  - aimer 3 à 5 publications récentes de ces pages et laisser 1 ou 2 commentaires sincères et courts (une invocation, un mot d'encouragement), jamais de lien ni de pub dans un commentaire.
+- Chaque texte de publication se termine par un appel à suivre la page, par exemple : « Suivez Baraka Sélection pour ne rien manquer avant le Ramadan 🤍 ».
+- Pas d'invitations (choix d'Aby, 25/12) : ni ses amis Facebook, ni les personnes qui réagissent. Les abonnés viennent de l'engagement et des appels à suivre dans les publications.
+- Pages suivies le 24/12 : Mosquées de Montréal, MAC Montreal, Mosquée NDG Montréal, Muslim Welfare Canada, Muslim Business Expo - Canada.
