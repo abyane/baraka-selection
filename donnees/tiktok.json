@@ -575,6 +575,167 @@
     }
    ],
    "statut": "à publier"
+  },
+  {
+   "id": "tt-15-pudique-hiver",
+   "date": "2027-01-05",
+   "heure": "19:00",
+   "format": "liste",
+   "page": "mode-pudique-hijab-abaya-qamis.html",
+   "legende": "Pudique ET au chaud par -20 °C ❄️ 4 pièces qui changent l'hiver canadien. Tu ajouterais quoi ? #BarakaSélection #musulman #islam #muslimtiktok #modepudique #hijab #hivercanadien",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Hiver canadien",
+     "grand": "Pudique et au chaud par -20 °C ? C'est possible.",
+     "icone": "mode"
+    },
+    {
+     "type": "liste",
+     "sur": "Mode pudique",
+     "titre": "4 pièces qui changent tout",
+     "items": [
+      "Un hijab en jersey doublé",
+      "Un sous-hijab thermique",
+      "Une abaya en laine ou en molleton",
+      "Des manchettes pour couvrir les poignets"
+     ],
+     "d": 5600
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "La pudeur ne prend pas de vacances l'hiver.",
+     "petit": "Le froid non plus. Alors on s'équipe."
+    },
+    {
+     "type": "cta",
+     "icone": "mode",
+     "grand": "Notre sélection mode pudique",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-16-saviez-oud",
+   "date": "2027-01-07",
+   "heure": "19:00",
+   "format": "saviez",
+   "page": "bakhour-oud-et-brule-encens.html",
+   "legende": "Le oud, l'un des parfums les plus précieux du monde, naît… d'un arbre blessé 🌳 Tu le savais ? #BarakaSélection #musulman #islam #muslimtiktok #oud #bakhour #parfum",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Le saviez-vous ?",
+     "grand": "Le parfum le plus précieux naît d'un arbre blessé",
+     "icone": "parfums"
+    },
+    {
+     "type": "texte",
+     "grand": "L'aquilaria, un arbre d'Asie.",
+     "petit": "Quand il est attaqué par un champignon, il se défend."
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "Il fabrique une résine sombre et parfumée.",
+     "petit": "C'est elle qu'on appelle le oud."
+    },
+    {
+     "type": "liste",
+     "sur": "Pourquoi si cher ?",
+     "titre": "Il faut :",
+     "items": [
+      "Des années de formation",
+      "Un arbre sur dix environ",
+      "Un tri à la main"
+     ]
+    },
+    {
+     "type": "cta",
+     "icone": "bakhour",
+     "grand": "Oud et bakhour : notre guide",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-17-meilleur-jour",
+   "date": "2027-01-08",
+   "heure": "09:00",
+   "format": "rappel",
+   "page": "coran-et-livres-islamiques.html",
+   "legende": "Jumu'a Mubarak 🤍 Le meilleur jour de la semaine est là. Tu en fais quoi aujourd'hui ? #BarakaSélection #musulman #islam #muslimtiktok #jumuamubarak #vendredi",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "Jumu'a Mubarak",
+     "grand": "Le meilleur jour de la semaine",
+     "icone": "priere"
+    },
+    {
+     "type": "citation",
+     "grand": "Le meilleur jour sur lequel le soleil se soit levé est le vendredi.",
+     "ref": "Rapporté par Muslim (854)",
+     "d": 4600
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "sur": "Défi du jour",
+     "grand": "Une dou'a pour 3 personnes",
+     "petit": "Avant le Maghrib. Sans leur dire."
+    },
+    {
+     "type": "cta",
+     "icone": "priere",
+     "grand": "Tu relèves le défi ?",
+     "petit": "Écris « fait » en commentaire.",
+     "bouton": "Commente 🤍"
+    }
+   ],
+   "statut": "à publier"
+  },
+  {
+   "id": "tt-18-pov-bakhour",
+   "date": "2027-01-09",
+   "heure": "12:00",
+   "format": "pov",
+   "page": "bakhour-oud-et-brule-encens.html",
+   "legende": "POV : la maison sent le bakhour et tout le monde demande « c'est quoi cette odeur ? » 😌 Tag quelqu'un qui en met partout. #BarakaSélection #musulman #islam #muslimtiktok #bakhour #oud #maison",
+   "scenes": [
+    {
+     "type": "accroche",
+     "sur": "POV",
+     "grand": "Tu as allumé le bakhour avant que les invités arrivent…",
+     "icone": "bakhour"
+    },
+    {
+     "type": "texte",
+     "fond": "nuit",
+     "grand": "« Mais ça sent quoi chez toi ?! »",
+     "petit": "Tout le monde, à chaque fois."
+    },
+    {
+     "type": "liste",
+     "sur": "Le secret",
+     "titre": "Un bakhour réussi :",
+     "items": [
+      "Un petit morceau suffit",
+      "Une pièce à la fois",
+      "Fenêtre entrouverte 5 min"
+     ]
+    },
+    {
+     "type": "cta",
+     "icone": "bakhour",
+     "grand": "Notre guide du bakhour",
+     "bouton": "Lien en bio"
+    }
+   ],
+   "statut": "à publier"
   }
  ],
  "buffer": {
@@ -582,5 +743,5 @@
   "canal": "6b2c3a2301be4a856cd00c50",
   "url": "https://publish.buffer.com/channels/6b2c3a2301be4a856cd00c50/schedule"
  },
- "videos_url": "https://raw.githubusercontent.com/abyane/baraka-selection/claude/takwa-videos-couverture-1798337601/tiktok/videos/"
+ "videos_url": "https://raw.githubusercontent.com/abyane/baraka-selection/claude/takwa-videos-suite-1798385292/tiktok/videos/"
 }
