@@ -54,6 +54,8 @@ if 'bois' in bru:
     for a in(.4,3.35,6.3,9.1): add(clic(rng.uniform(500,800)),a,-.1,.3,.6)
 if 'metal' in bru:
     for a in(3.25,9.1): add(tinte(rng.uniform(1500,2200)),a,.2,.035,.9)
+if 'carillon' in bru:
+    for a,k,g in[(4.0,7,.07),(4.45,9,.05),(4.9,11,.045)]: add(tinte(deg(k)*2),a,.15,g,1.0)
 if 'papier' in bru:
     for a in(.5,1.7,3.6,4.8,6.6,7.5): souffle(a,.45,.22,4,False)
 if 'clic' in bru:

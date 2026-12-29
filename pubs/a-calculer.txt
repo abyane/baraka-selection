@@ -1,2 +1,2 @@
-lanterne
-tapis
+pupitre
+horloge

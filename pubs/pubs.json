@@ -22,21 +22,26 @@
     "textes": [
      "Une flamme.",
      "Un silence.",
-     "Et la nuit<br>devient douce."
+     "Et la nuit devient douce."
     ],
     "tailles": [
      140,
      140,
-     118
+     98
     ],
     "produit": "Lanterne décorative à bougie",
-    "y_produit": 500,
+    "y_produit": 158,
     "debut": 0.9,
     "marque": {
      "ligne": true,
      "y": 1500,
      "voile": "ellipse 560px 230px at 540px 1600px"
-    }
+    },
+    "y_titre": 208,
+    "y_textes": [
+     330,
+     1290
+    ]
    },
    "titre": "Une flamme. Un silence. Et la nuit devient douce.",
    "accroche": "On éteint les écrans, on allume la bougie, on pose les dattes sur la table. Une lanterne pour les soirées du Ramadan, ou à offrir à quelqu'un qui aime sa maison.",
@@ -91,6 +96,106 @@
     "tapisdepriere",
     "priere",
     "salat",
+    "musulman",
+    "montreal"
+   ]
+  },
+  {
+   "id": "pupitre",
+   "produit": "Pupitre (rehal) en bois",
+   "lien": "https://link.amazon/B06lDXKjE",
+   "date": "2026-12-30",
+   "tableau": "Coran et livres islamiques",
+   "images": "list(range(0,78))+list(range(78,150,2))+[149]+list(range(150,236))+list(range(236,252,2))+list(range(252,360,4))+[359]",
+   "qualite": [
+    648,
+    1152,
+    14
+   ],
+   "musique": [
+    2129,
+    "ajam",
+    "bois"
+   ],
+   "action": "Le pupitre se redresse, puis un livre relié vient s'y poser.",
+   "ecran": {
+    "textes": [
+     "À la bonne hauteur.",
+     "Les mains libres.",
+     "Le livre a sa place."
+    ],
+    "tailles": [
+     116,
+     124,
+     112
+    ],
+    "produit": "Support de lecture en bois",
+    "y_produit": 190,
+    "y_titre": 240,
+    "marque": {
+     "ligne": true,
+     "y": 1470,
+     "voile": "ellipse 560px 230px at 540px 1570px"
+    }
+   },
+   "titre": "À la bonne hauteur. Les mains libres. Le livre a sa place.",
+   "accroche": "Un grand pupitre en bois à poser sur la table, pour lire le Coran confortablement, sans se pencher ni tenir le livre.",
+   "mots": [
+    "rehal",
+    "coran",
+    "lecture",
+    "musulman",
+    "montreal"
+   ]
+  },
+  {
+   "id": "horloge",
+   "produit": "Réveil / horloge adhan",
+   "lien": "https://link.amazon/B0b6iCXAX",
+   "date": "2026-12-30",
+   "tableau": "Prière",
+   "images": "list(range(0,300))+list(range(300,360,4))+[359]",
+   "qualite": [
+    648,
+    1152,
+    14
+   ],
+   "musique": [
+    2143,
+    "hijaz",
+    "carillon"
+   ],
+   "action": "La minute bascule à l'aube, l'appel se diffuse et la pièce s'éclaire.",
+   "ecran": {
+    "textes": [
+     "Une minute avant.",
+     "C'est l'heure.",
+     "La maison s'éveille."
+    ],
+    "tailles": [
+     122,
+     136,
+     114
+    ],
+    "produit": "Horloge Azan, 5 voix au choix",
+    "y_produit": 230,
+    "y_titre": 280,
+    "y_textes": [
+     330,
+     1290
+    ],
+    "marque": {
+     "ligne": true,
+     "y": 1440,
+     "voile": "ellipse 560px 230px at 540px 1540px"
+    }
+   },
+   "titre": "Une minute avant. C'est l'heure. La maison s'éveille.",
+   "accroche": "Une horloge qui annonce l'adhan automatiquement, cinq fois par jour, avec cinq voix au choix. Pour ne plus laisser passer l'heure de la prière.",
+   "mots": [
+    "adhan",
+    "priere",
+    "horlogeadhan",
     "musulman",
     "montreal"
    ]
