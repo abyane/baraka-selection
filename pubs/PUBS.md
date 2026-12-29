@@ -28,3 +28,9 @@ Demande d'Aby (29/12/2026) : promouvoir chaque jour deux produits du catalogue �
 - YouTube (Studio, Chrome Baraka Sélection), Instagram, TikTok et Pinterest (Buffer Baraka Sélection), Facebook. Vérifier le compte et le canal avant chaque action.
 - Texte : le lien affilié d'abord, puis l'accroche, la mention image de synthèse et Partenaire Amazon, 5 mots-clics au plus. Mentions IA et contenu commercial activées quand le réseau les propose.
 - Après publication : vérifier en visiteur, puis noter les adresses et le statut dans `calendrier.json`.
+
+## Gestes qui marchent
+- Buffer : coller la légende par un évènement `paste` (taper « : » ouvre la liste des émojis et abîme le texte) ; vidéo par `fetch` depuis raw.githubusercontent puis `DataTransfer` sur le champ de fichier. Utiliser `<id>-tiktok.mp4` (couverture en tête).
+- Pinterest refuse tout lien raccourci, même dans le texte : y mettre `lien_pinterest` (adresse Amazon complète avec le tag) comme lien de destination et aucun lien dans la description (500 signes au plus).
+- TikTok : la file gratuite de 10 est souvent pleine, seul « Now » marche ; activer « AI-Generated » et « Branded content ». Instagram : activer « AI-Generated ».
+- YouTube Studio : Planifier la veille ; « contenu modifié ou synthétique » = oui.
