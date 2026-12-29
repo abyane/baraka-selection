@@ -261,7 +261,7 @@ for (const lg of ["fr", "en"]) {
   <a class="btn" href="#produits">${x.decouvrir}</a> <a class="btn ghost" href="guides.html">${x.lireGuides}</a>
 </div></div>
 <main class="wrap">
-<section><h2>${x.nosCats}</h2><p class="sous">${x.nosCatsP}</p>
+${lg === "fr" ? `<a class="vu-video" href="tasbih.html"><img src="assets/pubs/tasbih-vignette.jpg" alt="" width="72" height="96"><span><b>Vu dans notre vidéo : le tasbih en bois de santal</b><small>99 perles, au parfum délicat</small></span><i>Voir le produit</i></a>\n` : ""}<section><h2>${x.nosCats}</h2><p class="sous">${x.nosCatsP}</p>
 <div class="cats">${C.map(c => `<a class="cat" href="${c.slug}.html"><span class="ic" aria-hidden="true"><img src="${L[lg].base || ""}assets/ill/${c.id}.svg" alt="" width="64" height="64" loading="lazy"></span><b>${esc(c.nom)}</b><small>${esc(c.texte)}</small></a>`).join("")}</div></section>
 <section id="produits"><h2>${x.vedette}</h2><p class="sous">${x.nb(PRODUITS.length)}</p>
 <div class="filtres"><label class="sr" for="q">${x.rech}</label><input id="q" type="search" placeholder="${x.ph}"></div>
@@ -271,6 +271,22 @@ ${grille(PRODUITS, lg, true)}<p class="vide" id="vide" hidden>${x.vide}</p>
 <div class="guides">${ARTICLES[lg].map(a => `<a class="guide" href="${a.fichier}"><h3>${esc(a.titre)}</h3><p>${esc(a.description)}</p><span>${t.lire}</span></a>`).join("")}</div></section>
 <section class="apropos"><h2>${x.pourquoi}</h2>${x.apropos}<p><a href="${L[lg].apropos}">${L[lg].aproposNom} →</a></p></section>
 </main>` });
+
+  // Page du tasbih vu dans la vidéo : c'est elle que visent les « lien en bio » (Instagram, TikTok, YouTube)
+  if (lg === "fr") {
+    const p = PRODUITS.find(y => y.nom === "Chapelet (misbaha) 99 perles");
+    const a = fil([{ nom: t.accueil, href: "index.html" }, { nom: "Prière", href: cat("priere", lg).slug + ".html" }, { nom: "Tasbih en bois de santal", href: "tasbih.html" }], lg);
+    pages.push({ lg, fichier: "tasbih.html", alt: null, titre: `Tasbih en bois de santal, 99 perles | ${SITE.nom}`,
+      description: "Le tasbih de notre vidéo : 99 perles de 8 mm en bois de santal, au parfum délicat. À commander sur Amazon.ca.", ld: [a.ld],
+      corps: `<main class="wrap"><section>${a.html}<div class="fiche">
+<video src="assets/pubs/tasbih-site.mp4" poster="assets/pubs/tasbih.jpg" width="720" height="1280" autoplay muted loop playsinline controls></video>
+<div><p class="sur">Vu dans notre vidéo</p><h1>Tasbih en bois de santal, 99 perles</h1>
+<p class="intro">${esc(p.desc)}</p>
+<p><a class="btn grand" href="${esc(lienAmazon(p, lg))}" target="_blank" rel="nofollow sponsored noopener" data-goatcounter-click="amazon-tasbih-video" data-goatcounter-title="Tasbih (page vidéo)">Voir le tasbih sur Amazon.ca</a></p>
+<p class="meta">Lien affilié : en tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises. Le prix ne change pas pour vous. La vidéo est une image de synthèse, le modèle vendu peut différer.</p>
+<p><a href="${cat("priere", lg).slug}.html">Voir aussi nos tapis de prière et accessoires</a></p></div>
+</div></section></main>` });
+  }
 
   for (const c of C) {
     const f = c.slug + ".html";
