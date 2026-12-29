@@ -29,7 +29,7 @@
    "produit": "Pupitre (rehal) en bois",
    "lien": "https://link.amazon/B06lDXKjE",
    "action": "Le pupitre se pose sur la table, un livre fermé vient s'y installer.",
-   "statut": "en production",
+   "statut": "vidéo prête, à programmer",
    "lien_pinterest": "https://www.amazon.ca/dp/B0DD7KL7BY?tag=ideescadeau0b-20"
   },
   {
@@ -38,7 +38,7 @@
    "produit": "Réveil / horloge adhan",
    "lien": "https://link.amazon/B0b6iCXAX",
    "action": "L'heure change à l'aube, l'écran s'allume et la pièce s'éclaire.",
-   "statut": "en production",
+   "statut": "vidéo prête, à programmer",
    "lien_pinterest": "https://www.amazon.ca/dp/B08VHQRJ84?tag=ideescadeau0b-20"
   },
   {
@@ -329,5 +329,7 @@
    "statut": "à faire",
    "lien_pinterest": "https://www.amazon.ca/dp/2848623985?tag=ideescadeau0b-20"
   }
- ]
+ ],
+ "videos_version": "56fc851bd71a4ad143dbda46661a8a0235c3bf0c",
+ "videos_note": "Les vidéos restent hors de main : https://raw.githubusercontent.com/abyane/baraka-selection/<videos_version>/pubs/videos/<id>.mp4"
 }
