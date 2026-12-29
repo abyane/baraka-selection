@@ -50,7 +50,7 @@ function lienAmazon(p, lg) {
   // lien affilié choisi à la main (SiteStripe) ; lienSuspendu (posé par Cherif) = lien cassé, on renvoie vers la recherche en attendant
   if (p.lien && !p.lienSuspendu) return p.lien;
   const langue = lg === "en" ? "&language=en_CA" : "";
-  return p.asin ? `${base}/dp/${p.asin}?tag=${tag}${langue}` : `${base}/s?k=${encodeURIComponent(p.recherche)}&tag=${tag}${langue}`;
+  return p.asin && !p.lienSuspendu ? `${base}/dp/${p.asin}?tag=${tag}${langue}` : `${base}/s?k=${encodeURIComponent(p.recherche)}&tag=${tag}${langue}`;
 }
 
 /* ---------- Articles ---------- */
