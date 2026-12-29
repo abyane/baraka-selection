@@ -1,11 +1,11 @@
 // Worker « baraka-rappel-publications » : rappel des séances (1 vendredi sur 2, 9 h Montréal)
 // + récaps de Baulo (Pinterest), Faysal (Facebook), Takwa (TikTok) et Youba (YouTube) (chaque vendredi, 18 h Montréal)
 // + contrôle quotidien du site par Amin (amin.js, alerte seulement si problème, bulletin le vendredi)
-// + vigie des liens Amazon par Cherif (cherif.js, toutes les 48 h : un quart des liens sur chacun des 4 crons, rapport à 23 h UTC).
+// + vigie des liens Amazon par Cherif (cherif.js, le 1er du mois, sans ouvrir les liens affiliés : un quart des fiches sur chacun des 4 crons, rapport à 23 h UTC).
 // Les 4 crons de 13 h, 14 h, 22 h et 23 h UTC tournent chaque jour : rappel et récaps ne partent que le vendredi. Adresse et horaires du rappel : variables du Worker.
 import { EmailMessage } from "cloudflare:email";
 import { controleAmin } from "./amin.js"; // Amin, l'agent Cloudflare (contrôle quotidien du site)
-import { CRONS_CHERIF, jourDeVigie, lotCherif, rapportCherif } from "./cherif.js"; // Cherif, la vigie des liens affiliés (toutes les 48 h)
+import { CRONS_CHERIF, jourDeVigie, lotCherif, rapportCherif } from "./cherif.js"; // Cherif, la vigie des liens affiliés (une fois par mois)
 const CRON_AMIN = "37 12 * * *"; // chaque jour, 7 h 37 (hiver) ou 8 h 37 (été) à Montréal
 const SRC = "https://raw.githubusercontent.com/abyane/baraka-selection/main/donnees/pinterest.json";
 const SITE = "https://barakaselection.ca";
