@@ -1,0 +1,53 @@
+name: Images des pubs
+# Calcule en parallele les images 3D des videos demandees dans pubs/a-calculer.txt (un identifiant par ligne).
+on:
+  push:
+    paths: [pubs/a-calculer.txt]
+    branches: ["claude/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.l.outputs.m }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'P'
+          import json
+          ids=[l.strip() for l in open('pubs/a-calculer.txt') if l.strip()]
+          connus={p['id'] for p in json.load(open('pubs/pubs.json'))['pubs']}
+          assert ids and all(i in connus for i in ids), ids
+          print('m='+json.dumps({'include':[{'id':i,'k':k} for i in ids for k in range(9)]}))
+          P
+  images:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.liste.outputs.m) }}
+    env:
+      ID: ${{ matrix.id }}
+      TRANCHE: ${{ matrix.k }}/9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3
+          pip install -q bpy==5.3.1 numpy pillow
+      - run: |
+          python3 - <<'P'
+          import json,os,subprocess,sys
+          p=next(p for p in json.load(open('pubs/pubs.json'))['pubs'] if p['id']==os.environ['ID'])
+          subprocess.check_call([sys.executable,'pubs/scenes/'+p['id']+'.py',*map(str,p['qualite']),'images/'+p['id'],p['images']])
+          P
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.id }}-${{ matrix.k }}
+          path: images
+          retention-days: 3

@@ -1,0 +1,100 @@
+{
+ "pubs": [
+  {
+   "id": "lanterne",
+   "produit": "Lanterne marocaine (fanous)",
+   "lien": "https://link.amazon/B08DXsDoS",
+   "date": "2026-12-29",
+   "tableau": "Ramadan",
+   "images": "list(range(0,52))+list(range(52,162,2))+list(range(162,242))+list(range(242,252,2))+list(range(252,360,4))+[359]",
+   "qualite": [
+    648,
+    1152,
+    14
+   ],
+   "musique": [
+    2101,
+    "nahawand",
+    "flamme"
+   ],
+   "action": "Une allumette allume la bougie, puis la lanterne éclaire la table et les dattes.",
+   "ecran": {
+    "textes": [
+     "Une flamme.",
+     "Un silence.",
+     "Et la nuit<br>devient douce."
+    ],
+    "tailles": [
+     140,
+     140,
+     118
+    ],
+    "produit": "Lanterne décorative à bougie",
+    "y_produit": 500,
+    "debut": 0.9,
+    "marque": {
+     "ligne": true,
+     "y": 1500,
+     "voile": "ellipse 560px 230px at 540px 1600px"
+    }
+   },
+   "titre": "Une flamme. Un silence. Et la nuit devient douce.",
+   "accroche": "On éteint les écrans, on allume la bougie, on pose les dattes sur la table. Une lanterne pour les soirées du Ramadan, ou à offrir à quelqu'un qui aime sa maison.",
+   "mots": [
+    "ramadan2027",
+    "lanterne",
+    "decoramadan",
+    "musulman",
+    "montreal"
+   ]
+  },
+  {
+   "id": "tapis",
+   "produit": "Tapis de prière rembourré",
+   "lien": "https://link.amazon/A06O4B1Hb",
+   "date": "2026-12-29",
+   "tableau": "Prière",
+   "images": "list(range(0,150,2))+list(range(149,236))+list(range(236,252,2))+list(range(252,360,4))+[359]",
+   "qualite": [
+    648,
+    1152,
+    14
+   ],
+   "musique": [
+    2113,
+    "rast",
+    "tissu"
+   ],
+   "action": "L'empreinte d'une main se relève dans l'épaisseur, puis le tapis se déroule.",
+   "ecran": {
+    "textes": [
+     "Cinq rendez-vous.",
+     "Un seul endroit.",
+     "Et le cœur se pose."
+    ],
+    "tailles": [
+     128,
+     132,
+     118
+    ],
+    "produit": "Tapis de prière épais et moelleux",
+    "y_produit": 385,
+    "marque": {
+     "x": 330,
+     "y": 1010,
+     "voile": "circle 330px at 540px 1170px"
+    }
+   },
+   "titre": "Cinq rendez-vous. Un seul endroit. Et le cœur se pose.",
+   "accroche": "Un tapis de prière épais et très rembourré, doux pour les genoux, livré avec un chapelet. Pour soi, ou pour un parent qui prie longtemps.",
+   "mots": [
+    "tapisdepriere",
+    "priere",
+    "salat",
+    "musulman",
+    "montreal"
+   ]
+  }
+ ],
+ "mention": "Image de synthèse : le modèle vendu peut différer. En tant que Partenaire Amazon, Baraka Sélection réalise un bénéfice sur les achats remplissant les conditions requises."
+}
