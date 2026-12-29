@@ -44,10 +44,8 @@ for a in range(8):
     t=a*math.pi/4+math.pi/8;dore([(1.5*math.cos(t),LH/2+1.5*math.sin(t)),(3.9*math.cos(t),LH/2+3.9*math.sin(t))],.05,False)
 for sx in(-1,1):
     for sz in(0,1): dore(etoile(sx*(LW/2-3.1),3.1+sz*(LH-6.2),1.0),.06)
-sat,n,l,b=mat('satin',(.62,.36,.10),.4);b.inputs['Sheen Weight'].default_value=.5
-rub=maille('signet',[(3+x+.25*math.sin(z*.9),-.1+.12*math.sin(z*1.3),-z*.95+.3) for z in np.linspace(0,4.4,18) for x in(-.35,.35)],[(2*i,2*i+1,2*i+3,2*i+2) for i in range(17)],sat);fils(rub,p=piv)
 # decor : table en noyer, mur terre, vase et branche seche floue
-tb=som;bloc((190,90,3.4),(0,14,-1.7),tb,.3)
+tb=som;bloc((190,190,3.4),(0,-36,-1.7),tb,.3)
 mu=enduit('mur',(.085,.040,.024),(.165,.082,.050),.8,.03);maille('m',[(-300,62,-120),(300,62,-120),(300,62,300),(-300,62,300)],[(0,1,2,3)],mu,False)
 cer,*_=mat('vase',(.05,.15,.12),.35);vz=tour([(0,0),(3.8,0),(5.4,2),(6.2,6),(5.2,10.5),(2.6,13.6),(1.9,16),(2.5,17.6),(2.2,17.6),(1.6,16)],cer);vz.location=(31,27,0)
 br,*_=mat('branche',(.45,.30,.16),.8)

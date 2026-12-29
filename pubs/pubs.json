@@ -138,7 +138,8 @@
      "ligne": true,
      "y": 1470,
      "voile": "ellipse 560px 230px at 540px 1570px"
-    }
+    },
+    "fond": true
    },
    "titre": "À la bonne hauteur. Les mains libres. Le livre a sa place.",
    "accroche": "Un grand pupitre en bois à poser sur la table, pour lire le Coran confortablement, sans se pencher ni tenir le livre.",
@@ -172,8 +173,8 @@
    "ecran": {
     "textes": [
      "Une minute avant.",
-     "C'est l'heure.",
-     "La maison s'éveille."
+     "C’est l’heure.",
+     "La maison s’éveille."
     ],
     "tailles": [
      122,
@@ -184,8 +185,8 @@
     "y_produit": 230,
     "y_titre": 280,
     "y_textes": [
-     330,
-     1290
+     215,
+     1450
     ],
     "marque": {
      "ligne": true,
