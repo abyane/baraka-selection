@@ -96,7 +96,7 @@
    "page": "tapis-de-priere-et-accessoires.html",
    "tableau": "Prière",
    "date": "2026-12-27",
-   "statut": "à publier",
+   "statut": "publiée",
    "titre": "Horloge adhan : ne manquez plus une prière",
    "description": "Une horloge qui joue l'adhan automatiquement cinq fois par jour. Notre coup de cœur pour la maison, et une belle idée cadeau.",
    "alt": "Horloge adhan : ne manquez plus une prière, Baraka Sélection",
@@ -106,14 +106,15 @@
     "texte": "Les cinq prières à l’heure, avec 5 voix au choix. Une belle idée cadeau.",
     "bouton": "DÉCOUVRIR",
     "icone": "priere"
-   }
+   },
+   "publiee": "2026-12-29"
   },
   {
    "id": "selection-coran",
    "page": "coran-et-livres-islamiques.html",
    "tableau": "Coran et livres islamiques",
    "date": "2026-12-28",
-   "statut": "à publier",
+   "statut": "publiée",
    "titre": "Coran arabe-français et livres islamiques",
    "description": "Coran avec traduction et phonétique, Riyad as-Salihin, méthodes pour apprendre l'arabe : notre sélection disponible au Canada.",
    "alt": "Coran arabe-français et livres islamiques, Baraka Sélection",
@@ -123,7 +124,8 @@
     "texte": "Corans bilingues, hadiths et méthodes d’arabe, pour débuter comme pour approfondir.",
     "bouton": "VOIR LA SÉLECTION",
     "icone": "coran"
-   }
+   },
+   "publiee": "2026-12-29"
   },
   {
    "id": "selection-mode",
