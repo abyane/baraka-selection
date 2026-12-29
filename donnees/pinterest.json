@@ -9,7 +9,8 @@
   "parfums": "Musc et parfums",
   "maison": "Déco islamique",
   "bakhour": "Bakhour et Oud",
-  "cadeaux": "Cadeaux de l'Aïd"
+  "cadeaux": "Cadeaux de l'Aïd",
+  "idees": "Idées cadeaux"
  },
  "epingles": [
   {
@@ -312,6 +313,23 @@
     "texte": "Calligraphie en bois et acrylique, un cadeau idéal pour une nouvelle maison.",
     "bouton": "DÉCOUVRIR",
     "icone": "maison"
+   }
+  },
+  {
+   "id": "cadeau-nouvelle-convertie",
+   "page": "cadeau-nouvelle-convertie.html",
+   "tableau": "Idées cadeaux",
+   "date": "2027-01-09",
+   "statut": "à publier",
+   "titre": "10 cadeaux pour une nouvelle convertie à l'islam",
+   "description": "Livre Saint avec phonétique, tapis moelleux, abaya facile à enfiler, musc : 10 idées de cadeaux utiles et délicates pour une femme qui vient d'embrasser l'islam.",
+   "alt": "Idées cadeaux pour une nouvelle convertie à l'islam, Baraka Sélection",
+   "visuel": {
+    "surtitre": "IDÉES CADEAUX",
+    "grand": "10 cadeaux pour une nouvelle convertie",
+    "texte": "Livre Saint avec phonétique, tapis moelleux, musc : des attentions utiles et délicates.",
+    "bouton": "LIRE LE GUIDE",
+    "icone": "coran"
    }
   }
  ]
