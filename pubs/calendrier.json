@@ -38,10 +38,11 @@
    "produit": "Pupitre (rehal) en bois",
    "lien": "https://link.amazon/B06lDXKjE",
    "action": "Le pupitre se pose sur la table, un livre fermé vient s'y installer.",
-   "statut": "programmée (YouTube, Instagram, Pinterest, TikTok) ; Facebook à lancer à 12 h 13 (pubs/facebook.py)",
+   "statut": "publiée",
    "lien_pinterest": "https://www.amazon.ca/dp/B0DD7KL7BY?tag=ideescadeau0b-20",
    "liens": {
-    "youtube": "https://youtube.com/shorts/9AJWgVHSZ-I"
+    "youtube": "https://youtube.com/shorts/9AJWgVHSZ-I",
+    "facebook": "https://www.facebook.com/reel/1041524071784398/"
    }
   },
   {
@@ -62,8 +63,10 @@
    "produit": "Calendrier de l'Avent du Ramadan",
    "lien": "https://link.amazon/B02BtlFrc",
    "action": "Les étoiles autocollantes se posent une à une jusqu'à l'Aïd.",
-   "statut": "à faire",
-   "lien_pinterest": "https://www.amazon.ca/dp/B0BRCWBL3P?tag=ideescadeau0b-20"
+   "statut": "vidéo prête, à programmer",
+   "lien_pinterest": "https://www.amazon.ca/dp/B0BRCWBL3P?tag=ideescadeau0b-20",
+   "id": "avent",
+   "video_version": "10ee6765c503edcbf8d8c88742a1d55d6aa2402a"
   },
   {
    "date": "2026-12-31",
@@ -71,8 +74,10 @@
    "produit": "Brûleur électrique (mabkhara)",
    "lien": "https://link.amazon/B0g0VanZ6",
    "action": "Le bâton rougeoie et la fumée monte en volutes.",
-   "statut": "à faire",
-   "lien_pinterest": "https://www.amazon.ca/dp/B0B4G5NFHB?tag=ideescadeau0b-20"
+   "statut": "vidéo prête, à programmer",
+   "lien_pinterest": "https://www.amazon.ca/dp/B0B4G5NFHB?tag=ideescadeau0b-20",
+   "id": "bruleur",
+   "video_version": "10ee6765c503edcbf8d8c88742a1d55d6aa2402a"
   },
   {
    "date": "2027-01-01",
@@ -346,5 +351,5 @@
   }
  ],
  "videos_version": "56fc851bd71a4ad143dbda46661a8a0235c3bf0c",
- "videos_note": "Les vidéos restent hors de main : https://raw.githubusercontent.com/abyane/baraka-selection/<videos_version>/pubs/videos/<id>.mp4"
+ "videos_note": "Les vidéos restent hors de main : https://raw.githubusercontent.com/abyane/baraka-selection/<version>/pubs/videos/<id>.mp4, où <version> est « video_version » du produit, sinon videos_version."
 }

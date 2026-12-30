@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:C;src:url(../../pinterest/polices/cormorant.woff2);font-weight:300 700}@font-face{font-family:I;src:url(../../pinterest/polices/inter.woff2);font-weight:100 900}
+*{margin:0}body{width:1600px;height:2240px;overflow:hidden}svg{display:block}</style><svg width=1600 height=2240 viewBox="0 0 1600 2240"><defs>
+<linearGradient id=g x2=0 y2=1><stop offset=0 stop-color="#0b1c46"/><stop offset=.55 stop-color="#1c3f78"/><stop offset=1 stop-color="#3c6f9c"/></linearGradient></defs><rect width=1600 height=2240 fill="url(#g)"/><g id=G></g></svg><script>
+let h='',S=[];const R=(s=>()=>(s=s*16807%2147483647)/2147483647)(77);
+const et=(x,y,r,q=.5,a=-90)=>{let d='';for(let k=0;k<10;k++){const u=(a+k*36)*Math.PI/180,p=k%2?r*q:r;d+=(k?'L':'M')+(x+p*Math.cos(u)).toFixed(1)+','+(y+p*Math.sin(u)).toFixed(1)}return d+'Z'};
+for(let i=0;i<120;i++)h+=`<circle cx=${R()*1600} cy=${R()*2000} r=${1.5+R()*3} fill=#fff opacity=${.25+R()*.5} />`;
+// croissant et titre
+h+=`<path d="M300 130a190 190 0 1 0 130 330a165 165 0 1 1 -130 -330Z" fill="#f4cf74"/><path d="${et(432,292,44)}" fill="#f4cf74"/>`;
+h+=`<text x=985 y=300 text-anchor=middle font-family=C font-weight=700 font-size=250 fill="#fff3d6">Ramadan</text><text x=985 y=412 text-anchor=middle font-family=I font-weight=600 font-size=58 letter-spacing=9 fill="#f4cf74">30 jours, 30 étoiles</text>`;
+// cases : 6 colonnes, 5 rangees, pas de 240 px (6 cm)
+const F=['#e98a6b','#f0b45c','#7fc0a5','#8fb7e6','#c79ad6','#ef9fae'];
+for(let k=0;k<30;k++){const x=800+(-15+6*(k%6))*40,y=1120-(9-6*Math.floor(k/6))*40;
+h+=`<rect x=${x-104} y=${y-104} width=208 height=208 rx=46 fill="${F[(k*5+Math.floor(k/6)*2)%6]}" opacity=.93 /><path d="${et(x,y+4,82,.56)}" fill="#fff" opacity=.33 stroke="#fff" stroke-width=14 stroke-linejoin=round /><text x=${x} y=${y+26} text-anchor=middle font-family=I font-weight=750 font-size=64 fill="#17305f">${k+1}</text>`}
+// ville au bas : domes et minarets simples
+const c='#0d2350',f='#f4cf74';h+=`<g fill="${c}"><rect x=0 y=2140 width=1600 height=100 />`;
+for(const [x,w,b] of [[210,210,2075],[560,170,2110],[800,330,2060],[1090,190,2100],[1390,230,2070]])h+=`<rect x=${x-w/2} y=${b} width=${w} height=200 /><path d="M${x-w/2} ${b+2}C${x-w*.62} ${b-w*.42} ${x-w*.12} ${b-w*.42} ${x} ${b-w*.68}C${x+w*.12} ${b-w*.42} ${x+w*.62} ${b-w*.42} ${x+w/2} ${b+2}Z"/>`;
+for(const x of [390,970+240,60,1545])h+=`<rect x=${x-17} y=1960 width=34 height=280 /><rect x=${x-27} y=2010 width=54 height=16 /><path d="M${x-22} 1962L${x} 1895L${x+22} 1962Z"/>`;h+='</g>';
+for(let i=0;i<26;i++){const x=40+i*61;h+=`<path d="M${x-9} 2210v-22a9 9 0 0 1 18 0v22Z" fill="${f}" opacity=${.5+.5*R()} />`}
+G.innerHTML=h</script>

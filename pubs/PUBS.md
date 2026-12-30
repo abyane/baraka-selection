@@ -17,6 +17,8 @@ Demande d'Aby (29/12/2026) : promouvoir chaque jour deux produits du catalogue �
 3. Ajouter la fiche dans `pubs.json`, mettre l'identifiant dans `a-calculer.txt`, pousser : GitHub calcule les images en parallèle (environ 10 minutes, workflow « Images des pubs »).
 4. Mettre le numéro d'exécution et les identifiants dans `a-monter.json`, pousser : le workflow « Montage des pubs » dépose les vidéos dans `pubs/videos/` sur la branche (retoucher un texte ne demande que cette étape). Puis `git pull`, regarder une planche d'images et vérifier les textes, le son et la couverture.
 
+Texte illisible sur un décor chargé : `y_textes` pour le déplacer, `fond` (halo) ou `bas` (« r,g,b », bas de l'image assombri pendant le 2e plan) dans `ecran`.
+
 ## Règles
 - Pas de photo ni de prix Amazon. Le produit est une image de synthèse : le dire dans la légende.
 - Ne rien promettre qui n'est pas dans `donnees/produits.js`. Ne jamais ouvrir un lien affilié par script (faux clics interdits par Amazon).
