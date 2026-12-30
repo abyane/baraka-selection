@@ -237,12 +237,16 @@
     "produit": "Calendrier du Ramadan pour enfants",
     "y_produit": 170,
     "y_titre": 222,
-    "fond": true,
     "marque": {
      "ligne": true,
      "y": 1530,
      "voile": "ellipse 560px 230px at 540px 1630px"
-    }
+    },
+    "bas": "6,20,54",
+    "y_textes": [
+     505,
+     1500
+    ]
    },
    "titre": "Une étoile par jour. Trente soirs. Et voici l'Aïd.",
    "accroche": "Un calendrier pour les enfants : 30 jours à compter jusqu'à l'Aïd et 30 étoiles à coller, une chaque soir. Le Ramadan devient leur rendez-vous à eux aussi.",
