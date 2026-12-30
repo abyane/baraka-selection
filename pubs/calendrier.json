@@ -6,8 +6,15 @@
    "produit": "Lanterne marocaine (fanous)",
    "lien": "https://link.amazon/B08DXsDoS",
    "action": "Une allumette allume la bougie, la lanterne éclaire la table et les dattes.",
-   "statut": "programmée (YouTube, Instagram, Pinterest) ; TikTok à envoyer à 20 h 30",
-   "lien_pinterest": "https://www.amazon.ca/dp/B0842XKL22?tag=ideescadeau0b-20"
+   "statut": "publiée",
+   "lien_pinterest": "https://www.amazon.ca/dp/B0842XKL22?tag=ideescadeau0b-20",
+   "liens": {
+    "youtube": "https://youtube.com/shorts/1jHR2q8HzBY",
+    "instagram": "https://www.instagram.com/reel/DhjechjsjnZ/",
+    "tiktok": "https://www.tiktok.com/@barakaselection/video/7724903917955452181",
+    "pinterest": "https://www.pinterest.com/pin/237213105372990117",
+    "facebook": "https://www.facebook.com/reel/1210821848290236/"
+   }
   },
   {
    "date": "2026-12-29",
@@ -20,7 +27,9 @@
    "liens": {
     "youtube": "https://youtube.com/shorts/W5oNyDHV6Hw",
     "instagram": "https://www.instagram.com/reel/DhjMGBZIg6u/",
-    "tiktok": "https://www.tiktok.com/@barakaselection/video/7724862004824935701"
+    "tiktok": "https://www.tiktok.com/@barakaselection/video/7724862004824935701",
+    "pinterest": "https://www.pinterest.com/pin/237213105372983032",
+    "facebook": "https://www.facebook.com/reel/41054338937515147/"
    }
   },
   {
@@ -29,8 +38,11 @@
    "produit": "Pupitre (rehal) en bois",
    "lien": "https://link.amazon/B06lDXKjE",
    "action": "Le pupitre se pose sur la table, un livre fermé vient s'y installer.",
-   "statut": "vidéo prête, à programmer",
-   "lien_pinterest": "https://www.amazon.ca/dp/B0DD7KL7BY?tag=ideescadeau0b-20"
+   "statut": "programmée (YouTube, Instagram, Pinterest, TikTok) ; Facebook à lancer à 12 h 13 (pubs/facebook.py)",
+   "lien_pinterest": "https://www.amazon.ca/dp/B0DD7KL7BY?tag=ideescadeau0b-20",
+   "liens": {
+    "youtube": "https://youtube.com/shorts/9AJWgVHSZ-I"
+   }
   },
   {
    "date": "2026-12-30",
@@ -38,8 +50,11 @@
    "produit": "Réveil / horloge adhan",
    "lien": "https://link.amazon/B0b6iCXAX",
    "action": "L'heure change à l'aube, l'écran s'allume et la pièce s'éclaire.",
-   "statut": "vidéo prête, à programmer",
-   "lien_pinterest": "https://www.amazon.ca/dp/B08VHQRJ84?tag=ideescadeau0b-20"
+   "statut": "programmée (YouTube, Instagram, Pinterest) ; TikTok (Now) et Facebook à lancer à 20 h 28",
+   "lien_pinterest": "https://www.amazon.ca/dp/B08VHQRJ84?tag=ideescadeau0b-20",
+   "liens": {
+    "youtube": "https://youtube.com/shorts/VURpfFolKGQ"
+   }
   },
   {
    "date": "2026-12-31",
