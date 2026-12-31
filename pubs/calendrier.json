@@ -42,7 +42,10 @@
    "lien_pinterest": "https://www.amazon.ca/dp/B0DD7KL7BY?tag=ideescadeau0b-20",
    "liens": {
     "youtube": "https://youtube.com/shorts/9AJWgVHSZ-I",
-    "facebook": "https://www.facebook.com/reel/1041524071784398/"
+    "facebook": "https://www.facebook.com/reel/1041524071784398/",
+    "instagram": "https://www.instagram.com/reel/DhlMbTxBodu/",
+    "tiktok": "https://www.tiktok.com/@barakaselection/video/7725147851910581522",
+    "pinterest": "https://www.pinterest.com/pin/237213105373032106"
    }
   },
   {
@@ -51,10 +54,11 @@
    "produit": "Réveil / horloge adhan",
    "lien": "https://link.amazon/B0b6iCXAX",
    "action": "L'heure change à l'aube, l'écran s'allume et la pièce s'éclaire.",
-   "statut": "programmée (YouTube, Instagram, Pinterest) ; TikTok (Now) et Facebook à lancer à 20 h 28",
+   "statut": "publiée (Facebook, YouTube vérifiés ; Instagram, TikTok, Pinterest programmés par Buffer, à contrôler)",
    "lien_pinterest": "https://www.amazon.ca/dp/B08VHQRJ84?tag=ideescadeau0b-20",
    "liens": {
-    "youtube": "https://youtube.com/shorts/VURpfFolKGQ"
+    "youtube": "https://youtube.com/shorts/VURpfFolKGQ",
+    "facebook": "https://www.facebook.com/reel/1081983510898733/"
    }
   },
   {
@@ -63,10 +67,14 @@
    "produit": "Calendrier de l'Avent du Ramadan",
    "lien": "https://link.amazon/B02BtlFrc",
    "action": "Les étoiles autocollantes se posent une à une jusqu'à l'Aïd.",
-   "statut": "vidéo prête, à programmer",
+   "statut": "programmée (YouTube, Instagram, Pinterest) ; TikTok à programmer dès qu'une place se libère, Facebook à lancer à l'heure",
    "lien_pinterest": "https://www.amazon.ca/dp/B0BRCWBL3P?tag=ideescadeau0b-20",
    "id": "avent",
-   "video_version": "10ee6765c503edcbf8d8c88742a1d55d6aa2402a"
+   "video_version": "10ee6765c503edcbf8d8c88742a1d55d6aa2402a",
+   "liens": {
+    "youtube": "https://youtube.com/shorts/hGM4bNbAsQI",
+    "facebook": "https://www.facebook.com/reel/1158466013619956/"
+   }
   },
   {
    "date": "2026-12-31",
@@ -74,10 +82,13 @@
    "produit": "Brûleur électrique (mabkhara)",
    "lien": "https://link.amazon/B0g0VanZ6",
    "action": "Le bâton rougeoie et la fumée monte en volutes.",
-   "statut": "vidéo prête, à programmer",
+   "statut": "programmée (YouTube, Instagram, Pinterest) ; TikTok à programmer dès qu'une place se libère, Facebook à lancer à l'heure",
    "lien_pinterest": "https://www.amazon.ca/dp/B0B4G5NFHB?tag=ideescadeau0b-20",
    "id": "bruleur",
-   "video_version": "10ee6765c503edcbf8d8c88742a1d55d6aa2402a"
+   "video_version": "10ee6765c503edcbf8d8c88742a1d55d6aa2402a",
+   "liens": {
+    "youtube": "https://youtube.com/shorts/Bb3cjO88qrI"
+   }
   },
   {
    "date": "2027-01-01",
@@ -85,8 +96,10 @@
    "produit": "Qamis homme",
    "lien": "https://link.amazon/B086eWwjV",
    "action": "Le tissu tombe d'un cintre et se met en place, prêt pour le vendredi.",
-   "statut": "à faire",
-   "lien_pinterest": "https://www.amazon.ca/dp/B0CP47X1PW?tag=ideescadeau0b-20"
+   "statut": "vidéo prête ; à programmer",
+   "lien_pinterest": "https://www.amazon.ca/dp/B0CP47X1PW?tag=ideescadeau0b-20",
+   "id": "qamis",
+   "video_version": "4c1fdfbc1e38240a2041fe7bedbbfafb43642841"
   },
   {
    "date": "2027-01-01",
@@ -94,8 +107,10 @@
    "produit": "Musc blanc (musk tahara)",
    "lien": "https://link.amazon/B0a3GONeX",
    "action": "Une goutte d'huile se détache du bâton et retombe dans le flacon.",
-   "statut": "à faire",
-   "lien_pinterest": "https://www.amazon.ca/dp/B0BRNTBPKJ?tag=ideescadeau0b-20"
+   "statut": "vidéo prête ; à programmer",
+   "lien_pinterest": "https://www.amazon.ca/dp/B0BRNTBPKJ?tag=ideescadeau0b-20",
+   "id": "musc",
+   "video_version": "4c1fdfbc1e38240a2041fe7bedbbfafb43642841"
   },
   {
    "date": "2027-01-02",
