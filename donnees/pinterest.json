@@ -133,7 +133,7 @@
    "page": "mode-pudique-hijab-abaya-qamis.html",
    "tableau": "Mode pudique",
    "date": "2026-12-29",
-   "statut": "à publier",
+   "statut": "publiée",
    "titre": "Mode pudique : hijab, abaya et qamis",
    "description": "Hijabs en jersey, abayas, qamis et sous-hijabs : notre sélection de mode pudique élégante, livrée partout au Canada.",
    "alt": "Mode pudique : hijab, abaya et qamis, Baraka Sélection",
@@ -143,14 +143,15 @@
     "texte": "Des pièces élégantes et confortables, choisies pour le quotidien et les jours de fête.",
     "bouton": "VOIR LA SÉLECTION",
     "icone": "mode"
-   }
+   },
+   "publiee": "2026-12-31"
   },
   {
    "id": "produit-coffret-bakhour",
    "page": "bakhour-oud-et-brule-encens.html",
    "tableau": "Bakhour et Oud",
    "date": "2026-12-30",
-   "statut": "à publier",
+   "statut": "publiée",
    "titre": "Coffret de bakhour : l'idée cadeau parfumée",
    "description": "Un assortiment de bakhours au bois d'agar pour découvrir plusieurs parfums. Parfait à offrir, ou pour parfumer sa maison.",
    "alt": "Coffret de bakhour : l'idée cadeau parfumée, Baraka Sélection",
@@ -160,7 +161,8 @@
     "texte": "Plusieurs bakhours au bois d’agar pour trouver son parfum préféré.",
     "bouton": "DÉCOUVRIR",
     "icone": "bakhour"
-   }
+   },
+   "publiee": "2026-12-31"
   },
   {
    "id": "selection-ramadan-deco",
