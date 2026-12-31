@@ -311,6 +311,111 @@
     "montreal"
    ],
    "lien_pinterest": "https://www.amazon.ca/dp/B0B4G5NFHB?tag=ideescadeau0b-20"
+  },
+  {
+   "id": "qamis",
+   "produit": "Qamis homme noir",
+   "lien": "https://link.amazon/B086eWwjV",
+   "tableau": "Mode musulmane",
+   "images": "list(range(0,300))+list(range(300,360,2))+[359]",
+   "qualite": [
+    648,
+    1152,
+    14
+   ],
+   "date": "2027-01-01",
+   "musique": [
+    2203,
+    "kurd",
+    "tissu"
+   ],
+   "action": "Le tissu ondule, la lumière glisse sur les boutons, puis le qamis tourne sur son cintre et se pose.",
+   "ecran": {
+    "textes": [
+     "Vendredi approche.",
+     "Chaque bouton, soigné.",
+     "Prêt pour la prière."
+    ],
+    "tailles": [
+     122,
+     104,
+     116
+    ],
+    "produit": "Qamis homme noir",
+    "y_produit": 170,
+    "y_titre": 222,
+    "y_textes": [
+     1430,
+     1460
+    ],
+    "bas": "8,8,10",
+    "marque": {
+     "ligne": true,
+     "y": 1540
+    }
+   },
+   "titre": "Vendredi approche. Chaque bouton, soigné. Prêt pour la prière.",
+   "accroche": "Un qamis noir aux finitions soignées, à la coupe confortable, pour le vendredi et pour l'Aïd.",
+   "mots": [
+    "qamis",
+    "qamishomme",
+    "jumua",
+    "modemusulmane",
+    "montreal"
+   ],
+   "lien_pinterest": "https://www.amazon.ca/dp/B0CP47X1PW?tag=ideescadeau0b-20"
+  },
+  {
+   "id": "musc",
+   "produit": "Coffret musc tahara blanc et rose",
+   "lien": "https://link.amazon/B0a3GONeX",
+   "tableau": "Bakhour et Oud",
+   "images": "list(range(0,300))+list(range(300,360,2))+[359]",
+   "qualite": [
+    648,
+    1152,
+    14
+   ],
+   "date": "2027-01-01",
+   "musique": [
+    2221,
+    "saba",
+    "metal"
+   ],
+   "action": "Une goutte de musc tombe du bâton de verre, l'huile ondule, puis les bouchons dorés se referment.",
+   "ecran": {
+    "textes": [
+     "Une goutte suffit.",
+     "Le blanc. Le rose.",
+     "Un musc tout en douceur."
+    ],
+    "tailles": [
+     126,
+     122,
+     98
+    ],
+    "produit": "Coffret musc tahara",
+    "y_produit": 170,
+    "y_titre": 222,
+    "y_textes": [
+     1430,
+     190
+    ],
+    "marque": {
+     "ligne": true,
+     "y": 1540
+    }
+   },
+   "titre": "Une goutte suffit. Le blanc. Le rose. Un musc tout en douceur.",
+   "accroche": "Un coffret de deux musc tahara, blanc et rose : des huiles de parfum attar sans alcool, véganes, de Dubaï.",
+   "mots": [
+    "musctahara",
+    "musc",
+    "attar",
+    "parfumsansalcool",
+    "montreal"
+   ],
+   "lien_pinterest": "https://www.amazon.ca/dp/B0BRNTBPKJ?tag=ideescadeau0b-20"
   }
  ],
  "mention": "Image de synthèse : le modèle vendu peut différer. En tant que Partenaire Amazon, Baraka Sélection réalise un bénéfice sur les achats remplissant les conditions requises."
