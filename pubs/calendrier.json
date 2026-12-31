@@ -96,8 +96,10 @@
    "produit": "Qamis homme",
    "lien": "https://link.amazon/B086eWwjV",
    "action": "Le tissu tombe d'un cintre et se met en place, prêt pour le vendredi.",
-   "statut": "à faire",
-   "lien_pinterest": "https://www.amazon.ca/dp/B0CP47X1PW?tag=ideescadeau0b-20"
+   "statut": "vidéo prête ; à programmer",
+   "lien_pinterest": "https://www.amazon.ca/dp/B0CP47X1PW?tag=ideescadeau0b-20",
+   "id": "qamis",
+   "video_version": "4c1fdfbc1e38240a2041fe7bedbbfafb43642841"
   },
   {
    "date": "2027-01-01",
@@ -105,8 +107,10 @@
    "produit": "Musc blanc (musk tahara)",
    "lien": "https://link.amazon/B0a3GONeX",
    "action": "Une goutte d'huile se détache du bâton et retombe dans le flacon.",
-   "statut": "à faire",
-   "lien_pinterest": "https://www.amazon.ca/dp/B0BRNTBPKJ?tag=ideescadeau0b-20"
+   "statut": "vidéo prête ; à programmer",
+   "lien_pinterest": "https://www.amazon.ca/dp/B0BRNTBPKJ?tag=ideescadeau0b-20",
+   "id": "musc",
+   "video_version": "4c1fdfbc1e38240a2041fe7bedbbfafb43642841"
   },
   {
    "date": "2027-01-02",
