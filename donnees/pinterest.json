@@ -333,6 +333,108 @@
     "bouton": "LIRE LE GUIDE",
     "icone": "coran"
    }
+  },
+  {
+   "id": "produit-stylo-coran",
+   "page": "coran-et-livres-islamiques.html",
+   "tableau": "Coran et livres islamiques",
+   "date": "2027-01-10",
+   "statut": "à publier",
+   "titre": "Stylo lecteur : le Livre Saint récité page par page",
+   "description": "Touchez la page et le stylo récite. 25 récitateurs au choix, rechargeable, livré en coffret. Idéal pour apprendre et mémoriser, petits et grands.",
+   "alt": "Stylo lecteur : le Livre Saint récité page par page, Baraka Sélection",
+   "visuel": {
+    "surtitre": "COUP DE CŒUR",
+    "grand": "Le stylo qui récite le Livre Saint",
+    "texte": "Touchez la page, il récite. 25 récitateurs au choix, rechargeable.",
+    "bouton": "DÉCOUVRIR",
+    "icone": "coran"
+   }
+  },
+  {
+   "id": "ramadan-moins-un-mois",
+   "page": "preparer-ramadan-2027.html",
+   "tableau": "Ramadan",
+   "date": "2027-01-11",
+   "statut": "à publier",
+   "titre": "Ramadan 2027 : moins d'un mois pour se préparer",
+   "description": "Le Ramadan 1448 est attendu vers le 8 février 2027. Notre guide pour préparer la maison, le cœur et les enfants dès maintenant.",
+   "alt": "Ramadan 2027 : moins d'un mois pour se préparer, Baraka Sélection",
+   "visuel": {
+    "surtitre": "RAMADAN 2027",
+    "grand": "Moins d’un mois pour se préparer",
+    "texte": "La maison, le cœur et les enfants : notre guide pour bien commencer.",
+    "bouton": "LIRE LE GUIDE",
+    "icone": "ramadan"
+   }
+  },
+  {
+   "id": "produit-musc-tahara",
+   "page": "musc-parfum-oud-et-soins.html",
+   "tableau": "Musc et parfums",
+   "date": "2027-01-12",
+   "statut": "à publier",
+   "titre": "Musc tahara blanc et rose, sans alcool",
+   "description": "Un coffret d'huiles de parfum attar, sans alcool et véganes, venues de Dubaï. Une douceur à offrir ou à s'offrir.",
+   "alt": "Musc tahara blanc et rose, sans alcool, Baraka Sélection",
+   "visuel": {
+    "surtitre": "MUSC ET PARFUMS",
+    "grand": "Le coffret musc tahara",
+    "texte": "Huiles de parfum attar sans alcool, blanc et rose, venues de Dubaï.",
+    "bouton": "DÉCOUVRIR",
+    "icone": "parfums"
+   }
+  },
+  {
+   "id": "produit-alphabet-arabe",
+   "page": "cadeaux-islamiques-enfants.html",
+   "tableau": "Enfants musulmans",
+   "date": "2027-01-13",
+   "statut": "à publier",
+   "titre": "Apprendre l'alphabet arabe en jouant",
+   "description": "Des cartes éducatives avec les lettres, les voyelles, les signes et les chiffres arabes. Idéal pour les enfants qui débutent.",
+   "alt": "Apprendre l'alphabet arabe en jouant, Baraka Sélection",
+   "visuel": {
+    "surtitre": "POUR LES ENFANTS",
+    "grand": "L’alphabet arabe en s’amusant",
+    "texte": "Lettres, voyelles et chiffres sur des cartes faciles à manipuler.",
+    "bouton": "DÉCOUVRIR",
+    "icone": "enfants"
+   }
+  },
+  {
+   "id": "guide-choisir-tapis",
+   "page": "meilleur-tapis-de-priere.html",
+   "tableau": "Prière",
+   "date": "2027-01-14",
+   "statut": "à publier",
+   "titre": "Épais, turc ou de voyage : quel tapis de prière choisir ?",
+   "description": "Tapis rembourré pour les genoux, velours turc au motif mihrab ou format de poche avec boussole : notre comparatif pour bien choisir.",
+   "alt": "Épais, turc ou de voyage : quel tapis de prière choisir ?, Baraka Sélection",
+   "visuel": {
+    "surtitre": "GUIDE",
+    "grand": "Quel tapis de prière choisir ?",
+    "texte": "Épais, turc ou de voyage : notre comparatif pour bien choisir.",
+    "bouton": "LIRE LE GUIDE",
+    "icone": "priere"
+   }
+  },
+  {
+   "id": "produit-qamis-homme",
+   "page": "mode-pudique-hijab-abaya-qamis.html",
+   "tableau": "Mode pudique",
+   "date": "2027-01-15",
+   "statut": "à publier",
+   "titre": "Qamis homme pour le vendredi et l'Aïd",
+   "description": "Un qamis noir aux finitions soignées et à la coupe confortable, pour la prière du vendredi comme pour les jours de fête.",
+   "alt": "Qamis homme pour le vendredi et l'Aïd, Baraka Sélection",
+   "visuel": {
+    "surtitre": "POUR LUI",
+    "grand": "Le qamis du vendredi et de l’Aïd",
+    "texte": "Finitions soignées et coupe confortable, pour la prière comme pour la fête.",
+    "bouton": "DÉCOUVRIR",
+    "icone": "mode"
+   }
   }
  ]
 }
