@@ -418,6 +418,115 @@
     "montreal"
    ],
    "lien_pinterest": "https://www.amazon.ca/dp/B0BRNTBPKJ?tag=ideescadeau0b-20"
+  },
+  {
+   "id": "coran",
+   "produit": "Coran arabe-français-phonétique",
+   "lien": "https://link.amazon/B0fn2eqzQ",
+   "tableau": "Coran et livres islamiques",
+   "images": "list(range(0,300))+list(range(300,360,2))+[359]",
+   "qualite": [
+    648,
+    1152,
+    14
+   ],
+   "date": "2027-01-02",
+   "musique": [
+    2237,
+    "nahawand",
+    "papier"
+   ],
+   "action": "La lumière du matin glisse sur la couverture, les pages se referment, le Livre Saint rayonne dans sa niche.",
+   "ecran": {
+    "textes": [
+     "Le matin se lève.",
+     "Lire. Comprendre.",
+     "Le Livre Saint, tout près."
+    ],
+    "tailles": [
+     126,
+     122,
+     92
+    ],
+    "produit": "Livre Saint arabe, français, phonétique",
+    "y_produit": 170,
+    "y_titre": 222,
+    "y_textes": [
+     1510,
+     1510
+    ],
+    "bas": "3,30,22",
+    "bas1": true,
+    "marque": {
+     "ligne": true,
+     "y": 1560
+    }
+   },
+   "titre": "Le matin se lève. Lire. Comprendre. Le Livre Saint, tout près.",
+   "accroche": "Le Saint Coran en arabe, avec la traduction française et la phonétique côte à côte : parfait pour débuter.",
+   "mots": [
+    "coran",
+    "livresaint",
+    "apprendrelecoran",
+    "musulman",
+    "montreal"
+   ],
+   "lien_pinterest": "https://www.amazon.ca/dp/B097XGM4GV?tag=ideescadeau0b-20"
+  },
+  {
+   "id": "compteur",
+   "produit": "Compteurs de dhikr à bague (lot de 10)",
+   "lien": "https://link.amazon/B07mVrQyW",
+   "tableau": "Prière",
+   "images": "list(range(0,300))+list(range(300,360,2))+[359]",
+   "qualite": [
+    648,
+    1152,
+    14
+   ],
+   "date": "2027-01-02",
+   "musique": [
+    2251,
+    "rast",
+    "clic"
+   ],
+   "action": "Le bouton s'enfonce, le chiffre avance, puis dix compteurs de couleur se posent un à un.",
+   "ecran": {
+    "textes": [
+     "33. 33. 34.",
+     "À porter au doigt.",
+     "Un pour chacun."
+    ],
+    "tailles": [
+     150,
+     122,
+     130
+    ],
+    "produit": "Compteurs de dhikr, lot de 10",
+    "y_produit": 170,
+    "y_titre": 222,
+    "y_textes": [
+     1510,
+     1510
+    ],
+    "bas": "58,16,8",
+    "bas1": true,
+    "marque": {
+     "ligne": true,
+     "y": 1560,
+     "voile": "ellipse 560px 230px at 540px 1660px"
+    }
+   },
+   "titre": "33. 33. 34. À porter au doigt. Un pour chacun.",
+   "accroche": "Dix compteurs de dhikr à porter au doigt, tout en couleurs : assez pour toute la famille, et on ne perd plus le compte.",
+   "mots": [
+    "dhikr",
+    "tasbih",
+    "compteurdhikr",
+    "famillemusulmane",
+    "montreal"
+   ],
+   "lien_pinterest": "https://www.amazon.ca/dp/B0CX8KWHZP?tag=ideescadeau0b-20"
   }
  ],
  "mention": "Image de synthèse : le modèle vendu peut différer. En tant que Partenaire Amazon, Baraka Sélection réalise un bénéfice sur les achats remplissant les conditions requises."
