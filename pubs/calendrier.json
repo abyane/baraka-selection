@@ -88,12 +88,16 @@
    "produit": "Brûleur électrique (mabkhara)",
    "lien": "https://link.amazon/B0g0VanZ6",
    "action": "Le bâton rougeoie et la fumée monte en volutes.",
-   "statut": "programmée (YouTube, Instagram, Pinterest, TikTok) ; Facebook à lancer à l'heure",
+   "statut": "publiée sur les 5 réseaux",
    "lien_pinterest": "https://www.amazon.ca/dp/B0B4G5NFHB?tag=ideescadeau0b-20",
    "id": "bruleur",
    "video_version": "10ee6765c503edcbf8d8c88742a1d55d6aa2402a",
    "liens": {
-    "youtube": "https://youtube.com/shorts/Bb3cjO88qrI"
+    "youtube": "https://youtube.com/shorts/Bb3cjO88qrI",
+    "facebook": "https://www.facebook.com/reel/4591452907793572/",
+    "instagram": "https://www.instagram.com/reel/DhooLqOxyYh/",
+    "tiktok": "https://www.tiktok.com/@barakaselection/video/7725645453856951559",
+    "pinterest": "https://www.pinterest.com/pin/237213105373125017"
    }
   },
   {
@@ -116,7 +120,7 @@
    "produit": "Musc blanc (musk tahara)",
    "lien": "https://link.amazon/B0a3GONeX",
    "action": "Une goutte d'huile se détache du bâton et retombe dans le flacon.",
-   "statut": "programmée (YouTube, Instagram, Pinterest) ; TikTok dès qu'une place se libère, Facebook à lancer à l'heure",
+   "statut": "programmée (YouTube, Instagram, Pinterest, TikTok) ; Facebook à lancer à l'heure",
    "lien_pinterest": "https://www.amazon.ca/dp/B0BRNTBPKJ?tag=ideescadeau0b-20",
    "id": "musc",
    "video_version": "4c1fdfbc1e38240a2041fe7bedbbfafb43642841",
