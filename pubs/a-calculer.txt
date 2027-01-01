@@ -1,2 +1,2 @@
-qamis
-musc
+coran
+compteur
