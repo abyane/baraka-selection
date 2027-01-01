@@ -135,8 +135,10 @@
    "produit": "Coran arabe-français",
    "lien": "https://link.amazon/B0fn2eqzQ",
    "action": "Le livre, posé en hauteur, est éclairé par la lumière du matin.",
-   "statut": "à faire",
-   "lien_pinterest": "https://www.amazon.ca/dp/B097XGM4GV?tag=ideescadeau0b-20"
+   "statut": "vidéo prête ; à programmer",
+   "lien_pinterest": "https://www.amazon.ca/dp/B097XGM4GV?tag=ideescadeau0b-20",
+   "id": "coran",
+   "video_version": "c5a6554183e2c14cf80d5b395b5594c00c666a0c"
   },
   {
    "date": "2027-01-02",
@@ -144,8 +146,10 @@
    "produit": "Tasbih électronique",
    "lien": "https://link.amazon/B07mVrQyW",
    "action": "Le doigt appuie, le compteur avance.",
-   "statut": "à faire",
-   "lien_pinterest": "https://www.amazon.ca/dp/B0CX8KWHZP?tag=ideescadeau0b-20"
+   "statut": "vidéo prête ; à programmer",
+   "lien_pinterest": "https://www.amazon.ca/dp/B0CX8KWHZP?tag=ideescadeau0b-20",
+   "id": "compteur",
+   "video_version": "c5a6554183e2c14cf80d5b395b5594c00c666a0c"
   },
   {
    "date": "2027-01-03",
