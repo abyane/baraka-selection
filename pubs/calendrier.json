@@ -106,13 +106,16 @@
    "produit": "Qamis homme",
    "lien": "https://link.amazon/B086eWwjV",
    "action": "Le tissu tombe d'un cintre et se met en place, prêt pour le vendredi.",
-   "statut": "programmée (YouTube, Instagram, Pinterest, TikTok) ; Facebook à lancer à l'heure",
+   "statut": "publiée sur les 5 réseaux (Instagram, TikTok, Pinterest : contrôle en visiteur à faire)",
    "lien_pinterest": "https://www.amazon.ca/dp/B0CP47X1PW?tag=ideescadeau0b-20",
    "id": "qamis",
    "video_version": "4c1fdfbc1e38240a2041fe7bedbbfafb43642841",
    "liens": {
     "youtube": "https://youtube.com/shorts/CmonBYHh874",
-    "facebook": "https://www.facebook.com/reel/1441664224459713/"
+    "facebook": "https://www.facebook.com/reel/1441664224459713/",
+    "instagram": "https://www.instagram.com/reel/DhqVRnCQkYu/",
+    "tiktok": "https://www.tiktok.com/@barakaselection/video/7725889573699456257",
+    "pinterest": "https://www.pinterest.com/pin/237213105373162617"
    }
   },
   {
@@ -135,10 +138,13 @@
    "produit": "Coran arabe-français",
    "lien": "https://link.amazon/B0fn2eqzQ",
    "action": "Le livre, posé en hauteur, est éclairé par la lumière du matin.",
-   "statut": "vidéo prête ; à programmer",
+   "statut": "programmée (YouTube, Instagram, Pinterest, TikTok) ; Facebook à lancer à l'heure",
    "lien_pinterest": "https://www.amazon.ca/dp/B097XGM4GV?tag=ideescadeau0b-20",
    "id": "coran",
-   "video_version": "c5a6554183e2c14cf80d5b395b5594c00c666a0c"
+   "video_version": "c5a6554183e2c14cf80d5b395b5594c00c666a0c",
+   "liens": {
+    "youtube": "https://youtube.com/shorts/j6nDCXD0o3w"
+   }
   },
   {
    "date": "2027-01-02",
@@ -146,10 +152,13 @@
    "produit": "Tasbih électronique",
    "lien": "https://link.amazon/B07mVrQyW",
    "action": "Le doigt appuie, le compteur avance.",
-   "statut": "vidéo prête ; à programmer",
+   "statut": "programmée (YouTube, Instagram, Pinterest, TikTok) ; Facebook à lancer à l'heure",
    "lien_pinterest": "https://www.amazon.ca/dp/B0CX8KWHZP?tag=ideescadeau0b-20",
    "id": "compteur",
-   "video_version": "c5a6554183e2c14cf80d5b395b5594c00c666a0c"
+   "video_version": "c5a6554183e2c14cf80d5b395b5594c00c666a0c",
+   "liens": {
+    "youtube": "https://youtube.com/shorts/x5U7hhxNig4"
+   }
   },
   {
    "date": "2027-01-03",
